@@ -128,7 +128,7 @@ fs.writeFileSync(path.join(OUT, 'assets', 'stile.css'),
   fs.readFileSync(path.join(R, 'modelli', 'stile-base.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'modelli', 'stile-materiali.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'confronto', 'confronto.css'), 'utf8'));
 fs.copyFileSync(path.join(R, 'modelli', 'app.js'), path.join(OUT, 'assets', 'app.js'));
 fs.writeFileSync(path.join(OUT, 'assets', 'confronto-dati.json'), JSON.stringify(conf.dati));
-for (const f of ['confronto-comune.js', 'confronto-materiali.js']) fs.copyFileSync(path.join(R, 'confronto', f), path.join(OUT, 'assets', f));
+for (const f of ['confronto-comune.js', 'confronto-materiali.js', 'confronto-pulsante.js']) fs.copyFileSync(path.join(R, 'confronto', f), path.join(OUT, 'assets', f));
 
 // ---- controlli sul sito generato ----
 const tuttiFile = [];

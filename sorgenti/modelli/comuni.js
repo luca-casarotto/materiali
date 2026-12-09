@@ -120,7 +120,7 @@ function controllaFonti(ctx) {
 
 function navigazione(ctx) {
   const voci = [['index', 'Home'], ['grown', 'Coltivati'], ['oil-based', 'Da petrolio'], ['mined', 'Estratti'], ['materiali', 'Indice A–Z'], ['glossario', 'Glossario']];
-  return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ');
+  return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ') + ' <a href="confronto.html">Confronta</a>';
 }
 
 function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false, senzaFonti = false }) {
