@@ -104,7 +104,7 @@ ${paragrafi(ctx, d.provenienza, dove + '.provenienza')}</section>` : `<section c
     const prima = `<p class="categoria" style="background:color-mix(in srgb, var(--famiglia) 16%, white)">${esc(sc.titolo)}</p>
 <h1>${esc(d.nome)}${d.sigla ? ` <span class="sigla">${esc(d.sigla)}</span>` : ''}</h1>
 <p class="originale" lang="en">${esc(d.nomeOriginale)}</p>
-<p class="conf-pulsante" data-confronta="${d.slug}" data-chiave="materiali-comparison" data-nome="${esc(d.nome)}" hidden><button type="button" aria-pressed="false">Aggiungi al confronto</button> <span class="conf-pulsante-stato"></span> <a href="confronto.html" hidden>Apri il confronto</a></p>
+<p class="conf-pulsante" data-confronta="${d.slug}" data-chiave="materiali-comparison" data-nome="${esc(d.nome)}"><button type="button" aria-pressed="false">Aggiungi al confronto</button> <span class="conf-pulsante-stato"></span> <a href="confronto.html" hidden>Apri il confronto</a></p>
 <script src="assets/confronto-pulsante.js" defer></script>
 <p class="sintesi">${testo(ctx, d.sintesi, dove + '.sintesi')}</p>
 <nav class="indice-scheda" aria-label="Sezioni della scheda"><ol>${TITOLI.map((t, i) => `<li><a href="#${SEZIONI[i]}">${t}</a></li>`).join('')}</ol></nav>

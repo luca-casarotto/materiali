@@ -152,6 +152,7 @@ function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script
 <meta name="description" content="${esc(descrizione)}">
 ${metaCondivisione(ctx, titolo, descrizione)}
 <link rel="stylesheet" href="assets/stile.css">
+<noscript><style>.conf-pulsante { display: none; }</style></noscript>
 </head>
 <body style="--famiglia:${colore || 'var(--accento)'}">
 <a class="salta" href="#contenuto">Vai al contenuto</a>
