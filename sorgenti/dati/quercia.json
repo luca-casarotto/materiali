@@ -1,0 +1,350 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dà 720 kg/m³ ma, tra parentesi, 41 lbs/ft³ (p. 27): 720 kg/m³ corrispondono a circa 45 lbs/ft³, come per faggio e acero. Si riporta solo il valore in kg/m³."
+ ],
+ "slug": "quercia",
+ "nome": "Quercia",
+ "sigla": "",
+ "nomeOriginale": "Oak (Quercus)",
+ "sintesi": "Robusta per antonomasia: dura, tenace, resistente all’acqua, si curva bene a vapore e dà sapore a vino e whisky {{c:lefteri:26}}.",
+ "inBreve": [
+  "Il legno della quercia, a grana grossa e aperta e color cuoio, conta più di 200 specie e ancora più associazioni culturali. Per lo scrittore di arredo Aidan Walker nessun albero è legato alla storia della Gran Bretagna quanto la quercia {{c:lefteri:26}}.",
+  "Solo un legno suscita un affetto simile. Le sue qualità risuonano nella lingua: dal latino Quercus robur viene la parola “robusto”, e la quercia è robusta in senso pratico e figurato {{c:lefteri:26}}.",
+  "Entra anche nella sfera dei sensi: con la quercia si fanno le botti per vino e whisky, e l’acido tannico delle fibre dà un sapore caratteristico; è anche una prova della sua tenuta all’aria e ai liquidi. Si usa anche per affumicare formaggi e prosciutti {{c:lefteri:26}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Pesa 720 kg/m³, ha tessitura grossa, grana diritta e ricca, si lavora e si rifinisce bene e resiste bene all’acqua {{c:lefteri:27}}. È resistente a compressione, tenace e densa e, come {{l:tasso|tasso}}, {{l:frassino|frassino}}, {{l:betulla|betulla}}, olmo, {{l:noce|noce}} e {{l:hickory|hickory}}, si curva molto bene a vapore {{c:lefteri:26}}.",
+   "Il taglio radiale mostra un disegno caratteristico di larghi raggi. Si taglia facilmente in fogli d’impiallacciatura e si intaglia bene, ma consuma presto gli utensili; accetta molto bene cera, tinte e lucidatura {{c:lefteri:26}}.",
+   "È uno dei tipici legni duri {{c:delcurto:227}}. I tannini che contiene impediscono lo sviluppo di funghi e insetti, ed è questo il motivo principale della sua resistenza all’attacco biologico {{c:delcurto:233}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre latifoglie",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei tredici legni di latifoglia {{c:lefteri:25-49}}. Per il teak la barra arriva al valore più alto dell’intervallo. Per la balsa le due fonti non coincidono, e compaiono entrambe {{cv:lefteri:47}} {{cv:delcurto:231}}.",
+   "voci": [
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     }
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     }
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     }
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Balsa (2015)",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     },
+     "numero": 200
+    },
+    {
+     "nome": "Balsa (2014)",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "720",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 27
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resistente a compressione; dura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 26
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 26
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza all’acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 27
+    }
+   },
+   "delcurto": {
+    "v": "i tannini la proteggono da funghi e insetti",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 233
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "color cuoio; grana grossa; larghi raggi nel taglio radiale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 26
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "a metà della scala dei prezzi dei legni duri",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 27
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È estremamente versatile {{c:lefteri:26}}.",
+  "Si lavora facilmente {{c:lefteri:26}}.",
+  "È resistente e dura {{c:lefteri:26}}.",
+  "Accetta bene le finiture {{c:lefteri:26}}.",
+  "Resiste bene all’acqua {{c:lefteri:26}}.",
+  "Ha disegni caratteristici {{c:lefteri:26}}."
+ ],
+ "contro": [
+  "Ha una tessitura grossa {{c:lefteri:26}}.",
+  "Ha qualche problema di sostenibilità {{c:lefteri:26}}."
+ ],
+ "applicazioni": [
+  "Oltre ad affumicare e a fare botti, serve per le cristalline alla cenere di legno della ceramica e per la concia del cuoio. È tra i legni duri più usati per impieghi generali: mobili, pavimenti, barche, telai degli edifici, porte, rivestimenti, banchi di chiesa, sculture e intagli {{c:lefteri:26}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "curvatura a vapore",
+    "gemello": "curvatura-vapore"
+   },
+   {
+    "nome": "impiallacciatura",
+    "gemello": "laminazione-legno"
+   },
+   {
+    "nome": "intaglio"
+   }
+  ],
+  "fonte": "{{c:lefteri:26}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Climi temperati dell’emisfero nord: Europa, Asia Minore, Nord Africa e Stati Uniti orientali {{c:lefteri:27}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: si colloca a metà della scala dei prezzi dei legni duri {{c:lefteri:27}}.",
+  "**Sostenibilità.** Nel Regno Unito i querceti si sono molto ridotti negli ultimi secoli, ma la Forestry Commission promuove ora l’impianto di specie native. In Europa c’è una malattia fungina, la “morte improvvisa della quercia”, a cui le querce native per ora sembrano resistere, ma che potrebbe minacciarle se il cambiamento climatico le indebolisse; più preoccupante è il “declino acuto della quercia”, che uccide le querce native e le cui cause non sono ancora chiare {{c:lefteri:27}}."
+ ],
+ "famiglia": "Legni di latifoglia, detti legni duri: vengono dalle angiosperme e sono il 60% della produzione mondiale di legno {{c:delcurto:227}}."
+}

@@ -1,0 +1,233 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina la terraglia: la sua colonna è n.d. Le temperature di cottura dei laterizi e delle terracotte (p. 179) sono nel §8.4.2, escluso."
+ ],
+ "slug": "terraglia",
+ "nome": "Terraglia",
+ "sigla": "",
+ "nomeOriginale": "Earthenware",
+ "sintesi": "La ceramica più comune e meno costosa: porosa, opaca e facile da lavorare, è probabilmente la tazza che avete sulla scrivania {{c:lefteri:206}}.",
+ "inBreve": [
+  "È una ceramica semplice, senza una personalità spiccata, ma il suo contributo è innegabile: occupa la fetta più grande della produzione ceramica perché unisce caratteristiche utili a un prezzo giusto {{c:lefteri:206}}.",
+  "Rispetto a {{l:porcellana|porcellana}}, {{l:gres|gres}} e {{l:bone-china|bone china}} contiene meno vetro: è porosa e per trattenere i liquidi va coperta di smalto. È opaca, meno resistente e meno densa di bone china e porcellana, e tende a scheggiarsi {{c:lefteri:206}}.",
+  "In cambio, cuocendo a temperature più basse si deforma meno ed è più stabile durante la lavorazione: un’altra ragione della sua diffusione {{c:lefteri:206}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Un ceramico cotto sotto i 1200 °C si classifica come terraglia {{c:lefteri:207}}.",
+   "Un ceramico poroso si rende impermeabile, o più bello in superficie, con uno strato sottile di materiale vetroso: trasparente, la vetrina, oppure opaco, lo smalto {{c:delcurto:180}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "A che temperatura cuoce la terraglia",
+   "unita": "°C",
+   "didascalia": "Temperature di cottura indicate dalle fonti: la cottura a biscotto della bone china {{c:lefteri:203}}, il gres {{c:lefteri:209}}, il limite sotto cui un ceramico si classifica come terraglia {{c:lefteri:207}} e i prodotti strutturali a base di argilla come mattoni e tegole {{c:delcurto:182}}. Per la terraglia la barra arriva al limite, per mattoni e tegole al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Bone china (biscotto)",
+     "valore": {
+      "v": "circa 1200",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Terraglia",
+     "valore": {
+      "v": "sotto i 1200",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 207
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Gres",
+     "valore": {
+      "v": "1183",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 209
+      }
+     }
+    },
+    {
+     "nome": "Mattoni e tegole",
+     "valore": {
+      "v": "1050–1100",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 182
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "meno densa del gres",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 207
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "meno resistente del gres",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 207
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "si scheggia più facilmente di bone china e porcellana",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 207
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "porosa: per trattenere liquidi va smaltata",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 206
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "opaca",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 206
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "molto economica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 207
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora in molti modi {{c:lefteri:206}}.",
+  "Costa poco {{c:lefteri:206}}.",
+  "È stabile durante la lavorazione, a differenza di altri ceramici {{c:lefteri:206}}."
+ ],
+ "contro": [
+  "Si scheggia facilmente {{c:lefteri:206}}.",
+  "Non è riciclabile {{c:lefteri:206}}.",
+  "Produrla richiede molta energia {{c:lefteri:206}}."
+ ],
+ "applicazioni": [
+  "È difficile dire dove non si usi: per la ceramica è quello che un tempo il pino era per i mobili da cucina, presente in tutti i settori, dai grandi sanitari alle tazze e ai piatti {{c:lefteri:207}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "tornitura",
+    "gemello": "tornitura-argilla"
+   },
+   {
+    "nome": "calibratura (jiggering e jollying)"
+   }
+  ],
+  "fonte": "{{c:lefteri:206}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È largamente disponibile {{c:lefteri:207}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è una ceramica molto economica {{c:lefteri:207}}.",
+  "**Sostenibilità.** Essendo inerte, la ceramica non si degrada. Per ottenerla serve una reazione chimica irreversibile: a differenza dei termoplastici non si può rifondere e rimodellare, quindi non si ricicla in senso stretto, ma frantumata diventa riempitivo e ghiaia per usi industriali. Il problema principale è il gran calore della cottura, spesso ripetuta una seconda volta per lo smalto {{c:lefteri:206}}."
+ ],
+ "famiglia": "Ceramici tradizionali, a base di argilla {{c:lefteri:206}}."
+}

@@ -1,0 +1,312 @@
+{
+ "tipo": "scheda",
+ "slug": "pe",
+ "nome": "Polietilene",
+ "sigla": "PE",
+ "nomeOriginale": "PE (Polyethylene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La famiglia di plastiche più usata al mondo: economica, tenace, resistente agli agenti chimici e facile da lavorare {{c:lefteri:144}}.",
+ "inBreve": [
+  "Sotto il nome polietilene stanno molte varietà: alcune morbide e cerose, altre rigide; alcune molto resistenti agli urti, altre che si rompono facilmente. Per il progetto contano soprattutto la buona resistenza agli agenti chimici, la tenacità, il basso attrito, il poco assorbimento d’acqua, il prezzo basso e la facilità di lavorazione {{c:lefteri:144}}.",
+  "Sono queste qualità ad averne fatto il materiale di oggetti diventati icone, dai contenitori per alimenti con coperchio a tenuta d’aria al cerchio da far ruotare in vita e al disco da lanciare {{c:lefteri:144}}.",
+  "È un polimero semicristallino dal costo basso, uno dei polimeri di massa insieme a {{l:pvc|PVC}}, {{l:ps|PS}} e {{l:pp|PP}}. Si distingue per l’ottima resistenza agli agenti chimici e per il comportamento tenace, ma si degrada se esposto a lungo ai raggi ultravioletti {{c:delcurto:285}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "I tipi di polietilene si differenziano per quanto è lineare la catena e per la sua lunghezza. Una catena lineare cristallizza di più, e più il polimero è cristallino più è denso; una catena più lunga rende il fuso più viscoso {{c:delcurto:285}}.",
+   "Per questo i tipi si distinguono soprattutto per la densità. L’HDPE, ad alta densità, ha catene molto lineari, è cristallino fino all’80% e fonde a 135 °C; l’LDPE, a bassa densità, ha catene ramificate, non supera il 40% di cristallinità e fonde a 110 °C {{c:delcurto:285-286}}. In mezzo stanno l’MDPE, a media densità, e l’LLDPE, lineare a bassa densità con molte ramificazioni corte; l’UHMWPE, con catene lunghissime, resiste molto all’abrasione ma si lavora solo per sinterizzazione {{c:delcurto:286}}.",
+   "Densità e {{t:indice di fluidità (MFI)|quantità di polimero fuso che esce da un capillare in 10 minuti, a temperatura e pressione stabilite: più è alto, più il fuso è fluido}} servono a scegliere il tipo giusto {{c:delcurto:285}}. Il comportamento meccanico dipende dalla densità; la tecnologia dipende dall’indice di fluidità: lo stampaggio a iniezione vuole un fuso fluido, cioè un MFI alto, l’estrusione un fuso più viscoso, cioè un MFI basso {{c:delcurto:286-287}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PE sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e Tm {{c:delcurto:285}}, massima temperatura d’impiego {{c:delcurto:297}}, temperatura di rammollimento {{c:lefteri:150}}. Dove la fonte dà un intervallo il punto è sul valore più basso. La Tm va da 110 °C per l’LDPE a 135 °C per l’HDPE {{c:delcurto:285-286}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "maggiore di quella del PP",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    }
+   },
+   "delcurto": [
+    {
+     "v": "0,915–0,960",
+     "u": "g/cm³",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 285
+     },
+     "nota": "cresce con la cristallinità"
+    },
+    {
+     "v": "0,9",
+     "u": "kg/dm³",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 30
+     }
+    }
+   ],
+   "perIlProgetto": "Sempre sotto 1 g/cm³: pesa meno di un pari volume d’acqua {{c:delcurto:285}} {{c:delcurto:30}}."
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,2–1,4",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "L’intervallo è ampio perché la rigidità a temperatura ambiente dipende dal grado di cristallinità {{c:delcurto:287}}."
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "8–25",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "Più il PE è cristallino, più è resistente ma meno si allunga prima di rompersi {{c:delcurto:287}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace ed elastico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "144-145"
+    }
+   },
+   "delcurto": {
+    "v": "comportamento tenace",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 285
+    }
+   },
+   "perIlProgetto": "Per questo si usa per giocattoli e oggetti che devono sopportare urti {{c:lefteri:144}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "90–115",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "non biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 144
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "superficie cerosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 145
+    }
+   },
+   "delcurto": {
+    "v": "in genere opaco o traslucido, perché semicristallino",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 48
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "l’HDPE per stampaggio rotazionale costa poco più del PET per bottiglie",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 145
+    }
+   },
+   "delcurto": [
+    {
+     "v": "1,30",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": "285,297"
+     }
+    },
+    {
+     "v": "1,10",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 32
+     }
+    }
+   ],
+   "perIlProgetto": "È tra le plastiche più economiche {{c:lefteri:144}} {{c:delcurto:285}}."
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa −100",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 285
+    }
+   },
+   "perIlProgetto": "La Tg è molto sotto la temperatura ambiente: a temperatura ambiente la parte amorfa è gommosa e la rigidità dipende dai cristalli {{c:delcurto:279-280}} {{c:delcurto:287}}."
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "110–135",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 285
+    },
+    "nota": "110 °C l’LDPE, 135 °C l’HDPE"
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "100",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    },
+    "nota": "contro 160 °C del PP"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 145
+    }
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "285,297"
+    }
+   },
+   "perIlProgetto": "È il materiale dei flaconi per l’olio motore e dei fusti per prodotti chimici {{c:lefteri:144-145}}."
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    },
+    "nota": "si degrada con l’esposizione prolungata"
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco ed è facile da lavorare {{c:lefteri:144}}.",
+  "È versatile e tenace {{c:lefteri:144}}.",
+  "Resiste molto bene agli agenti chimici {{c:lefteri:145}} {{c:delcurto:285}}.",
+  "Ha basso attrito e assorbe poca acqua {{c:lefteri:144}}.",
+  "È tra le plastiche più riciclate {{c:lefteri:144}}."
+ ],
+ "contro": [
+  "Non è biodegradabile {{c:lefteri:144}}.",
+  "Si degrada con l’esposizione prolungata ai raggi UV {{c:delcurto:285}}."
+ ],
+ "applicazioni": [
+  "In HDPE si fanno grandi giocattoli, fusti per prodotti chimici, casalinghi, serbatoi per il carburante delle auto, arredi e contenitori per alimenti; il PE è anche l’isolante dei cavi e il materiale dei sacchetti {{c:lefteri:145}}.",
+  "Ogni tipo ha i suoi impieghi, legati a densità e indice di fluidità: film, tubi e lastre, corpi cavi soffiati, pezzi stampati a iniezione o per stampaggio rotazionale {{c:delcurto:286}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio rotazionale",
+    "gemello": "stampaggio-rotazionale"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   }
+  ],
+  "fonte": "{{c:lefteri:144}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque, da molti produttori in tutto il mondo {{c:lefteri:145}}.",
+  "**Costo.** Circa 1,30 €/kg {{c:delcurto:285}}; in un altro punto della stessa fonte 1,10 €/kg {{c:delcurto:32}}. L’HDPE per stampaggio rotazionale costa poco più del {{l:pet|PET}} per bottiglie {{c:lefteri:145}}.",
+  "**Sostenibilità.** È una delle plastiche più riciclate. Come tutti i termoplastici si può rifondere, ma bisogna poter separare i materiali: nel simbolo di riciclo l’HDPE porta il numero 2 e l’LDPE il 4 {{c:lefteri:144}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Polimeri semicristallini, uno dei polimeri «di massa» {{c:delcurto:285}}."
+}

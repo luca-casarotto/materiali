@@ -1,0 +1,306 @@
+{
+ "tipo": "scheda",
+ "conflitti": [
+  "PTFE, data della scoperta: anni Trenta (lefteri p. 130) | 1941 (delcurto p. 241)"
+ ],
+ "dubbi": [
+  "Il Lefteri chiama il materiale «Polytetrafluoroethyl» (p. 130): il nome corretto, usato anche dal Del Curto (p. 295), è politetrafluoroetilene."
+ ],
+ "slug": "ptfe",
+ "nome": "Politetrafluoroetilene",
+ "sigla": "PTFE",
+ "nomeOriginale": "PTFE (Polytetrafluoroethyl, aka Fluoroplastics)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Il Teflon®: antiaderente, scivolosissimo, resistente al calore e agli agenti chimici, ma difficile da formare e meccanicamente modesto; si usa soprattutto come rivestimento {{c:lefteri:130}} {{c:delcurto:295}}.",
+ "inBreve": [
+  "Scoperto per caso, come tante plastiche, il PTFE è diventato una delle plastiche più famose della storia. Il modo più semplice per ricordarlo è il Teflon® di DuPont, sinonimo di antiaderente ed entrato nel linguaggio di tutti i giorni {{c:lefteri:130}}.",
+  "Non è difficile indovinare la sua qualità principale: è autolubrificante, scivolosissimo e resiste benissimo agli agenti chimici anche ad alta temperatura. Il difetto principale è che, a differenza di quasi tutti gli altri materiali, è difficilissimo da lavorare con le normali tecniche delle plastiche. Questo non gli ha impedito di diffondersi come rivestimento, anche in tessuti come il Gore-Tex® e nella tensostruttura del Millennium Dome {{c:lefteri:130}}.",
+  "Una fonte lo dice scoperto negli anni Trenta {{cv:lefteri:130}}, l’altra lo dà sintetizzato da Roy J. Plunkett nel 1941 {{cv:delcurto:241}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È un polimero semicristallino, con Tg di circa −90 °C, fusione intorno a 330 °C e densità alta, tra 2,1 e 2,3 g/cm³. Resiste molto bene al calore, agli agenti chimici e agli agenti atmosferici, isola molto bene dall’elettricità e ha un coefficiente d’attrito molto basso. Le proprietà meccaniche sono però modeste: il modulo non è alto, la resistenza è bassa e resiste poco all’usura {{c:delcurto:295}}.",
+   "Fuso è troppo viscoso per lo stampaggio a iniezione, quindi i pezzi pieni sono difficili da fare. Si stampa a compressione dalla polvere e si estrude a pistone, ma soprattutto si spruzza in strato sottile {{c:lefteri:130}}. Servono tecniche diverse da quelle usuali per i polimeri, come la sinterizzazione: con il costo alto del polimero e la densità elevata, questo rende costoso un pezzo in PTFE {{c:delcurto:295}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "L’estrusione a pistone",
+   "didascalia": "Come si ottengono tubi, barre e profilati di PTFE, che non si può stampare a iniezione {{c:lefteri:130}}.",
+   "passi": [
+    {
+     "titolo": "Polvere di PTFE",
+     "testo": "entra in un tubo di estrusione"
+    },
+    {
+     "titolo": "Compressione",
+     "testo": "un pistone la pressa e la spinge"
+    },
+    {
+     "titolo": "Riscaldamento",
+     "testo": "fino alla temperatura di sinterizzazione"
+    },
+    {
+     "titolo": "Estruso continuo",
+     "testo": "tubi, barre e profilati"
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PTFE sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e fusione {{c:delcurto:295}}, massima temperatura d’impiego {{c:delcurto:297}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "2,1–2,3",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 295
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,5",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "10",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    },
+    "nota": "piuttosto bassa"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resistenza al calore eccellente; non infiammabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "130-131"
+    }
+   },
+   "delcurto": {
+    "v": "310",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "antiaderente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 131
+    }
+   },
+   "delcurto": {
+    "v": "resiste molto agli agenti atmosferici, poco all’usura",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 295
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "10,25",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 131
+    }
+   },
+   "delcurto": {
+    "v": "circa 12",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "295,297"
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa −90",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 295
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 330",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 295
+    }
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 131
+    }
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "295,297"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 131
+    }
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  }
+ ],
+ "noteProprieta": [
+  "Isola molto bene dall’elettricità e ha un coefficiente d’attrito molto basso {{c:delcurto:295}}."
+ ],
+ "pro": [
+  "Resiste molto bene al calore {{c:lefteri:130}} {{c:delcurto:295}}.",
+  "È antiaderente {{c:lefteri:130}}.",
+  "Resiste agli agenti chimici e atmosferici {{c:lefteri:131}} {{c:delcurto:295}}.",
+  "È disponibile ovunque {{c:lefteri:130}}."
+ ],
+ "contro": [
+  "È difficile formarlo in pezzi pieni {{c:lefteri:130}} {{c:delcurto:295}}.",
+  "Alcuni PTFE usano nella lavorazione sostanze cancerogene {{c:lefteri:130}}.",
+  "Le proprietà meccaniche sono modeste e resiste poco all’usura {{c:delcurto:295}}."
+ ],
+ "applicazioni": [
+  "Oltre al Teflon® su tessuti e pentole, si usa come rivestimento interno di impianti chimici, in tubi, film, lastre e nastri, sotto la piastra dei ferri da stiro e nella sciolina {{c:lefteri:131}}. L’immagine della fonte mostra il filo interdentale {{c:lefteri:130}}.",
+  "Serve per guarnizioni e attrezzature industriali e da laboratorio per alte temperature o ambienti aggressivi, per rivestire cavi elettrici destinati agli stessi ambienti e per rivestimenti antiaderenti {{c:delcurto:295-296}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "rivestimento a spruzzo",
+    "gemello": "verniciatura-spruzzo"
+   },
+   {
+    "nome": "stampaggio a compressione della polvere",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "estrusione a pistone"
+   },
+   {
+    "nome": "sinterizzazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:130}} {{c:delcurto:295}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; tra i nomi commerciali, Teflon® e Gore-Tex® {{c:lefteri:131}}.",
+  "**Costo.** 13,38 €/kg {{c:lefteri:131}}; circa 12 €/kg {{c:delcurto:295}}.",
+  "**Sostenibilità.** Negli ultimi anni ci sono state denunce e cause perché l’acido perfluoroottanoico (PFOA), usato nella lavorazione di alcuni PTFE, è un possibile cancerogeno ed è stato trovato nell’ambiente e negli organismi marini {{c:lefteri:130}}. I tecnopolimeri come il PTFE costano 120–180 MJ/kg di energia {{c:delcurto:397}}."
+ ],
+ "famiglia": "Polimeri semicristallini, famiglia dei fluoropolimeri {{c:delcurto:295}} {{c:lefteri:130}}."
+}

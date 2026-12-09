@@ -1,0 +1,242 @@
+{
+ "tipo": "scheda",
+ "slug": "borosilicato",
+ "nome": "Vetro borosilicato",
+ "sigla": "",
+ "nomeOriginale": "Borosilicate (aka Pyrex®)",
+ "sintesi": "Un vetro tecnico più che di lusso: resiste agli agenti chimici e soprattutto agli sbalzi di temperatura, per questo è il vetro da laboratorio e da forno {{c:lefteri:234}}.",
+ "inBreve": [
+  "Non ha la brillantezza del {{l:vetro-sodocalcico|vetro sodico-calcico}} o del cristallo, ma negli ultimi cento anni ha dato un contributo enorme alla tecnologia. Le sue due qualità principali sono l’alta resistenza chimica e la capacità di sopportare forti sbalzi di temperatura {{c:lefteri:234}}.",
+  "Fu inventato da Otto Schott ed è il materiale del marchio Pyrex®, sviluppato da Corning nel 1915. Senza un vetro capace di reggere la differenza di temperatura tra l’interno della lampadina e l’esterno, la lampadina a incandescenza non si sarebbe potuta produrre in serie {{c:lefteri:234}}.",
+  "La resistenza agli shock termici è ottima soprattutto grazie al basso coefficiente di dilatazione termica; anche la resistenza chimica è buona {{c:delcurto:196}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La composizione non è la stessa nelle due fonti. Per una è fatto soprattutto di {{l:silice|silice}} (70–80%) e anidride borica (7–13%), con piccole quantità di ossidi di sodio e potassio e di ossido di alluminio {{cv:lefteri:234}}. Per l’altra contiene l’80,5% di silice, il 13% di anidride borica, il 4% di ossido di sodio e il 2% di ossido di alluminio {{cv:delcurto:195}}.",
+   "In acqua e negli acidi perde solo pochissimi ioni: sulla superficie si forma uno strato sottile di silice, con pochi pori, che impedisce ulteriori attacchi {{c:lefteri:234}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Resistenza agli shock termici di tre vetri",
+   "unita": "°C",
+   "didascalia": "Sbalzo di temperatura che i tre vetri sopportano {{c:delcurto:203}}: il borosilicato resiste tre volte più del sodico-calcico, grazie alla bassa dilatazione termica {{c:delcurto:196}}.",
+   "voci": [
+    {
+     "nome": "Sodico-calcico",
+     "valore": {
+      "v": "50",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Borosilicato",
+     "valore": {
+      "v": "150",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Di silice",
+     "valore": {
+      "v": "1000",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "meno denso del vetro sodico-calcico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 235
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "60–90",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "per i vetri in genere: dipende poco dalla composizione"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "più resistente del vetro sodico-calcico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 235
+    }
+   },
+   "delcurto": {
+    "v": "14–175",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "a trazione, per la maggior parte dei prodotti commerciali in vetro"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "solido quasi perfettamente elastico",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 192
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,17",
+    "u": "W/m °C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 203
+    },
+    "nota": "a 0 °C"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste agli agenti chimici meglio della maggior parte dei metalli, anche a lungo a 100 °C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 235
+    }
+   },
+   "delcurto": {
+    "v": "buona resistenza chimica",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 196
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "meno brillante del sodico-calcico e del cristallo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 234
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "più caro del vetro sodico-calcico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 235
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Resiste molto bene agli sbalzi di temperatura {{c:lefteri:234-235}} {{c:delcurto:196}}.",
+  "Resiste agli agenti chimici {{c:lefteri:234}} {{c:delcurto:196}}.",
+  "È più resistente del vetro sodico-calcico {{c:lefteri:234-235}}.",
+  "Ha bassi costi di produzione {{c:lefteri:234}}."
+ ],
+ "contro": [
+  "Non ha la brillantezza di altri vetri {{c:lefteri:234}}.",
+  "Costa di più del vetro sodico-calcico {{c:lefteri:234-235}}."
+ ],
+ "applicazioni": [
+  "Si usa molto nell’industria chimica per le attrezzature di laboratorio, per contenitori farmaceutici, per l’illuminazione ad alta intensità e, come fibra di vetro, per rinforzare tessuti e plastiche. In casa è il vetro delle pirofile e delle stoviglie da forno {{c:lefteri:235}}.",
+  "È il materiale della stoviglieria resistente al calore {{c:delcurto:196}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione al tornio da tubo di vetro",
+    "gemello": "lavorazione-lume"
+   },
+   {
+    "nome": "produzione in grande serie"
+   }
+  ],
+  "fonte": "{{c:lefteri:234}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque in varie forme, anche lastre e tubi semilavorati per la lavorazione a lume {{c:lefteri:235}}.",
+  "**Costo.** Più caro del vetro sodico-calcico {{c:lefteri:235}}.",
+  "**Sostenibilità.** Acqua e acidi ne estraggono solo pochissimi ioni, e lo strato di silice che si forma in superficie lo protegge da ulteriori attacchi {{c:lefteri:234}}."
+ ],
+ "conflitti": [
+  "composizione: SiO2 70–80%, B2O3 7–13% (lefteri p. 234) | SiO2 80,5%, B2O3 13%, Na2O 4%, Al2O3 2% (delcurto p. 195, Tab. 9.1)"
+ ],
+ "dubbi": [],
+ "famiglia": "Ceramici, famiglia dei vetri: il terzo grande gruppo di vetri {{c:lefteri:234}} {{c:delcurto:194}}."
+}

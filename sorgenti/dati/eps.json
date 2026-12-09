@@ -1,0 +1,296 @@
+{
+ "tipo": "scheda",
+ "slug": "eps",
+ "nome": "Polistirene espanso",
+ "sigla": "EPS",
+ "nomeOriginale": "EPS (Expanded Polystyrene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una schiuma fatta per circa il 98% d’aria: leggerissima, isolante e ammortizzante, ma associata agli imballaggi voluminosi che si buttano subito {{c:lefteri:142-143}}.",
+ "inBreve": [
+  "Molti materiali usano bolle d’aria per ridurre la quantità di materia e quindi il peso. Il problema dell’EPS, come dell’{{l:epp|EPP}}, è l’uso come imballaggio voluminoso per prodotti di breve vita, molto difficile da smaltire {{c:lefteri:142}}.",
+  "Ci vogliono milioni di anni per formare il petrolio da cui nascono le plastiche e centinaia di anni perché si degradino, mentre il loro uso dura pochissimo: materie preziose e limitate finiscono in oggetti che si buttano subito {{c:lefteri:142}}.",
+  "Eppure queste schiume hanno usi più ricchi di quanto si pensi: per prodotti di lunga durata contano la leggerezza e la poca materia prima rispetto a un pezzo pieno {{c:lefteri:142}}. Il {{l:ps|polistirene}} appartiene alla famiglia degli stireni, da cui derivano anche {{l:abs|ABS}}, SAN, {{l:asa|ASA}} e HIPS {{c:lefteri:142}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il polistirene compatto è un polimero amorfo, vetroso a temperatura ambiente, con densità di 1,04 g/cm³ {{c:delcurto:271}}; si usa anche in forma espansa {{c:delcurto:272}}. Un campione di PS espanso a celle chiuse descritto dalla fonte ha una densità di 10,7·10⁻³ g/cm³, circa cento volte più bassa {{c:delcurto:309}}.",
+   "La {{t:densità relativa|rapporto tra la densità dell’espanso e quella del materiale solido di cui è fatto}} misura quanto solido c’è nell’espanso {{c:delcurto:309}}. In trazione quel campione si rompe in modo fragile a sforzi e deformazioni piccoli; in compressione, invece, dopo un primo tratto elastico la struttura delle celle collassa e il materiale continua a schiacciarsi: nella prova descritta si arriva a circa il 90% di deformazione {{c:delcurto:309-310}}.",
+   "Schiacciandosi, l’espanso dissipa energia: con sforzi anche inferiori a 1 MPa arriva a deformazioni di circa l’80%. Un decimetro cubo assorbe un’energia dello stesso ordine di quella di un oggetto di 10 kg che cade da un metro; il PS compatto assorbirebbe la stessa energia solo in modo elastico, senza dissiparla, con sforzi più di 20 volte superiori {{c:delcurto:311-312}}. La conducibilità termica varia con la densità e ha un minimo; per densità relative tra 0,03 e 0,07 dipende soprattutto dal gas chiuso nelle celle {{c:delcurto:313}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Densità del polistirene compatto e di un PS espanso",
+   "unita": "g/cm³",
+   "scalaLog": true,
+   "didascalia": "Il campione di PS espanso a celle chiuse descritto dalla fonte {{c:delcurto:309}} confrontato con il PS compatto {{c:delcurto:271}}. Scala logaritmica: le due barre differiscono di circa cento volte.",
+   "voci": [
+    {
+     "nome": "PS compatto",
+     "valore": {
+      "v": "1,04",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 271
+      }
+     }
+    },
+    {
+     "nome": "PS espanso (campione)",
+     "valore": {
+      "v": "10,7·10⁻³",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 309
+      }
+     },
+     "numero": 0.0107,
+     "evidenzia": true
+    }
+   ]
+  },
+  {
+   "id": "celleEspanso",
+   "titolo": "Celle chiuse e celle aperte",
+   "didascalia": "Il campione di PS espanso descritto dalla fonte è a celle chiuse: il solido forma sia gli spigoli sia le pareti, e ogni cella è sigillata {{c:delcurto:308-309}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "circa il 98% del volume è aria",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 142
+    }
+   },
+   "delcurto": {
+    "v": "10,7·10⁻³",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 309
+    },
+    "nota": "un campione a celle chiuse; il PS compatto ha 1,04 g/cm³ {{c:delcurto:271}}"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "non particolarmente resistente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 142
+    }
+   },
+   "delcurto": {
+    "v": "0,15",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 309
+    },
+    "nota": "in trazione, stesso campione: rottura fragile"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "ε = 0,07",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 309
+    },
+    "nota": "deformazione a rottura in trazione dello stesso campione, espressa come frazione e non in percentuale"
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "assorbe gli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 142
+    }
+   },
+   "delcurto": {
+    "v": "fragile in trazione; in compressione dissipa energia schiacciandosi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "309-311"
+    }
+   },
+   "perIlProgetto": "Lavora bene se è poco sollecitato o se è caricato soprattutto in compressione {{c:delcurto:309}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buon isolante termico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 143
+    }
+   },
+   "delcurto": {
+    "v": "ha un minimo al variare della densità",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 313
+    },
+    "nota": "per densità relative tra 0,03 e 0,07 conta soprattutto il gas nelle celle"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,30",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 143
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "100",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 271
+    },
+    "nota": "del PS compatto"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 271
+    },
+    "nota": "del PS compatto"
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "media",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    },
+    "nota": "del PS compatto"
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco ed è leggerissimo {{c:lefteri:142-143}}.",
+  "Ammortizza gli urti {{c:lefteri:142}}.",
+  "Isola bene dal calore {{c:lefteri:142-143}}.",
+  "È riciclabile {{c:lefteri:142}}."
+ ],
+ "contro": [
+  "È percepito come poco rispettoso dell’ambiente {{c:lefteri:142}}.",
+  "Non è particolarmente resistente né flessibile {{c:lefteri:142}}."
+ ],
+ "applicazioni": [
+  "In passato era il materiale dei bicchieri usa e getta e delle vaschette per alimenti, oggi spesso sostituiti dalla carta accoppiata, e degli imballaggi. È stato usato anche in edilizia: nei Paesi Bassi come piattaforma galleggiante, nel Regno Unito per una casa fatta interamente di EPS. In orticoltura serve a controllare la temperatura intorno alle radici {{c:lefteri:143}}.",
+  "In generale gli espansi polimerici servono dove i materiali compatti non vanno bene: isolamento termico e acustico, imballaggi antiurto, sistemi di galleggiamento {{c:delcurto:307}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "espansione di perle con vapore e pentano, poi stampaggio con vapore"
+   },
+   {
+    "nome": "estrusione e termoformatura in vaschette",
+    "gemello": "termoformatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:142}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori {{c:lefteri:143}}.",
+  "**Costo.** 1,70 €/kg {{c:lefteri:143}}.",
+  "**Sostenibilità.** Pur essendo per il 98% aria, è visto come poco ecologico, anche se nella sua produzione non si sono mai usati CFC o HCFC. Negli ultimi anni sono nati servizi di raccolta: gli scarti si compattano e si stampano di nuovo, oppure si macinano per nuovi prodotti {{c:lefteri:142}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Polimeri espansi, cioè solidi cellulari, a base di polistirene, un polimero amorfo {{c:delcurto:271}} {{c:delcurto:307}}."
+}

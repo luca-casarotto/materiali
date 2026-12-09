@@ -1,0 +1,116 @@
+{
+ "tipo": "approfondimento",
+ "slug": "sollecitazioni",
+ "titolo": "Le sollecitazioni su un oggetto",
+ "descrizione": "Forze, momenti, equilibrio, vincoli e azioni interne: come si capisce dove un oggetto rischia di rompersi.",
+ "sintesi": "Prima di scegliere materiale e spessori bisogna capire quali forze agiscono su un oggetto e come si trasmettono al suo interno {{c:delcurto:52-53}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Il caso della sedia",
+   "paragrafi": [
+    "Quando ci si siede, il peso del corpo comprime le gambe della sedia: su ciascuna agisce circa un quarto del peso. Appoggiando la schiena, lo schienale tende a ruotare e sollecita il collegamento con la seduta, che è il punto critico {{c:delcurto:52}}.",
+    "Le sedie in metallo hanno gambe sottili e di piccola sezione, quelle in plastica sezioni ampie e nervature, quelle in legno o in vetro stanno in mezzo. Non è un caso: forme e spessori dipendono dalle forze in gioco e dalla rigidità e resistenza del materiale {{c:delcurto:52}}.",
+    "Per arrivare al dimensionamento servono cinque concetti: forza, momento, equazioni della statica, reazioni vincolari e azioni interne. Il passo successivo è nella pagina {{l:dimensionamento|Il dimensionamento}} {{c:delcurto:53}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Forza e peso",
+   "voci": [
+    {
+     "nome": "Forza",
+     "paragrafi": [
+      "È il prodotto di una massa per un’accelerazione, F = m · a. È un vettore: ha un’intensità, una direzione e un verso, e si disegna con una freccia lunga in proporzione al suo valore {{c:delcurto:53-55}}."
+     ]
+    },
+    {
+     "nome": "Newton e kg forza",
+     "paragrafi": [
+      "L’unità di misura della forza è il newton (N). Il vecchio kg forza è il peso di 1 kg sulla Terra, dove l’accelerazione di gravità è 9,81 m/s²: per passare da kg forza a newton si moltiplica per 9,81, che nei conti approssimati diventa 10 {{c:delcurto:53-54}}.",
+      "Per ricordarlo: una persona di circa 70 kg pesa circa 700 N {{c:delcurto:55}}."
+     ]
+    },
+    {
+     "nome": "Multipli",
+     "paragrafi": [
+      "Il newton è piccolo, quindi si usano spesso i multipli: 1 kN = 1000 N, 1 MN = un milione di newton, 1 GN = un miliardo {{c:delcurto:55}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "schema",
+   "id": "momentoBraccio",
+   "titolo": "Il momento di una forza",
+   "intro": [
+    "Per svitare un bullone con una chiave inglese si può spingere più forte oppure spostare la mano verso la fine del manico: l’effetto di rotazione cresce con la forza e con il braccio {{c:delcurto:58}}.",
+    "Il {{t:momento|effetto di rotazione di una forza rispetto a un punto: forza per braccio, M = F × L}} vale M = F × L, dove L è la distanza tra il punto e la retta della forza, misurata in perpendicolare. Si misura in N · m oppure, nei conti, in N · mm: 1 N · m = 1000 N · mm {{c:delcurto:59}}."
+   ],
+   "didascalia": "Schema del momento applicato da una chiave inglese {{c:delcurto:58-59}}.",
+   "dopo": [
+    "Se la forza passa per il centro del bullone il braccio è nullo, e anche il momento: si spinge o si tira, ma non si svita {{c:delcurto:58-59}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Le equazioni della statica",
+   "paragrafi": [
+    "Un oggetto fermo non trasla e non ruota. Valgono quindi tre uguaglianze: forze verso destra uguali a quelle verso sinistra, forze verso l’alto uguali a quelle verso il basso, momenti orari uguali a quelli antiorari rispetto a un punto qualsiasi {{c:delcurto:62-63}}.",
+    "Con la terza si verifica il ribaltamento. Un tavolo con piano rotondo di 120 cm, alto 80 cm, pesa 200 N e porta un carico di 300 N sul bordo: scrivendo l’equilibrio dei momenti attorno al bordo della base, risulta che la base deve avere un diametro di almeno 72 cm {{c:delcurto:63}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Vincoli e reazioni",
+   "intro": [
+    "Gli oggetti sono sempre collegati a terra o ad altri oggetti. Un vincolo impedisce un movimento rispondendo con una forza uguale e contraria, detta reazione vincolare; senza carico la reazione è nulla {{c:delcurto:64}}."
+   ],
+   "voci": [
+    {
+     "nome": "Appoggio",
+     "paragrafi": [
+      "Dà solo una forza perpendicolare al piano, diretta verso l’alto {{c:delcurto:64}}.",
+      "Una trave lunga 2 m su due appoggi porta 200 N a tre quarti della lunghezza dall’appoggio di sinistra: le reazioni valgono 150 N a destra e 50 N a sinistra. L’appoggio più vicino al carico ne porta di più {{c:delcurto:66}}."
+     ]
+    },
+    {
+     "nome": "Incastro",
+     "paragrafi": [
+      "Un {{t:incastro|vincolo che blocca ogni movimento: reagisce con una forza verticale, una orizzontale e un momento}} impedisce di traslare e di ruotare {{c:delcurto:64}} {{c:delcurto:66}}.",
+      "Sono incastri una barra cementata in un muro, un palo della luce, lo schienale di una sedia rispetto alla seduta, la gamba centrale di un tavolo con una base larga {{c:delcurto:67}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le azioni interne",
+   "intro": [
+    "Le forze applicate si trasmettono dentro l’oggetto e possono romperlo. In ogni sezione agiscono tre azioni interne {{c:delcurto:67}}."
+   ],
+   "voci": [
+    {
+     "nome": "Azione normale N",
+     "paragrafi": [
+      "È diretta lungo l’asse dell’oggetto: tira o comprime. Nel tiro alla fune, se le due squadre tirano con 1000 N ciascuna, la fune è sollecitata da 1000 N, non da zero né da 2000 {{c:delcurto:67-68}}."
+     ],
+     "progetto": "È facile da calcolare e di rado è la più critica {{c:delcurto:67}}."
+    },
+    {
+     "nome": "Taglio T",
+     "paragrafi": [
+      "È perpendicolare all’asse. È la meno intuitiva e nei calcoli semplici si trascura {{c:delcurto:67}}."
+     ]
+    },
+    {
+     "nome": "Momento flettente M",
+     "paragrafi": [
+      "Fa ruotare le sezioni e inflette l’oggetto. È l’azione che più spesso decide il progetto {{c:delcurto:67}}.",
+      "Trave su due appoggi caricata al centro: il momento è nullo agli appoggi e massimo al centro, dove vale F × L/4 e dove la trave si spezza. Asta incastrata caricata all’estremo: il momento massimo è nell’incastro e vale F × L {{c:delcurto:69}}."
+     ]
+    }
+   ]
+  }
+ ]
+}

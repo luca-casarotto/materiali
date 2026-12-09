@@ -1,0 +1,345 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 32) scrive che il Myanmar ha le foreste native più estese «in Indonesia»: la frase sembra corrotta. Qui si riporta solo che l’Indonesia gestisce piantagioni di Stato, come conferma la p. 33.",
+  "Il Del Curto nomina il teak solo come esempio di legno duro (p. 227): la sua colonna è n.d."
+ ],
+ "slug": "teak",
+ "nome": "Teak",
+ "sigla": "",
+ "nomeOriginale": "Teak (Tectona grandis)",
+ "sintesi": "Un legno oleoso per natura: resiste alle intemperie e agli acidi senza preservanti, ma costa circa cinque volte la quercia {{c:lefteri:32}} {{c:lefteri:33}}.",
+ "inBreve": [
+  "Il teak unisce in modo raro proprietà fisiche e meccaniche. Ha densità e durezza medie, ma a distinguerlo è l’oleosità naturale, che si sente al tatto: gli dà resistenza alle intemperie, lo rende indipendente dai preservanti e privo di manutenzione. Ha una venatura bruna, tigrata e sciropposa e un odore caratteristico, soprattutto appena tagliato: appartiene alla famiglia aromatica delle Lamiacee, la stessa di salvia, origano, basilico e rosmarino {{c:lefteri:32}}.",
+  "È tra i legni più solidi e durevoli: si racconta che lo si indurisse seppellendolo per anni nella terra umida, per costruire le giunche cinesi. Come sa chi ha mobili da giardino in teak, senza oliatura regolare il caldo colore bruno diventa grigio argento. C’è anche un lato più serio: con l’aumento dei consumi soffrono le foreste native del Myanmar, mentre l’Indonesia gestisce piantagioni di Stato {{c:lefteri:32}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Ha densità media, 630–720 kg/m³, buona durezza, una stabilità dimensionale eccellente in un ampio intervallo di temperature e buona resistenza agli agenti chimici; è relativamente fragile e moderatamente facile da lavorare {{c:lefteri:33}}.",
+   "Si curva a vapore con raggi moderati. Gli oli naturali che chiudono i pori, motivo della sua resistenza alle intemperie, gli impediscono di accettare bene lacche, vernici e mordenti. Essendo fragile, non va bene per manici di utensili o articoli sportivi che chiedono resistenza agli urti o alla flessione {{c:lefteri:32}}.",
+   "È uno dei tipici legni duri tropicali {{c:delcurto:227}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre latifoglie",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei tredici legni di latifoglia {{c:lefteri:25-49}}. Per il teak la barra arriva al valore più alto dell’intervallo. Per la balsa le due fonti non coincidono, e compaiono entrambe {{cv:lefteri:47}} {{cv:delcurto:231}}.",
+   "voci": [
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     }
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     }
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720,
+     "evidenzia": true
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     }
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Balsa (2015)",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     },
+     "numero": 200
+    },
+    {
+     "nome": "Balsa (2014)",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "630–720",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 33
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buona durezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 33
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "relativamente fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 33
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "stabile in un ampio intervallo di temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 33
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste alle intemperie, all’acqua salata e agli acidi senza preservanti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "32-33"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bruno dorato e tigrato; all’aperto diventa grigio argento",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "32-33"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "circa 5 volte la quercia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 33
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha una buona durezza {{c:lefteri:32}}.",
+  "Si curva bene a vapore {{c:lefteri:32}}.",
+  "Resiste bene agli agenti chimici {{c:lefteri:32}}."
+ ],
+ "contro": [
+  "È relativamente fragile {{c:lefteri:32}}.",
+  "Ha problemi di sostenibilità in India e Indonesia {{c:lefteri:32}}.",
+  "Non accetta bene le finiture {{c:lefteri:32}}."
+ ],
+ "applicazioni": [
+  "Resistentissimo, è adatto all’esterno e alle zone abrasive, come vicino all’acqua salata: ponti delle barche, costruzioni, banchine e ponti. È molto usato per mobili da giardino e da parco: il colore passa nel tempo dal bruno dorato al grigio argento, ma non servono preservanti, che anzi non accetta. Si usa anche dove serve resistenza agli acidi, come condotti e vasche chimiche e banconi da laboratorio; nel Sud-est asiatico ha anche usi medicinali {{c:lefteri:33}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "curvatura a vapore",
+    "gemello": "curvatura-vapore"
+   },
+   {
+    "nome": "lavorazione meccanica",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:32}} {{c:lefteri:33}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È originario dell’India e del Sud-est asiatico; la maggior parte del teak mondiale viene dal Myanmar, ma anche le foreste gestite dell’Indonesia ne producono {{c:lefteri:33}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: costa circa cinque volte la {{l:quercia|quercia}} ed è detto il “platino dei legni” {{c:lefteri:33}}.",
+  "**Sostenibilità.** Servono circa 100 anni perché il teak maturi. Gli alberi sono comuni, ma le foreste native di India e Myanmar sono minacciate dallo sfruttamento eccessivo; il Myanmar ha vietato l’export di tronchi grezzi, ma il contrabbando è diffuso. Per l’IUCN il teak è comunque “a rischio minimo”. Nel Sud-est asiatico c’è un mercato di teak recuperato da vecchi magazzini e trasformato in mobili {{c:lefteri:32}}."
+ ],
+ "famiglia": "Legni di latifoglia, detti legni duri: vengono dalle angiosperme e sono il 60% della produzione mondiale di legno {{c:delcurto:227}}."
+}

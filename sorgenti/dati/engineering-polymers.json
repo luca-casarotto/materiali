@@ -1,0 +1,591 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "engineering-polymers",
+ "titolo": "Polimeri tecnici",
+ "originale": "Oil-based — Engineering Polymers",
+ "descrizione": "Ventuno polimeri tecnici: costo, temperature caratteristiche, densità.",
+ "sintesi": "Ventuno plastiche usate dove servono prestazioni particolari: tenacità, resistenza al calore o agli agenti chimici, trasparenza, basso attrito {{c:lefteri:98-139}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Sono materiali scelti per una prestazione: il {{l:pc|PC}} per la trasparenza e la tenacità, la PA per il basso attrito e la resistenza all’abrasione, il {{l:peek|PEEK}} perché conserva le sue proprietà fino a 300 °C, il {{l:ptfe|PTFE}} perché non si attacca a nulla e resiste agli agenti chimici {{c:lefteri:117}} {{c:lefteri:113}} {{c:lefteri:119}} {{c:lefteri:131}}.",
+    "Molti sono termoplastici riciclabili, come {{l:abs|ABS}}, PC, PA e {{l:pom|POM}} {{c:lefteri:98}} {{c:lefteri:117}} {{c:lefteri:113}} {{c:lefteri:124}}. Melammina, {{l:fenolica|resina fenolica}} e {{l:urea-formaldeide|urea-formaldeide}} sono invece termoindurenti: non si possono rifondere né riformare {{c:lefteri:110}} {{c:lefteri:120}} {{c:lefteri:138}}. Anche il {{l:silicone|silicone}} non è riciclabile {{c:lefteri:132}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le ventuno schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:98-139}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto costano",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg; dove la fonte dà un intervallo la barra arriva al valore più alto. La scala è logaritmica perché il PEEK costa decine di volte più degli altri {{c:lefteri:98-139}}. Per LCP, PPSU e SMMA la fonte dà solo indicazioni qualitative {{c:lefteri:109}} {{c:lefteri:127}} {{c:lefteri:135}}.",
+   "voci": [
+    {
+     "nome": "ABS",
+     "valore": {
+      "v": "1,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 99
+      }
+     }
+    },
+    {
+     "nome": "ASA",
+     "valore": {
+      "v": "3,80",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 101
+      }
+     }
+    },
+    {
+     "nome": "Acetato di cellulosa",
+     "valore": {
+      "v": "2–3",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 103
+      }
+     }
+    },
+    {
+     "nome": "EVA",
+     "valore": {
+      "v": "1,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 105
+      }
+     }
+    },
+    {
+     "nome": "Ionomeri",
+     "valore": {
+      "v": "2",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 107
+      }
+     }
+    },
+    {
+     "nome": "LCP",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "Melammina",
+     "valore": {
+      "v": "1,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 111
+      }
+     }
+    },
+    {
+     "nome": "PA (PA 6)",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 113
+      }
+     }
+    },
+    {
+     "nome": "PBT",
+     "valore": {
+      "v": "3,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 115
+      }
+     }
+    },
+    {
+     "nome": "PC",
+     "valore": {
+      "v": "2,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 117
+      }
+     }
+    },
+    {
+     "nome": "PEEK",
+     "valore": {
+      "v": "64",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 119
+      }
+     }
+    },
+    {
+     "nome": "Fenolica (PF)",
+     "valore": {
+      "v": "1,30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "PCL",
+     "valore": {
+      "v": "4–5",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 123
+      }
+     }
+    },
+    {
+     "nome": "POM",
+     "valore": {
+      "v": "2,35",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 125
+      }
+     }
+    },
+    {
+     "nome": "PPSU",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "PS",
+     "valore": {
+      "v": "1,30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 128
+      }
+     }
+    },
+    {
+     "nome": "PTFE",
+     "valore": {
+      "v": "10,25",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 131
+      }
+     }
+    },
+    {
+     "nome": "Silicone",
+     "valore": {
+      "v": "5–12",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 133
+      }
+     }
+    },
+    {
+     "nome": "SMMA",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "TPE",
+     "valore": {
+      "v": "13",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 137
+      }
+     }
+    },
+    {
+     "nome": "Urea-formaldeide",
+     "valore": {
+      "v": "0,64",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 139
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "finestre",
+   "titolo": "Le temperature caratteristiche",
+   "didascalia": "Per sei polimeri: la transizione vetrosa Tg e, per i semicristallini, la fusione Tm. PS e PC sono amorfi e hanno solo la Tg {{c:delcurto:271}} {{c:delcurto:273}} {{c:delcurto:290}} {{c:delcurto:292}} {{c:delcurto:294-295}}.",
+   "voci": [
+    {
+     "nome": "PS",
+     "tg": {
+      "v": "100",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 271
+      }
+     },
+     "tm": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "PC",
+     "tg": {
+      "v": "150",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 273
+      }
+     },
+     "tm": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "PA",
+     "tg": {
+      "v": "circa 60",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     },
+     "tm": {
+      "v": "180–260",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     },
+     "tmNumero": 260
+    },
+    {
+     "nome": "POM",
+     "tg": {
+      "v": "−70",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 292
+      }
+     },
+     "tm": {
+      "v": "175",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 292
+      }
+     }
+    },
+    {
+     "nome": "PBT",
+     "tg": {
+      "v": "20–50",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 294
+      }
+     },
+     "tm": {
+      "v": "230",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 294
+      }
+     }
+    },
+    {
+     "nome": "PTFE",
+     "tg": {
+      "v": "−90",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 295
+      }
+     },
+     "tm": {
+      "v": "330",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 295
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Densità e costo di sei polimeri",
+   "colonne": [
+    "Polimero",
+    "Densità",
+    "Costo"
+   ],
+   "intro": [
+    "Per sei polimeri sono disponibili anche densità e prezzo in euro. Quando i prezzi delle due fonti non coincidono li riportiamo entrambi, ciascuno con la sua fonte {{c:delcurto:271-295}}."
+   ],
+   "righe": [
+    {
+     "slug": "ps",
+     "nome": "PS",
+     "celle": [
+      [
+       {
+        "v": "1,04",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 271
+        }
+       }
+      ],
+      [
+       {
+        "v": "1,30",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 128
+        }
+       },
+       {
+        "v": "1,6",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 271
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "slug": "pc",
+     "nome": "PC",
+     "celle": [
+      [
+       {
+        "v": "1,2",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 273
+        }
+       }
+      ],
+      [
+       {
+        "v": "2,90",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 117
+        }
+       },
+       {
+        "v": "3,50",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 273
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "slug": "pa",
+     "nome": "PA",
+     "celle": [
+      [
+       {
+        "v": "1,13 (PA 6)",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 290
+        }
+       }
+      ],
+      [
+       {
+        "v": "2,55",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 113
+        },
+        "nota": "PA 6"
+       },
+       {
+        "v": "1,5–2,5",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 290
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "slug": "pom",
+     "nome": "POM",
+     "celle": [
+      [
+       {
+        "v": "1,42",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 292
+        }
+       }
+      ],
+      [
+       {
+        "v": "2,35",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 125
+        }
+       },
+       {
+        "v": "2,50",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 292
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "slug": "pbt",
+     "nome": "PBT",
+     "celle": [
+      [
+       {
+        "v": "1,31",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 294
+        }
+       }
+      ],
+      [
+       {
+        "v": "3,20",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 115
+        }
+       },
+       {
+        "v": "2,50–4,20",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 294
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "slug": "ptfe",
+     "nome": "PTFE",
+     "celle": [
+      [
+       {
+        "v": "2,1–2,3",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 295
+        }
+       }
+      ],
+      [
+       {
+        "v": "10,25",
+        "u": "£/kg",
+        "fonte": {
+         "libro": "lefteri",
+         "pagina": 131
+        }
+       },
+       {
+        "v": "circa 12",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 295
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "La poliammide e l’acqua",
+   "paragrafi": [
+    "La {{l:pa|poliammide}} assorbe acqua, e questo ne cambia le dimensioni e le proprietà {{c:lefteri:113}}. Quanto ne assorbe dipende dal tipo: in aria al 50% di umidità la PA 6 arriva al 2,7% e la PA 12 allo 0,7%; immerse fino a saturazione, al 9,5% e all’1,5% {{c:delcurto:290}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "PBT: il costo Del Curto è 2,50–4,20 €/kg a p. 294 e 2,50–4 €/kg nella Tab. 13.6 a p. 297; si usa il valore del testo."
+ ]
+}

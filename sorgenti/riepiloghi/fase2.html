@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: tre pagine pilota come tre campioni di materiale, ciascuno con il suo cartellino
+   PICTURE: barra delle 139 pagine con le 3 costruite; tre cartellini con cifre
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · checkpoint Fase 2 · aggiornato il 7 dicembre 2026</p>
+<h1>Le tre pagine pilota sono pronte: 3 di 139</h1>
+<p>Il piano è aggiornato con le tue risposte: curatori come indicati, sito in locale nella cartella <code>materiali-design/</code>, processi esclusi, nomi approvati, solo 8 approfondimenti. Le pagine previste scendono da 153 a <strong>139</strong>.</p>
+<p>Le tre pilota coprono i tre modelli principali: una scheda, una sottocategoria e un approfondimento. Le genera <code>node build.js</code> dai file JSON, e la build si ferma se un valore o un paragrafo non ha la fonte.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 3 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le tre costruite.</p>
+<div class="figs">
+<div><b>256</b><small>valori, ciascuno con libro e pagina</small></div>
+<div><b>13</b><small>valori «n.d.» (assenti nel libro)</small></div>
+<div><b>2</b><small>conflitti tra valori, mostrati entrambi</small></div>
+<div><b>6</b><small>dubbi sulle fonti, da vedere insieme</small></div>
+<div><b>14</b><small>termini tecnici spiegati alla prima comparsa, con la definizione visibile nel testo</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Revisioni del 7 dicembre</h2>
+<ul>
+<li><strong>Niente sezione «Riferimenti»:</strong> le fonti sono nel piede di ogni pagina, insieme alla nota «Le informazioni variabili nel tempo, come i prezzi, fanno riferimento al 2014/15» e al credito del progetto (prof. Luca Casarotto, Università Iuav di Venezia, realizzato con Claude). La build controlla che il piede ci sia.</li>
+<li><strong>Citazioni:</strong> nel testo non ci sono più citazioni tra parentesi. Ogni paragrafo e ogni valore conserva libro e pagina nei dati, e la build si ferma ancora se una fonte manca (provato: codice di uscita 1).</li>
+<li><strong>Nessun «secondo il Del Curto» o «il Lefteri» nei testi:</strong> le frasi parlano solo dei contenuti. Il riquadro «Il Del Curto aggiunge» della scheda ora si chiama «Com'è fatto».</li>
+<li><strong>Solo euro:</strong> i prezzi in sterline sono convertiti in €/kg al cambio medio 2014–2015 (1 sterlina = 1,3055 €, media dei cambi medi annui BCE 2014 e 2015). Nei dati resta il valore originale; ogni valore convertito lo dice in una nota. La build si ferma se nella pagina compare il simbolo della sterlina.</li>
+<li><strong>Restano i nomi dei libri in due punti oltre al piede:</strong> le intestazioni delle due colonne della tabella delle proprietà nella scheda; i valori in conflitto (densità e costo del PE, numero dei «polimeri di massa»).</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Le tre pagine</h2>
+<div class="cards">
+<div class="card"><p class="tipo">Scheda · <code>pp.html</code></p><h3>PP – Polipropilene</h3>
+<ul><li>Le 8 sezioni nell'ordine previsto; la build controlla che l'ordine sia rispettato.</li>
+<li>La tabella delle proprietà ha 15 righe fisse e due colonne separate, Lefteri e Del Curto, senza medie. Una terza colonna spiega che cosa significa ogni valore per il progetto.</li>
+<li>Ci sono due schemi: la scala delle temperature, disegnata con i valori della tabella (Tg, Tm, T max, rammollimento), e la cerniera a film animata, con il pulsante di pausa.</li>
+<li>Il riquadro «Il Del Curto aggiunge» riporta Tg e Tm e i due fatti segnalati dal libro: il PP è tenace a temperatura ambiente e fragile al freddo.</li>
+<li>La riga «Si lavora con…» elenca quattro processi; tre hanno la pagina corrispondente nel sito gemello. Per ora restano senza link.</li></ul></div>
+<div class="card"><p class="tipo">Sottocategoria · <code>commodity-polymers.html</code></p><h3>Polimeri di largo consumo</h3>
+<ul><li>Elenca le 9 voci del Lefteri; quelle non ancora scritte sono segnate «in preparazione».</li>
+<li>Un grafico mostra il costo in £/kg secondo il Lefteri: 7 valori e 2 «n.d.».</li>
+<li>Un secondo grafico mostra Tg e Tm di PE, PP, PET, PVC e PMMA secondo il Del Curto.</li>
+<li>Una tabella riporta struttura, densità e costo secondo il Del Curto; per il PE compaiono entrambi i valori in conflitto.</li>
+<li>Una parte confronta le due classificazioni: per il Lefteri le plastiche «di largo consumo», per il Del Curto i polimeri «di massa».</li></ul></div>
+<div class="card"><p class="tipo">Approfondimento · <code>proprieta.html</code></p><h3>Le proprietà dei materiali</h3>
+<ul><li>Si apre con il caso della padella e collega ogni requisito alla sua proprietà (Tab. 3.1).</li>
+<li>La curva sforzo-deformazione è interattiva: si passa da elastico a elasto-plastico, con animazione e pausa.</li>
+<li>Le 12 proprietà hanno ciascuna una riga «Per il progetto».</li>
+<li>Il grafico dei dodici materiali ha un selettore con 8 proprietà numeriche e la tabella completa sotto.</li>
+<li>Le tabelle 3.1–3.6 sono trascritte dalle immagini delle pagine, non dall'OCR.</li></ul></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Controlli fatti (con il risultato del comando)</h2>
+<ul class="check">
+<li><code>node build.js</code> → «Controlli superati». La build controlla:
+<ul>
+<li>che ogni valore e ogni paragrafo abbiano una fonte;</li>
+<li>che le pagine del Del Curto esistano nella mappa e quelle del Lefteri stiano tra 9 e 248;</li>
+<li>gli slug, i collegamenti e le ancore;</li>
+<li>che la sezione Riferimenti non sia vuota e che le sezioni della scheda siano in ordine;</li>
+<li>i media vietati, le unità SI e la pausa delle animazioni.</li>
+</ul></li>
+<li>Prova di errore: in una copia dei dati ho tolto una fonte e ho aggiunto una pagina 24 mancante, un paragrafo senza fonte, uno slug inventato e «lbs». La build si è fermata con 6 errori e codice di uscita 1.</li>
+<li>La ricerca di video, iframe, WebGL, canvas, img, gif, mp4 e webm nell'output non trova nulla; nemmeno quella delle unità imperiali. Lo stile del sito gemello è copiato senza il blocco 3D.</li>
+<li>Prova nel browser con un server locale temporaneo:
+<ul>
+<li>il selettore e la curva funzionano, la pausa ferma l'animazione e la console non mostra errori;</li>
+<li>a 375 px la pagina non scorre in orizzontale;</li>
+<li>un controllo automatico delle etichette SVG non trova sovrapposizioni dopo le correzioni.</li>
+</ul></li>
+<li>Ogni numero viene da un'immagine controllata a vista: Del Curto pp. 27, 30–32, 36–38, 44, 46, 248, 255, 262, 269–270, 272, 285, 287–289, 294 e 297. Nessun dubbio di lettura OCR resta aperto per queste pagine. Il Lefteri ha uno strato di testo, quindi non serve l'OCR.</li>
+<li>Le deduzioni che nessuno dei due libri scrive sono state tolte. Per esempio non scrivo «quindi è tenace» se la pagina dà solo i due fatti; resta il nesso solo dove il libro lo scrive (p. 280).</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Conflitti tra le fonti</h2>
+<table class="stack">
+<thead><tr><th>Dato</th><th>Valori riportati</th><th>Come appare nel sito</th></tr></thead>
+<tbody>
+<tr><td>Densità del PE</td><td>0,915–0,960 g/cm³ (Del Curto p. 285) · 0,9 kg/dm³ (Del Curto p. 30)</td><td>entrambi, con pagina</td></tr>
+<tr><td>Costo del PE</td><td>circa 1,3 €/kg (p. 285) · 1,30 €/kg (p. 297) · 1,10 €/kg (p. 32)</td><td>tutti e tre, nessuna media</td></tr>
+<tr><td>PP: rammollimento e fusione</td><td>160 °C (Lefteri p. 150) · Tm circa 165 °C (Del Curto p. 287)</td><td>non è un conflitto: sono grandezze diverse, su righe separate</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Dubbi sulle fonti, che non ho «corretto»</h2>
+<ol>
+<li><span class="tag">Lefteri p. 140</span> Nella voce EPP una frase dice l'EPS «molto meno fragile». Sembra riferita all'EPP, perché a p. 142 l'EPS è descritto come meno prestazionale. Non la riporto.</li>
+<li><span class="tag">Lefteri p. 146</span> Il sottotitolo della voce PET dà un nome alternativo («aka Polythene») che il resto del libro non associa al PET. Non lo riporto.</li>
+<li><span class="tag">Del Curto pp. 248 / 269, 285</span> I polimeri «di massa» sono cinque a p. 248 e quattro alle pp. 269 e 285. Nel sito ci sono entrambe le versioni.</li>
+<li><span class="tag">Del Curto p. 44</span> Le lettere A e B sono invertite tra il testo e la Fig. 3.19. Nel sito non uso le lettere.</li>
+<li><span class="tag">Del Curto Tab. 3.5</span> La tabella usa «Ottimo conduttore», un livello che non è nella scala a quattro livelli del testo. Lo riporto così, con una nota.</li>
+<li><span class="tag">Del Curto Tab. 3.5</span> L'acciaio inossidabile è «non magnetico», mentre il testo precisa che lo sono solo gli austenitici. Lo riporto così.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Scelte da confermare</h2>
+<ol>
+<li><strong>Risposta 2:</strong> l'ho letta come «il sito resta in locale, nella cartella <code>materiali-design/</code>». L'indirizzo del sito dei processi è un'impostazione vuota, quindi «Si lavora con…» è solo testo. Ogni processo ha già il nome della pagina corrispondente nel sito gemello: basta inserire l'indirizzo e i link compaiono.</li>
+<li><strong>Prezzi:</strong> le sterline del Lefteri e gli euro del Del Curto restano separati, senza conversioni. I dollari sono esclusi.</li>
+<li><strong>Testo:</strong> è riformulato e raggruppato per temi, non tradotto voce per voce. Non ci sono citazioni letterali.</li>
+<li><strong>Schede senza dati del Del Curto (circa 65, livello C):</strong> con la tabella fissa a 15 righe la colonna del Del Curto sarebbe quasi tutta «n.d.». Possibili scelte: tenere tutte le righe come ora; nascondere solo le righe vuote in entrambe le colonne; nascondere la colonna del Del Curto con una nota «nessun dato nel Del Curto».</li>
+<li><strong>Fase 3, gruppo 1 (~15 pagine):</strong> home, 3 sezioni e 11 sottocategorie restanti.</li>
+</ol>
+<p class="mute">File: piano.md · build.js · dati/ (manifest, config, pp, commodity-polymers, proprieta) · modelli/ · materiali-design/ · rapporto-build.json</p>
+</section>
+<script>{const s=document.getElementById('strip');let h='';for(let i=0;i<139;i++)h+=`<i class="${i<3?'f':''}"></i>`;s.innerHTML=h;}</script>
+</body>
+</html>

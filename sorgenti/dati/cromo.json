@@ -1,0 +1,332 @@
+{
+ "tipo": "scheda",
+ "slug": "cromo",
+ "nome": "Cromo",
+ "sigla": "Cr",
+ "nomeOriginale": "Chromium (Cr)",
+ "sintesi": "Un metallo duro e grigio che si lucida a specchio e resiste alla corrosione: si usa soprattutto come rivestimento e come elemento di lega degli acciai inossidabili {{c:lefteri:170}}.",
+ "inBreve": [
+  "La sua caratteristica più evidente è la lucentezza. Come materia prima è un metallo duro e grigio, con un alto punto di fusione, che si può lucidare fino a una brillantezza straordinaria, come sa ogni appassionato di auto d’epoca {{c:lefteri:170}}.",
+  "Resiste molto bene alla corrosione perché impedisce all’ossigeno di diffondere nelle superfici che riveste: si sono trovate spade e bulloni rivestiti di cromo di 2000 anni fa senza traccia di ruggine. Per questo è il rivestimento protettivo e decorativo di moltissimi prodotti in metallo {{c:lefteri:170}}.",
+  "Negli acciai inossidabili ne serve almeno il 12% perché il metallo si possa {{l:corrosione|passivare}}: sulla superficie si forma un film di ossido sottilissimo e invisibile che lo protegge dalla corrosione {{c:delcurto:124-125}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La forma più comune del cromo metallico è come elemento di lega dell’{{l:acciaio-inox|acciaio inossidabile}}, dove ne aumenta la durezza {{c:lefteri:170}}. Negli inossidabili ferritici il cromo va dall’11,5 al 27%; il tipo più usato, l’AISI 430, ne contiene il 17% {{c:delcurto:127}}.",
+   "Si lega anche con {{l:rame|rame}}, {{l:molibdeno|molibdeno}} e vanadio, e con l’{{l:acciaio|acciaio}} per gli acciai al cromo {{c:lefteri:171}}.",
+   "Come rivestimento decorativo, per distinguerlo dalle cromature tecniche, si stende spesso sopra uno strato di {{l:nichel|nichel}} lucido e dà la finitura brillante, a specchio, che tutti conoscono {{c:lefteri:170}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costa il cromo rispetto agli altri metalli non ferrosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei metalli non ferrosi meno costosi, esclusi oro, argento e platino {{c:lefteri:167-193}}. Dove la fonte dà un intervallo la barra arriva al valore più alto; i prezzi di peltro e nichel sono da verificare. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Neodimio",
+     "valore": {
+      "v": "51",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 185
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Fibra di carbonio",
+     "valore": {
+      "v": "22,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 191
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "22",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 187
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "13,80",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "4,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 169
+      }
+     }
+    },
+    {
+     "nome": "Grafite",
+     "valore": {
+      "v": "0,32–2,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 193
+      }
+     }
+    },
+    {
+     "nome": "Leghe di magnesio",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Ottone e bronzo",
+     "valore": {
+      "v": "2,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 167
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "1,15",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 189
+      }
+     }
+    },
+    {
+     "nome": "Cromo",
+     "valore": {
+      "v": "0,36",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 171
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "alto punto di fusione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 170
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "170-171"
+    }
+   },
+   "delcurto": {
+    "v": "negli inossidabili, almeno il 12% di cromo rende il metallo passivabile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "124-125"
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida a specchio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 170
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "0,36",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 171
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È molto duro {{c:lefteri:170-171}}.",
+  "Resiste alla corrosione {{c:lefteri:170}}.",
+  "Costa poco {{c:lefteri:170}}.",
+  "Dà una finitura decorativa molto brillante {{c:lefteri:170}}."
+ ],
+ "contro": [
+  "Alcuni processi di cromatura producono sostanze tossiche {{c:lefteri:170}}."
+ ],
+ "applicazioni": [
+  "La cromatura decorativa è stata usata per moltissime parti delle auto, dalle maniglie delle portiere ai paraurti, e poi per biciclette, mobili e maniglie. In lega con l’acciaio al vanadio si usa per attrezzi come le chiavi inglesi, con il nichel per gli elettrodi delle candele. Oggi però molti produttori lo evitano per le sostanze tossiche legate alla cromatura {{c:lefteri:171}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "cromatura per elettrodeposizione",
+    "gemello": "galvanostegia"
+   }
+  ],
+  "fonte": "{{c:lefteri:170}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È ampiamente disponibile {{c:lefteri:171}}. È però meno abbondante del {{l:titanio|titanio}} {{c:delcurto:136}}.",
+  "**Costo.** 0,47 €/kg {{c:lefteri:171}}.",
+  "**Sostenibilità.** Il cromo esavalente è cancerogeno ed estremamente tossico: per questo i metodi di cromatura moderni usano il cromo trivalente {{c:lefteri:170}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 170) dà per lo strato di cromo decorativo uno spessore di 0,0006 cm nel testo e di 0,3 micron nel riquadro sulla produzione: le due cifre non coincidono (0,0006 cm sono 6 micron). Nessuna delle due è stata riportata."
+ ],
+ "famiglia": "Metalli non ferrosi; negli acciai inossidabili è l’elemento di lega principale {{c:delcurto:124}}."
+}

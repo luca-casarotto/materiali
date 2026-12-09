@@ -1,0 +1,316 @@
+{
+ "tipo": "scheda",
+ "slug": "stagno",
+ "nome": "Stagno",
+ "sigla": "Sn",
+ "nomeOriginale": "Tin (Sn)",
+ "sintesi": "Un metallo tenero e malleabile che fonde a bassa temperatura e protegge l’acciaio dalla corrosione: è il metallo della latta e delle saldature {{c:lefteri:180-181}}.",
+ "inBreve": [
+  "Come la carta, lo stagno è entrato nella lingua comune: in inglese un suono metallico e povero si dice «di stagno». Anche per questo non è un materiale legato a un’idea di valore, e non ha le associazioni forti di altri metalli, come l’{{l:alluminio|alluminio}} con il design contemporaneo o il {{l:rame|rame}} con le cucine tradizionali {{c:lefteri:180}}.",
+  "Oltre a essere il componente principale del {{l:peltro|peltro}}, si usa moltissimo negli imballaggi: una scatola di metallo è quasi sempre in banda stagnata, cioè {{l:acciaio|acciaio}} rivestito di stagno sui due lati, che così resiste bene alla corrosione {{c:lefteri:180}}.",
+  "Nel bronzo è lo stagno, legato al rame, ad aumentare la durezza, la resistenza all’usura e la resistenza alla corrosione in acqua di mare {{c:delcurto:132}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È tenero e molto malleabile, si lega facilmente con altri metalli e fonde a soli 232 °C {{c:lefteri:181}}. Non rivestito si confonde facilmente con l’alluminio, per il colore bianco, pallido e lucente {{c:lefteri:180}}.",
+   "Una sua curiosità è che quando lo si piega emette un suono, il «grido dello stagno», prodotto dai cristalli che si deformano {{c:lefteri:180}}.",
+   "È alla base di molte leghe: il peltro ne contiene di solito più dell’85%, il metallo di Field circa il 17%, e si trova nel bronzo {{c:lefteri:181}}; nei bronzi lo stagno arriva di norma al 12%, a volte al 25% {{c:delcurto:132}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove fonde lo stagno",
+   "unita": "°C",
+   "didascalia": "Temperatura di fusione di alcuni metalli e leghe {{c:lefteri:165-186}} {{c:delcurto:121}} {{c:delcurto:130}} {{c:delcurto:136}} {{c:delcurto:140}}.",
+   "voci": [
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "232",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "250",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "419,5",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 140
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "650",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "1083",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 130
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "1455",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 186
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1536",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "1768,3",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "3410",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "tenero e molto malleabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 181
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza alla corrosione, ma non agli acidi minerali",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 181
+    }
+   },
+   "delcurto": {
+    "v": "nel bronzo aumenta la resistenza alla corrosione in acqua di mare",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 132
+    }
+   },
+   "perIlProgetto": "Gli acidi che lo attaccano sono l’acido solforico, cloridrico e nitrico {{c:lefteri:181}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bianco, pallido e lucente, simile all’alluminio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 180
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "13,80",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 181
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha moltissimi usi {{c:lefteri:180}}.",
+  "Si lavora in molti modi {{c:lefteri:180}}.",
+  "Resiste alla corrosione {{c:lefteri:180}}.",
+  "Costa poco {{c:lefteri:180}}.",
+  "È riciclabile {{c:lefteri:180}}."
+ ],
+ "contro": [
+  "È percepito come un materiale di poco valore {{c:lefteri:180}}."
+ ],
+ "applicazioni": [
+  "Lo stagno si usa soprattutto per le saldature e per la banda stagnata; con il piombo ha uno dei punti di fusione più bassi tra i metalli. La banda stagnata è uno dei materiali preferiti per i giocattoli a molla; altri usi sono i vecchi tubetti del dentifricio, il rivestimento delle «latte» d’acciaio e il bagno liquido su cui si fa galleggiare il vetro per produrre il vetro float {{c:lefteri:181}}.",
+  "La lavorazione della banda stagnata, tagliata e piegata, è stata dal Trecento la base di una grande tradizione artigianale, e in banda stagnata si fanno ancora giocattoli semplici {{c:lefteri:180}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "saldatura dolce"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   },
+   {
+    "nome": "punzonatura",
+    "gemello": "punzonatura-tranciatura"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "fusione"
+   }
+  ],
+  "fonte": "{{c:lefteri:180}}"
+ },
+ "provenienza": [
+  "**Provenienza.** I maggiori produttori sono Cina e Indonesia, seguite da alcuni paesi sudamericani come Perù e Brasile {{c:lefteri:181}}.",
+  "**Costo.** 18,02 €/kg {{c:lefteri:181}}.",
+  "**Sostenibilità.** Lo stagno non è tossico ed è molto riciclato {{c:lefteri:180}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 180) scrive che l’imballaggio «accounts for about 90 per cent of its production», in una frase in cui non è chiaro se il soggetto sia lo stagno o la banda stagnata; la percentuale non è stata riportata."
+ ],
+ "famiglia": "Metalli non ferrosi; nel bronzo è l’elemento che si lega al rame {{c:delcurto:132}}."
+}

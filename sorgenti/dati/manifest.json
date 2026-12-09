@@ -1,0 +1,1393 @@
+[
+ {
+  "slug": "index",
+  "tipo": "home",
+  "titolo": "Materiali per il design"
+ },
+ {
+  "slug": "grown",
+  "tipo": "sezione",
+  "titolo": "Materiali coltivati"
+ },
+ {
+  "slug": "oil-based",
+  "tipo": "sezione",
+  "titolo": "Materiali da petrolio"
+ },
+ {
+  "slug": "mined",
+  "tipo": "sezione",
+  "titolo": "Materiali estratti"
+ },
+ {
+  "slug": "softwood",
+  "tipo": "sottocategoria",
+  "titolo": "Legni di conifera",
+  "sezione": "grown",
+  "originale": "Softwood"
+ },
+ {
+  "slug": "hardwood",
+  "tipo": "sottocategoria",
+  "titolo": "Legni di latifoglia",
+  "sezione": "grown",
+  "originale": "Hardwood"
+ },
+ {
+  "slug": "fibre",
+  "tipo": "sottocategoria",
+  "titolo": "Fibre",
+  "sezione": "grown",
+  "originale": "Fibre"
+ },
+ {
+  "slug": "animal",
+  "tipo": "sottocategoria",
+  "titolo": "Di origine animale",
+  "sezione": "grown",
+  "originale": "Animal"
+ },
+ {
+  "slug": "plant",
+  "tipo": "sottocategoria",
+  "titolo": "Di origine vegetale",
+  "sezione": "grown",
+  "originale": "Plant"
+ },
+ {
+  "slug": "engineering-polymers",
+  "tipo": "sottocategoria",
+  "titolo": "Polimeri tecnici",
+  "sezione": "oil-based",
+  "originale": "Engineering Polymers"
+ },
+ {
+  "slug": "commodity-polymers",
+  "tipo": "sottocategoria",
+  "titolo": "Polimeri di largo consumo",
+  "sezione": "oil-based",
+  "originale": "Commodity Polymers"
+ },
+ {
+  "slug": "metal-non-ferrous",
+  "tipo": "sottocategoria",
+  "titolo": "Metalli non ferrosi",
+  "sezione": "mined",
+  "originale": "Metal: Non Ferrous"
+ },
+ {
+  "slug": "metal-ferrous",
+  "tipo": "sottocategoria",
+  "titolo": "Metalli ferrosi",
+  "sezione": "mined",
+  "originale": "Metal: Ferrous"
+ },
+ {
+  "slug": "traditional-ceramics",
+  "tipo": "sottocategoria",
+  "titolo": "Ceramici tradizionali",
+  "sezione": "mined",
+  "originale": "Traditional Ceramics"
+ },
+ {
+  "slug": "advanced-ceramics",
+  "tipo": "sottocategoria",
+  "titolo": "Ceramici avanzati",
+  "sezione": "mined",
+  "originale": "Advanced Ceramics"
+ },
+ {
+  "slug": "glass",
+  "tipo": "sottocategoria",
+  "titolo": "Vetri",
+  "sezione": "mined",
+  "originale": "Glass"
+ },
+ {
+  "slug": "cedro-rosso",
+  "tipo": "scheda",
+  "titolo": "Cedro rosso",
+  "originale": "Red Cedar",
+  "lefteri": [
+   14,
+   15
+  ],
+  "sottocategoria": "softwood"
+ },
+ {
+  "slug": "pino",
+  "tipo": "scheda",
+  "titolo": "Pino silvestre",
+  "originale": "Pine",
+  "lefteri": [
+   16,
+   17
+  ],
+  "sottocategoria": "softwood"
+ },
+ {
+  "slug": "douglas",
+  "tipo": "scheda",
+  "titolo": "Douglasia",
+  "originale": "Douglas Fir",
+  "lefteri": [
+   18,
+   19
+  ],
+  "sottocategoria": "softwood"
+ },
+ {
+  "slug": "pioppo",
+  "tipo": "scheda",
+  "titolo": "Pioppo",
+  "originale": "Poplar",
+  "lefteri": [
+   20,
+   21
+  ],
+  "sottocategoria": "softwood"
+ },
+ {
+  "slug": "tasso",
+  "tipo": "scheda",
+  "titolo": "Tasso",
+  "originale": "Yew",
+  "lefteri": [
+   22,
+   23
+  ],
+  "sottocategoria": "softwood"
+ },
+ {
+  "slug": "tiglio",
+  "tipo": "scheda",
+  "titolo": "Tiglio europeo",
+  "originale": "European Lime",
+  "lefteri": [
+   24,
+   25
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "quercia",
+  "tipo": "scheda",
+  "titolo": "Quercia",
+  "originale": "Oak",
+  "lefteri": [
+   26,
+   27
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "faggio",
+  "tipo": "scheda",
+  "titolo": "Faggio europeo",
+  "originale": "European Beech",
+  "lefteri": [
+   28,
+   29
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "acero",
+  "tipo": "scheda",
+  "titolo": "Acero zuccherino",
+  "originale": "Rock Maple",
+  "lefteri": [
+   30,
+   31
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "teak",
+  "tipo": "scheda",
+  "titolo": "Teak",
+  "originale": "Teak",
+  "lefteri": [
+   32,
+   33
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "noce",
+  "tipo": "scheda",
+  "titolo": "Noce europeo",
+  "originale": "European Walnut",
+  "lefteri": [
+   34,
+   35
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "betulla",
+  "tipo": "scheda",
+  "titolo": "Betulla europea",
+  "originale": "European Birch",
+  "lefteri": [
+   36,
+   37
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "frassino",
+  "tipo": "scheda",
+  "titolo": "Frassino europeo",
+  "originale": "European Ash",
+  "lefteri": [
+   38,
+   39
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "pioppo-tremolo",
+  "tipo": "scheda",
+  "titolo": "Pioppo tremolo",
+  "originale": "Aspen",
+  "lefteri": [
+   40,
+   41
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "salice",
+  "tipo": "scheda",
+  "titolo": "Salice",
+  "originale": "Willow",
+  "lefteri": [
+   42,
+   43
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "bosso",
+  "tipo": "scheda",
+  "titolo": "Bosso",
+  "originale": "Boxwood",
+  "lefteri": [
+   44,
+   45
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "balsa",
+  "tipo": "scheda",
+  "titolo": "Balsa",
+  "originale": "Balsa",
+  "lefteri": [
+   46,
+   47
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "hickory",
+  "tipo": "scheda",
+  "titolo": "Hickory",
+  "originale": "Hickory",
+  "lefteri": [
+   48,
+   49
+  ],
+  "sottocategoria": "hardwood"
+ },
+ {
+  "slug": "fibra-cocco",
+  "tipo": "scheda",
+  "titolo": "Fibra di cocco",
+  "originale": "Coconut Fibres",
+  "lefteri": [
+   50,
+   51
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "corteccia",
+  "tipo": "scheda",
+  "titolo": "Corteccia",
+  "originale": "Tree Bark",
+  "lefteri": [
+   52,
+   53
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "crine",
+  "tipo": "scheda",
+  "titolo": "Crine di cavallo",
+  "originale": "Horsehair",
+  "lefteri": [
+   54,
+   55
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "cellulosa",
+  "tipo": "scheda",
+  "titolo": "Cellulosa",
+  "originale": "Cellulose",
+  "lefteri": [
+   56,
+   57
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "seta",
+  "tipo": "scheda",
+  "titolo": "Seta",
+  "originale": "Silk",
+  "lefteri": [
+   58,
+   59
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "cellulosa-batterica",
+  "tipo": "scheda",
+  "titolo": "Cellulosa batterica",
+  "originale": "Bacterial Cellulose",
+  "lefteri": [
+   60,
+   61
+  ],
+  "sottocategoria": "fibre"
+ },
+ {
+  "slug": "cuoio",
+  "tipo": "scheda",
+  "titolo": "Cuoio bovino",
+  "originale": "Bovine Leather",
+  "lefteri": [
+   62,
+   63
+  ],
+  "sottocategoria": "animal"
+ },
+ {
+  "slug": "pelle-pesce",
+  "tipo": "scheda",
+  "titolo": "Pelle di pesce",
+  "originale": "Fish Leather",
+  "lefteri": [
+   64,
+   65
+  ],
+  "sottocategoria": "animal"
+ },
+ {
+  "slug": "squame",
+  "tipo": "scheda",
+  "titolo": "Squame di pesce",
+  "originale": "Fish Scales",
+  "lefteri": [
+   66,
+   67
+  ],
+  "sottocategoria": "animal"
+ },
+ {
+  "slug": "alghe",
+  "tipo": "scheda",
+  "titolo": "Alghe",
+  "originale": "Algae",
+  "lefteri": [
+   68,
+   69
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "proteine",
+  "tipo": "scheda",
+  "titolo": "Proteine",
+  "originale": "Protein",
+  "lefteri": [
+   70,
+   71
+  ],
+  "sottocategoria": "animal"
+ },
+ {
+  "slug": "sughero",
+  "tipo": "scheda",
+  "titolo": "Sughero",
+  "originale": "Cork",
+  "lefteri": [
+   72,
+   73
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "bambu",
+  "tipo": "scheda",
+  "titolo": "Bambù",
+  "originale": "Bamboo",
+  "lefteri": [
+   74,
+   75
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "rattan",
+  "tipo": "scheda",
+  "titolo": "Rattan",
+  "originale": "Rattan",
+  "lefteri": [
+   76,
+   77
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "canapa",
+  "tipo": "scheda",
+  "titolo": "Canapa",
+  "originale": "Hemp",
+  "lefteri": [
+   78,
+   79
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "paglia",
+  "tipo": "scheda",
+  "titolo": "Paglia di grano",
+  "originale": "Wheat Straw",
+  "lefteri": [
+   80,
+   81
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "fibre-carota",
+  "tipo": "scheda",
+  "titolo": "Fibre di carota",
+  "originale": "Carrot Fibres",
+  "lefteri": [
+   82,
+   83
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "micelio",
+  "tipo": "scheda",
+  "titolo": "Micelio",
+  "originale": "Mycelium",
+  "lefteri": [
+   84,
+   85
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "canna-zucchero",
+  "tipo": "scheda",
+  "titolo": "Canna da zucchero",
+  "originale": "Sugarcane",
+  "lefteri": [
+   86,
+   87
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "buccia-arancia",
+  "tipo": "scheda",
+  "titolo": "Buccia d'arancia",
+  "originale": "Orange Peel",
+  "lefteri": [
+   88,
+   89
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "pla",
+  "tipo": "scheda",
+  "titolo": "Acido polilattico (PLA)",
+  "originale": "PLA",
+  "lefteri": [
+   90,
+   91
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "olio-ricino",
+  "tipo": "scheda",
+  "titolo": "Olio di ricino",
+  "originale": "Castor Oil",
+  "lefteri": [
+   92,
+   93
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "lattice",
+  "tipo": "scheda",
+  "titolo": "Lattice (gomma naturale)",
+  "originale": "Latex",
+  "lefteri": [
+   94,
+   95
+  ],
+  "sottocategoria": "plant"
+ },
+ {
+  "slug": "abs",
+  "tipo": "scheda",
+  "titolo": "Acrilonitrile-butadiene-stirene",
+  "originale": "ABS",
+  "lefteri": [
+   98,
+   99
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "asa",
+  "tipo": "scheda",
+  "titolo": "Acrilonitrile-stirene-acrilato",
+  "originale": "ASA",
+  "lefteri": [
+   100,
+   101
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "acetato-cellulosa",
+  "tipo": "scheda",
+  "titolo": "Acetato di cellulosa",
+  "originale": "CA",
+  "lefteri": [
+   102,
+   103
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "eva",
+  "tipo": "scheda",
+  "titolo": "Etilene-vinilacetato",
+  "originale": "EVA",
+  "lefteri": [
+   104,
+   105
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "ionomeri",
+  "tipo": "scheda",
+  "titolo": "Resine ionomeriche",
+  "originale": "Ionomer Resins",
+  "lefteri": [
+   106,
+   107
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "lcp",
+  "tipo": "scheda",
+  "titolo": "Polimeri a cristalli liquidi",
+  "originale": "Liquid Crystal Polymers",
+  "lefteri": [
+   108,
+   109
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "melammina",
+  "tipo": "scheda",
+  "titolo": "Melammina-formaldeide",
+  "originale": "Melamine Formaldehyde",
+  "lefteri": [
+   110,
+   111
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "pa",
+  "tipo": "scheda",
+  "titolo": "Poliammide",
+  "originale": "PA",
+  "lefteri": [
+   112,
+   113
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "pbt",
+  "tipo": "scheda",
+  "titolo": "Polibutilentereftalato",
+  "originale": "PBT",
+  "lefteri": [
+   114,
+   115
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "pc",
+  "tipo": "scheda",
+  "titolo": "Policarbonato",
+  "originale": "PC",
+  "lefteri": [
+   116,
+   117
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "peek",
+  "tipo": "scheda",
+  "titolo": "Polietereterchetone",
+  "originale": "PEEK",
+  "lefteri": [
+   118,
+   119
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "fenolica",
+  "tipo": "scheda",
+  "titolo": "Fenolo-formaldeide",
+  "originale": "PF",
+  "lefteri": [
+   120,
+   121
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "pcl",
+  "tipo": "scheda",
+  "titolo": "Policaprolattone",
+  "originale": "PCL",
+  "lefteri": [
+   122,
+   123
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "pom",
+  "tipo": "scheda",
+  "titolo": "Poliossimetilene",
+  "originale": "POM",
+  "lefteri": [
+   124,
+   125
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "ppsu",
+  "tipo": "scheda",
+  "titolo": "Polifenilsolfone",
+  "originale": "PPSU",
+  "lefteri": [
+   126,
+   127
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "ps",
+  "tipo": "scheda",
+  "titolo": "Polistirene",
+  "originale": "PS",
+  "lefteri": [
+   128,
+   129
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "ptfe",
+  "tipo": "scheda",
+  "titolo": "Politetrafluoroetilene",
+  "originale": "PTFE",
+  "lefteri": [
+   130,
+   131
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "silicone",
+  "tipo": "scheda",
+  "titolo": "Silicone",
+  "originale": "Silicone",
+  "lefteri": [
+   132,
+   133
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "smma",
+  "tipo": "scheda",
+  "titolo": "Stirene-metilmetacrilato",
+  "originale": "SMMA",
+  "lefteri": [
+   134,
+   135
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "tpe",
+  "tipo": "scheda",
+  "titolo": "Elastomeri termoplastici",
+  "originale": "TPE",
+  "lefteri": [
+   136,
+   137
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "urea-formaldeide",
+  "tipo": "scheda",
+  "titolo": "Urea-formaldeide",
+  "originale": "UF",
+  "lefteri": [
+   138,
+   139
+  ],
+  "sottocategoria": "engineering-polymers"
+ },
+ {
+  "slug": "epp",
+  "tipo": "scheda",
+  "titolo": "Polipropilene espanso",
+  "originale": "EPP",
+  "lefteri": [
+   140,
+   141
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "eps",
+  "tipo": "scheda",
+  "titolo": "Polistirene espanso",
+  "originale": "EPS",
+  "lefteri": [
+   142,
+   143
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pe",
+  "tipo": "scheda",
+  "titolo": "Polietilene",
+  "originale": "PE",
+  "lefteri": [
+   144,
+   145
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pet",
+  "tipo": "scheda",
+  "titolo": "Polietilentereftalato",
+  "originale": "PET",
+  "lefteri": [
+   146,
+   147
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pmma",
+  "tipo": "scheda",
+  "titolo": "Polimetilmetacrilato",
+  "originale": "PMMA",
+  "lefteri": [
+   148,
+   149
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pp",
+  "tipo": "scheda",
+  "titolo": "Polipropilene",
+  "originale": "PP",
+  "lefteri": [
+   150,
+   151
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pur",
+  "tipo": "scheda",
+  "titolo": "Poliuretani",
+  "originale": "PUR",
+  "lefteri": [
+   152,
+   153
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pva",
+  "tipo": "scheda",
+  "titolo": "Alcol polivinilico",
+  "originale": "PVA",
+  "lefteri": [
+   154,
+   155
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "pvc",
+  "tipo": "scheda",
+  "titolo": "Polivinilcloruro",
+  "originale": "PVC",
+  "lefteri": [
+   156,
+   157
+  ],
+  "sottocategoria": "commodity-polymers"
+ },
+ {
+  "slug": "oro",
+  "tipo": "scheda",
+  "titolo": "Oro",
+  "originale": "Gold",
+  "lefteri": [
+   160,
+   161
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "argento",
+  "tipo": "scheda",
+  "titolo": "Argento",
+  "originale": "Silver",
+  "lefteri": [
+   162,
+   163
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "platino",
+  "tipo": "scheda",
+  "titolo": "Platino",
+  "originale": "Platinum",
+  "lefteri": [
+   164,
+   165
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "ottone-bronzo",
+  "tipo": "scheda",
+  "titolo": "Ottone e bronzo",
+  "originale": "Brass & Bronze",
+  "lefteri": [
+   166,
+   167
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "rame",
+  "tipo": "scheda",
+  "titolo": "Rame",
+  "originale": "Copper",
+  "lefteri": [
+   168,
+   169
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "cromo",
+  "tipo": "scheda",
+  "titolo": "Cromo",
+  "originale": "Chromium",
+  "lefteri": [
+   170,
+   171
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "peltro",
+  "tipo": "scheda",
+  "titolo": "Peltro",
+  "originale": "Pewter",
+  "lefteri": [
+   172,
+   173
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "alluminio",
+  "tipo": "scheda",
+  "titolo": "Alluminio",
+  "originale": "Aluminium",
+  "lefteri": [
+   174,
+   175
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "magnesio",
+  "tipo": "scheda",
+  "titolo": "Leghe di magnesio",
+  "originale": "Magnesium Alloys",
+  "lefteri": [
+   176,
+   177
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "tungsteno",
+  "tipo": "scheda",
+  "titolo": "Tungsteno",
+  "originale": "Tungsten",
+  "lefteri": [
+   178,
+   179
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "stagno",
+  "tipo": "scheda",
+  "titolo": "Stagno",
+  "originale": "Tin",
+  "lefteri": [
+   180,
+   181
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "titanio",
+  "tipo": "scheda",
+  "titolo": "Titanio",
+  "originale": "Titanium",
+  "lefteri": [
+   182,
+   183
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "neodimio",
+  "tipo": "scheda",
+  "titolo": "Neodimio",
+  "originale": "Neodymium",
+  "lefteri": [
+   184,
+   185
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "nichel",
+  "tipo": "scheda",
+  "titolo": "Nichel",
+  "originale": "Nickel",
+  "lefteri": [
+   186,
+   187
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "zinco",
+  "tipo": "scheda",
+  "titolo": "Zinco",
+  "originale": "Zinc",
+  "lefteri": [
+   188,
+   189
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "fibra-carbonio",
+  "tipo": "scheda",
+  "titolo": "Fibra di carbonio",
+  "originale": "Carbon Fibre",
+  "lefteri": [
+   190,
+   191
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "grafite",
+  "tipo": "scheda",
+  "titolo": "Grafite",
+  "originale": "Graphite",
+  "lefteri": [
+   192,
+   193
+  ],
+  "sottocategoria": "metal-non-ferrous"
+ },
+ {
+  "slug": "ferro",
+  "tipo": "scheda",
+  "titolo": "Ferro e ghisa",
+  "originale": "Iron",
+  "lefteri": [
+   194,
+   195
+  ],
+  "sottocategoria": "metal-ferrous"
+ },
+ {
+  "slug": "molibdeno",
+  "tipo": "scheda",
+  "titolo": "Molibdeno",
+  "originale": "Molybdenum",
+  "lefteri": [
+   196,
+   197
+  ],
+  "sottocategoria": "metal-ferrous"
+ },
+ {
+  "slug": "acciaio-inox",
+  "tipo": "scheda",
+  "titolo": "Acciaio inossidabile",
+  "originale": "Stainless Steel",
+  "lefteri": [
+   198,
+   199
+  ],
+  "sottocategoria": "metal-ferrous"
+ },
+ {
+  "slug": "acciaio",
+  "tipo": "scheda",
+  "titolo": "Acciaio",
+  "originale": "Steel",
+  "lefteri": [
+   200,
+   201
+  ],
+  "sottocategoria": "metal-ferrous"
+ },
+ {
+  "slug": "bone-china",
+  "tipo": "scheda",
+  "titolo": "Porcellana bone china",
+  "originale": "Bone China",
+  "lefteri": [
+   202,
+   203
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "porcellana",
+  "tipo": "scheda",
+  "titolo": "Porcellana",
+  "originale": "Porcelain",
+  "lefteri": [
+   204,
+   205
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "terraglia",
+  "tipo": "scheda",
+  "titolo": "Terraglia",
+  "originale": "Earthenware",
+  "lefteri": [
+   206,
+   207
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "gres",
+  "tipo": "scheda",
+  "titolo": "Gres",
+  "originale": "Stoneware",
+  "lefteri": [
+   208,
+   209
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "terracotta",
+  "tipo": "scheda",
+  "titolo": "Terracotta",
+  "originale": "Terracotta",
+  "lefteri": [
+   210,
+   211
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "cemento",
+  "tipo": "scheda",
+  "titolo": "Cemento",
+  "originale": "Cement",
+  "lefteri": [
+   212,
+   213
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "granito",
+  "tipo": "scheda",
+  "titolo": "Granito",
+  "originale": "Granite",
+  "lefteri": [
+   214,
+   215
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "marmo",
+  "tipo": "scheda",
+  "titolo": "Marmo",
+  "originale": "Marble",
+  "lefteri": [
+   216,
+   217
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "vetroceramica",
+  "tipo": "scheda",
+  "titolo": "Vetroceramica",
+  "originale": "Glass Ceramics",
+  "lefteri": [
+   218,
+   219
+  ],
+  "sottocategoria": "traditional-ceramics"
+ },
+ {
+  "slug": "allumina",
+  "tipo": "scheda",
+  "titolo": "Ossido di alluminio (allumina)",
+  "originale": "Aluminium Oxide",
+  "lefteri": [
+   220,
+   221
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "carburo-silicio",
+  "tipo": "scheda",
+  "titolo": "Carburo di silicio",
+  "originale": "Silicon Carbide",
+  "lefteri": [
+   222,
+   223
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "carburo-boro",
+  "tipo": "scheda",
+  "titolo": "Carburo di boro",
+  "originale": "Boron Carbide",
+  "lefteri": [
+   224,
+   225
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "silice",
+  "tipo": "scheda",
+  "titolo": "Biossido di silicio (silice)",
+  "originale": "Silicon Dioxide",
+  "lefteri": [
+   226,
+   227
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "nitruro-silicio",
+  "tipo": "scheda",
+  "titolo": "Nitruro di silicio",
+  "originale": "Silicon Nitride",
+  "lefteri": [
+   228,
+   229
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "zirconia",
+  "tipo": "scheda",
+  "titolo": "Ossido di zirconio (zirconia)",
+  "originale": "Zirconium Oxide",
+  "lefteri": [
+   230,
+   231
+  ],
+  "sottocategoria": "advanced-ceramics"
+ },
+ {
+  "slug": "vetro-sodocalcico",
+  "tipo": "scheda",
+  "titolo": "Vetro sodico-calcico",
+  "originale": "Soda-lime Glass",
+  "lefteri": [
+   232,
+   233
+  ],
+  "sottocategoria": "glass"
+ },
+ {
+  "slug": "borosilicato",
+  "tipo": "scheda",
+  "titolo": "Vetro borosilicato",
+  "originale": "Borosilicate",
+  "lefteri": [
+   234,
+   235
+  ],
+  "sottocategoria": "glass"
+ },
+ {
+  "slug": "vetro-piombo",
+  "tipo": "scheda",
+  "titolo": "Vetro al piombo",
+  "originale": "Lead Glass",
+  "lefteri": [
+   236,
+   237
+  ],
+  "sottocategoria": "glass"
+ },
+ {
+  "slug": "alluminosilicato",
+  "tipo": "scheda",
+  "titolo": "Vetro alluminosilicato",
+  "originale": "Aluminosilicate Glass",
+  "lefteri": [
+   238,
+   239
+  ],
+  "sottocategoria": "glass"
+ },
+ {
+  "slug": "quarzo-piezo",
+  "tipo": "scheda",
+  "titolo": "Quarzo piezoelettrico",
+  "originale": "Quartz Piezoelectrics",
+  "lefteri": [
+   240,
+   241
+  ],
+  "sottocategoria": "glass"
+ },
+ {
+  "slug": "selezione",
+  "tipo": "approfondimento",
+  "titolo": "La selezione dei materiali"
+ },
+ {
+  "slug": "struttura-legami",
+  "tipo": "approfondimento",
+  "titolo": "Struttura e legami"
+ },
+ {
+  "slug": "proprieta",
+  "tipo": "approfondimento",
+  "titolo": "Le proprietà dei materiali"
+ },
+ {
+  "slug": "sollecitazioni",
+  "tipo": "approfondimento",
+  "titolo": "Le sollecitazioni su un oggetto"
+ },
+ {
+  "slug": "dimensionamento",
+  "tipo": "approfondimento",
+  "titolo": "Il dimensionamento"
+ },
+ {
+  "slug": "corrosione",
+  "tipo": "approfondimento",
+  "titolo": "Corrosione e durabilità"
+ },
+ {
+  "slug": "sostenibilita",
+  "tipo": "approfondimento",
+  "titolo": "Materiali e sostenibilità"
+ },
+ {
+  "slug": "unita-misura",
+  "tipo": "approfondimento",
+  "titolo": "Unità di misura e ordini di grandezza"
+ },
+ {
+  "slug": "materiali",
+  "tipo": "servizio",
+  "titolo": "Indice dei materiali"
+ },
+ {
+  "slug": "glossario",
+  "tipo": "servizio",
+  "titolo": "Glossario"
+ },
+ {
+  "slug": "bibliografia",
+  "tipo": "servizio",
+  "titolo": "Bibliografia"
+ }
+]

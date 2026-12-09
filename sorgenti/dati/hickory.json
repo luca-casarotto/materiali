@@ -1,0 +1,343 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina l’hickory: la sua colonna è n.d."
+ ],
+ "slug": "hickory",
+ "nome": "Hickory",
+ "sigla": "",
+ "nomeOriginale": "Hickory (Carya spp)",
+ "sintesi": "Il legno “ad alte prestazioni”: assorbe gli urti senza rompersi né scheggiarsi, rigidissimo e resistente a flessione, per manici e bacchette {{c:lefteri:48}} {{c:lefteri:49}}.",
+ "inBreve": [
+  "I materiali che promettono di migliorare le prestazioni moltiplicano i prodotti. Di solito non si pensa che il legno partecipi a queste storie come la {{l:fibra-carbonio|fibra di carbonio}} o l’{{l:allumina|allumina}}, ma tra i materiali naturali l’hickory è “il” legno delle prestazioni {{c:lefteri:48}}.",
+  "Non è forte e affidabile come la {{l:quercia|quercia}}, ma “performante” come in una prestazione sportiva: assorbe gli urti senza rompersi e migliora il gesto di chi lo usa. Come molti materiali moderni, a distinguerlo è la combinazione di proprietà più che la venatura o il colore: la grana diritta gli fa assorbire urti ed energia, non si scheggia quando si flette ed è rigidissimo, qualità apprezzate nei manici dei martelli {{c:lefteri:48}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Ha densità piuttosto alta, 835 kg/m³, grana diritta e tessitura grossa; è difficile da lavorare, si curva molto bene a vapore, ha alta resistenza a flessione, alta rigidità e resistenza agli urti molto alta {{c:lefteri:49}}.",
+   "Consuma in fretta gli utensili da taglio, che vanno tenuti affilati. Si curva facilmente a vapore, è difficile da incollare, ma si rifinisce e si tinge bene {{c:lefteri:48}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre latifoglie",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei tredici legni di latifoglia {{c:lefteri:25-49}}. Per il teak la barra arriva al valore più alto dell’intervallo. Per la balsa le due fonti non coincidono, e compaiono entrambe {{cv:lefteri:47}} {{cv:delcurto:231}}.",
+   "voci": [
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     }
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     }
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Balsa (2015)",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     },
+     "numero": 200
+    },
+    {
+     "nome": "Balsa (2014)",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "835",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 49
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "alta rigidità, tra le più alte dei legni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 49
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta a flessione, tra le più alte dei legni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 49
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "resistenza agli urti molto alta; non si scheggia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "48-49"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "chiaro; grana diritta, tessitura grossa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "48-49"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "fascia media, simile all’acero tenero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 49
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Resiste moltissimo agli urti {{c:lefteri:48}}.",
+  "È forte e rigido {{c:lefteri:48}}.",
+  "Non si scheggia {{c:lefteri:48}}.",
+  "Si curva bene a vapore {{c:lefteri:48}}.",
+  "È sostenibile {{c:lefteri:48}}."
+ ],
+ "contro": [
+  "È difficile da lavorare con gli utensili {{c:lefteri:48}}."
+ ],
+ "applicazioni": [
+  "Come il {{l:frassino|frassino}} si usa spesso per i manici, ma lo supera: ha una delle resistenze a flessione e delle rigidità più alte tra i legni. Serve per mazze da baseball, bastoni da hockey e da lacrosse, manici di martelli e asce, pioli delle scale e bacchette per batteria {{c:lefteri:49}}.",
+  "Negli archi composti si mette talvolta sul dorso, che lavora a trazione, con il carpino sul ventre {{c:lefteri:22}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "curvatura a vapore",
+    "gemello": "curvatura-vapore"
+   },
+   {
+    "nome": "tornitura"
+   },
+   {
+    "nome": "verniciatura e finitura",
+    "gemello": "verniciatura-spruzzo"
+   }
+  ],
+  "fonte": "{{c:lefteri:48}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La maggior parte dell’hickory commerciale viene dagli Stati Uniti orientali e dal Canada sud-orientale {{c:lefteri:49}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è di fascia media, paragonabile all’acero tenero {{c:lefteri:49}}.",
+  "**Sostenibilità.** Non compare negli allegati CITES delle specie minacciate {{c:lefteri:48}}."
+ ],
+ "famiglia": "Legni di latifoglia, detti legni duri: vengono dalle angiosperme e sono il 60% della produzione mondiale di legno {{c:delcurto:227}}."
+}

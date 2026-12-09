@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 3 · aggiornato il 7 dicembre 2026</p>
+<h1>Gruppo 3 pronto: tre sottocategorie complete (45 di 139)</h1>
+<p>Ho scritto le <strong>17 schede</strong> del terzo gruppo: gli 8 polimeri di largo consumo che mancavano, i 4 metalli ferrosi e i 5 vetri. Polimeri di largo consumo, metalli ferrosi e vetri ora sono completi.</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px, nessuna etichetta esce dai disegni e in nessuna pagina compare il simbolo £.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 45 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 45 costruite.</p>
+<div class="figs">
+<div><b>1218</b><small>valori, ciascuno con libro e pagina (erano 743)</small></div>
+<div><b>246</b><small>valori «n.d.» (erano 24): molte celle del Del Curto restano vuote</small></div>
+<div><b>18</b><small>conflitti, 9 nuovi</small></div>
+<div><b>29</b><small>dubbi sulle fonti, 7 nuovi</small></div>
+<div><b>48</b><small>termini spiegati, 9 nuovi</small></div>
+<div><b>4</b><small>nuovi schemi SVG</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 17 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella delle proprietà: 15 righe per i polimeri, 10 per metalli e vetri, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Schema</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Polipropilene espanso</strong> <span class="mute">EPP</span></td><td data-l="Schema">celle chiuse e aperte (nuovo)</td><td data-l="n.d.">20/30</td><td data-l="Del Curto">espansi in genere: collasso plastico, pp. 306–311</td></tr>
+<tr><td data-l="Scheda"><strong>Polistirene espanso</strong> <span class="mute">EPS</span></td><td data-l="Schema">densità PS compatto vs espanso, scala log.; celle</td><td data-l="n.d.">17/30</td><td data-l="Del Curto">campione di PS espanso, pp. 309–313</td></tr>
+<tr><td data-l="Scheda"><strong>Polietilene</strong> <span class="mute">PE</span></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">12/32</td><td data-l="Del Curto">pp. 285–287, Tab. 13.6</td></tr>
+<tr><td data-l="Scheda"><strong>Polietilentereftalato</strong> <span class="mute">PET</span></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">15/30</td><td data-l="Del Curto">p. 294, Tab. 13.6</td></tr>
+<tr><td data-l="Scheda"><strong>Polimetilmetacrilato</strong> <span class="mute">PMMA</span></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">12/30</td><td data-l="Del Curto">pp. 272–273, Tab. 13.2</td></tr>
+<tr><td data-l="Scheda"><strong>Poliuretani</strong> <span class="mute">PUR</span></td><td data-l="Schema">scala delle temperature (elastomero); celle</td><td data-l="n.d.">17/30</td><td data-l="Del Curto">Tab. 13.3, pp. 275, 308–310</td></tr>
+<tr><td data-l="Scheda"><strong>Alcol polivinilico</strong> <span class="mute">PVA</span></td><td data-l="Schema">fibra in acqua (nuovo); costi delle plastiche</td><td data-l="n.d.">24/30</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Polivinilcloruro</strong> <span class="mute">PVC</span></td><td data-l="Schema">scala delle temperature; rigidità con/senza plastificante</td><td data-l="n.d.">16/31</td><td data-l="Del Curto">pp. 269–270, Tab. 13.2</td></tr>
+<tr><td data-l="Scheda"><strong>Ferro e ghisa</strong> <span class="mute">Fe</span></td><td data-l="Schema">densità dei sei metalli</td><td data-l="n.d.">5/21</td><td data-l="Del Curto">Tab. 6.1, pp. 121, 128–130</td></tr>
+<tr><td data-l="Scheda"><strong>Molibdeno</strong> <span class="mute">Mo</span></td><td data-l="Schema">temperatura di fusione; costo dei ferrosi</td><td data-l="n.d.">11/20</td><td data-l="Del Curto">solo come elemento di lega, pp. 122–127</td></tr>
+<tr><td data-l="Scheda"><strong>Acciaio inossidabile</strong> <span class="mute">inox</span></td><td data-l="Schema">limite elastico per famiglia</td><td data-l="n.d.">8/20</td><td data-l="Del Curto">pp. 124–127</td></tr>
+<tr><td data-l="Scheda"><strong>Acciaio</strong> <span class="mute">–</span></td><td data-l="Schema">limite elastico per classe</td><td data-l="n.d.">9/20</td><td data-l="Del Curto">pp. 121–124</td></tr>
+<tr><td data-l="Scheda"><strong>Vetro sodico-calcico</strong> <span class="mute">–</span></td><td data-l="Schema">resistenza agli shock termici</td><td data-l="n.d.">6/20</td><td data-l="Del Curto">Tab. 9.1–9.3, pp. 192–205</td></tr>
+<tr><td data-l="Scheda"><strong>Vetro borosilicato</strong> <span class="mute">–</span></td><td data-l="Schema">resistenza agli shock termici</td><td data-l="n.d.">9/20</td><td data-l="Del Curto">Tab. 9.1, 9.3, p. 196</td></tr>
+<tr><td data-l="Scheda"><strong>Vetro al piombo</strong> <span class="mute">–</span></td><td data-l="Schema">ossido di piombo nei vetri</td><td data-l="n.d.">7/20</td><td data-l="Del Curto">Tab. 9.1, p. 196</td></tr>
+<tr><td data-l="Scheda"><strong>Vetro alluminosilicato</strong> <span class="mute">–</span></td><td data-l="Schema">ossido di alluminio nei vetri</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Quarzo piezoelettrico</strong> <span class="mute">–</span></td><td data-l="Schema">effetto piezoelettrico (nuovo)</td><td data-l="n.d.">19/20</td><td data-l="Del Curto">solo i ceramici piezo, p. 187</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Che cosa è cambiato</h2>
+<ul>
+<li><strong>Niente più «convertito al cambio medio».</strong> Come mi hai chiesto, ho tolto la frase da tutti i testi: dalle didascalie dei grafici, dalla riga del costo, dalla home e dalla nota automatica dei prezzi convertiti. Il riferimento al 2014/15 resta solo nel piede.</li>
+<li><strong>Link ai processi.</strong> Come mi hai chiesto, in ogni scheda la frase «I processi sono spiegati nel sito gemello…» è diventata «<a href="https://luca-casarotto.github.io/processi/">Per approfondire i processi</a>», con il link al sito. Il link sta in <code>config.json</code>.</li>
+<li><strong>Nuovo schema «confronto».</strong> Mette il materiale della scheda, evidenziato, accanto a materiali simili. Ogni barra viene dai dati con la sua pagina, e sotto il grafico c'è la tabella «Dati del grafico con le fonti». È lo stesso codice del grafico a barre delle sottocategorie, ora condiviso.</li>
+<li><strong>Tre disegni concettuali senza numeri:</strong> le celle chiuse e aperte degli espansi, l'effetto piezoelettrico nei due sensi, la fibra di PVA che si accorcia e si scioglie.</li>
+<li><strong>Tolte dal testo alcune frasi sulla produzione.</strong> Riprendevano i riquadri «Production» del Lefteri, che per regola diventano solo la riga «Si lavora con…»: le lavorazioni del molibdeno, la fusione difficile del PVA, i profili sottili nei getti di ghisa, le pareti sottili del borosilicato.</li>
+<li><strong>Etichette dei grafici:</strong> se non c'è posto a destra della barra, il valore va dentro la barra.</li>
+<li><strong>Corretto un difetto che c'era già nel PP.</strong> A 375 px la riga «I processi sono spiegati nel sito gemello…» non andava a capo e allargava la pagina. Ora va a capo.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Ho controllato sull'immagine della pagina le tabelle usate: Tab. 9.1 e 9.2 (p. 195), Tab. 13.2 (p. 275), Tab. 13.3 (p. 278) e Tab. 13.6 (p. 297). Nella Tab. 13.2 l'OCR aveva spostato la riga dei solventi: per il PMMA la tabella dice «alcoli», per il PVC la casella è vuota.</li>
+<li>Il controllo sul Del Curto trova 219 numeri su 233. I 14 segnalati sono tutti falsi allarmi: numeri del Lefteri nello stesso paragrafo, prezzi convertiti, «1,3» scritto «1,30», la conversione 1 GPa = 1000 MPa nella didascalia del PVC. Il controllo sul Lefteri trova 104 numeri su 104.</li>
+<li>Ho rispettato le esclusioni: niente §9.5 sulla produzione del vetro, quindi né la tempra chimica di p. 201 né la fusione a 1400–1500 °C, e niente §14.3 sull'espansione dei polimeri.</li>
+<li>Dove un valore vale per una categoria più ampia della scheda (vetri in genere, espansi in genere, PS compatto per l'EPS, PU elastomero reticolato per i poliuretani) lo dice la nota accanto al valore.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Conflitti nuovi, mostrati con entrambe le fonti</h2>
+<ul>
+<li><strong>Acciaio</strong>, limite di carbonio con la ghisa: 2,06% (Del Curto, p. 121) contro circa 4% (Lefteri, p. 200). Il Del Curto, a p. 128, mette le ghise tra 2,06 e 4%.</li>
+<li><strong>Acciaio</strong>, quantità: consumo mondiale previsto nel 2011 di 1398 milioni di tonnellate (Lefteri, p. 201) contro una produzione annua di circa 700 milioni (Del Curto, p. 122). Sono grandezze diverse, ma le mostro entrambe con la loro fonte.</li>
+<li><strong>Ferro</strong>, temperatura di fusione: 1536 °C (p. 121) contro 1538 °C (Lefteri, p. 195). Densità: 7,9 nella tabella e 7,87 g/cm³ nel testo, entrambi a p. 121.</li>
+<li><strong>PVC</strong>, rigidità: 2,7 GPa (Tab. 13.2, p. 275) contro circa 1 GPa (p. 270).</li>
+<li><strong>PE</strong>, densità e costo: 0,915–0,960 g/cm³ e 1,30 €/kg (p. 285) contro 0,9 kg/dm³ e 1,10 €/kg (pp. 30, 32).</li>
+<li><strong>Vetro sodico-calcico e borosilicato</strong>, composizione: le percentuali del Lefteri (pp. 232, 234) e della Tab. 9.1 (p. 195) non coincidono.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Molte celle n.d.</strong> Il Del Curto non tratta PVA e vetro alluminosilicato, e per il quarzo parla solo dei ceramici piezoelettrici. Il molibdeno compare solo come elemento di lega. Ho lasciato le celle vuote invece di prendere in prestito valori di altri materiali.</li>
+<li><strong>Refusi del Lefteri:</strong> il PET è detto «aka Polythene», che è il polietilene; nella scheda dell'EPP c'è «EPS is much less brittle», che sembra riferito all'EPP; per il vetro sodico-calcico c'è «1500 ºC (273 ºF)». Non li ho riportati.</li>
+<li><strong>Tab. 9.1:</strong> sotto i vetri al piombo la riga «FeO₃» ripete «12–16» come K₂O e sembra un refuso. Non l'ho usata.</li>
+<li><strong>Poliuretani:</strong> i dati del Del Curto riguardano il PU elastomerico reticolato, il prezzo del Lefteri il TPU termoplastico. Lo dicono le note.</li>
+<li><strong>Grafici con intervalli:</strong> dove la fonte dà un intervallo («fino a 800–1000 MPa») la barra arriva al valore più alto. Nella scala delle temperature del PE, invece, il punto sta sul valore più basso. Le didascalie lo dicono.</li>
+<li><strong>Prezzi convertiti:</strong> sopra la tabella delle proprietà resta la frase «senza medie né conversioni», ma i prezzi del Lefteri ora compaiono in euro senza un segno che li indichi come convertiti. Posso aggiungere un asterisco o cambiare la frase: decidi tu.</li>
+<li><strong>Altre pagine:</strong> in «La selezione dei materiali», «Le proprietà» e nel glossario restano frasi simili che citano il sito gemello senza link. Se vuoi, metto lo stesso link anche lì.</li>
+<li><strong>EPP:</strong> le fonti non dicono se è a celle chiuse o aperte. Lo schema mostra i due casi e la didascalia lo dichiara.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Per il <strong>gruppo 4</strong> propongo i <strong>17 metalli non ferrosi</strong> (Lefteri, pp. 160–193; Del Curto, cap. 6, senza i §§ 6.14–6.18 esclusi), così si completa anche la quarta sottocategoria.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<45)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non parla di fibre di carota: la sua colonna è n.d."
+ ],
+ "slug": "fibre-carota",
+ "nome": "Fibre di carota",
+ "sigla": "",
+ "nomeOriginale": "Carrot Fibres",
+ "sintesi": "Nanofibre di cellulosa ricavate dagli scarti delle carote: un composito rinnovabile, tenacissimo e rigido, venduto come Curran® {{c:lefteri:82}} {{c:lefteri:83}}.",
+ "inBreve": [
+  "I compositi sembrano materiali avanzati, perché molti sono nati per l’aerospazio, il militare o la Formula 1, e il disegno a spina di pesce della {{l:fibra-carbonio|fibra di carbonio}} è entrato tra i materiali di lusso. Ma un composito di fibre di carota può dirsi avanzato? {{c:lefteri:82}}",
+  "Sempre più piante guidano l’innovazione: l’amido di mais e delle bucce di patata, le fibre di {{l:canapa|canapa}}, l’{{l:olio-ricino|olio di ricino}}, la {{l:corteccia|corteccia}} e le {{l:alghe|alghe}}. Le loro applicazioni non sono più viste come rurali, ma portano novità radicali nel mondo dei compositi avanzati {{c:lefteri:82}}.",
+  "La novità è usare fibre di carote e di altre radici, che si rinnovano in fretta, al posto del petrolio da cui nasce la fibra di carbonio. Nel Curran® servono comunque circa il 20% di petrolio e l’80% di fibre di carota. David Hepworth ed Eric Whale lo hanno messo a punto per sfruttare le nanofibre delle radici: le carote si riducono meccanicamente in particelle minutissime, in una poltiglia da cui si estraggono le fibre {{c:lefteri:82}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si produce a bassa temperatura, viene da una fonte rinnovabile, ha un alto rapporto resistenza-peso e tenacità e rigidità eccezionali {{c:lefteri:83}}.",
+   "Allo stato iniziale il Curran® è una pasta simile al purè, con il 93% d’acqua e il 7% di fibre di {{l:cellulosa|cellulosa}}, che si mescola a polimeri diversi. Essendo semiliquido si unisce facilmente a pitture, rivestimenti e resine, ed è compatibile con molte resine comuni come epossidiche, poliuretaniche e poliestere. Si trova anche in polvere, in fogli e in feltro {{c:lefteri:82}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla carota al composito",
+   "didascalia": "Come si ottiene il Curran® dagli scarti delle carote, e in che forme si vende {{c:lefteri:82}} {{c:lefteri:83}}.",
+   "passi": [
+    {
+     "titolo": "Scarti di carote",
+     "testo": "dall’industria alimentare"
+    },
+    {
+     "titolo": "Frantumazione meccanica",
+     "testo": "particelle minutissime in una poltiglia"
+    },
+    {
+     "titolo": "Estrazione delle fibre"
+    },
+    {
+     "titolo": "Pasta",
+     "testo": "93% acqua, 7% fibre di cellulosa"
+    },
+    {
+     "titolo": "Fogli essiccati",
+     "testo": "85% fibre, 15% resina"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigidità eccezionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 83
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alto rapporto resistenza-peso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 83
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenacità eccezionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 83
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "fibre molto più economiche di quelle di carbonio o di vetro; il costo sta nel processo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 83
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha un alto rapporto resistenza-peso {{c:lefteri:82}}.",
+  "È tenace {{c:lefteri:82}}.",
+  "Ha una buona rigidità {{c:lefteri:82}}.",
+  "È sostenibile {{c:lefteri:82}}."
+ ],
+ "contro": [
+  "Per ora si trova solo presso pochi fornitori {{c:lefteri:82}}."
+ ],
+ "applicazioni": [
+  "CelluComp lo studia come additivo per pitture e rivestimenti, dove addensa e migliora le proprietà meccaniche. I fogli sminuzzati fanno da feltro in stampi 3D, con formatura sotto vuoto o per trasferimento di resina. La pasta, essiccata in fogli sottili, dà laminati per pannelli pieni, strati di sci e skateboard o pelli sopra anime in schiuma: con l’85% di fibre orientate a caso e il 15% di resina, le proprietà meccaniche sono notevoli {{c:lefteri:83}}. L’immagine della fonte mostra una canna da pesca in Curran® e fibra di carbonio {{c:lefteri:82}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "formatura sotto vuoto e trasferimento di resina",
+    "gemello": "laminazione-compositi"
+   },
+   {
+    "nome": "laminati in fogli",
+    "gemello": "laminazione-compositi"
+   }
+  ],
+  "fonte": "{{c:lefteri:83}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Per ora la tecnologia è solo della britannica CelluComp {{c:lefteri:83}}.",
+  "**Costo.** La fonte non dà un prezzo: secondo CelluComp il costo sta soprattutto nel processo che produce il composito, non nelle fibre, che costano ancora molto meno di quelle di carbonio o di vetro {{c:lefteri:83}}.",
+  "**Sostenibilità.** Il Curran® si ricava dagli scarti di carote dell’industria alimentare, quindi non toglie terreno alle colture alimentari {{c:lefteri:82}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

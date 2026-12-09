@@ -1,0 +1,231 @@
+{
+ "tipo": "scheda",
+ "slug": "alluminosilicato",
+ "nome": "Vetro alluminosilicato",
+ "sigla": "",
+ "nomeOriginale": "Aluminosilicate Glass",
+ "sintesi": "Il vetro degli schermi tattili: rinforzato chimicamente, è sottile, leggero, molto resistente e difficile da graffiare {{c:lefteri:238}}.",
+ "inBreve": [
+  "Le nostre interazioni con il mondo passano sempre più attraverso una lastra di vetro: telefoni, tablet, computer, televisori. Il vetro alluminosilicato è più duro e più resistente ai graffi del {{l:pc|policarbonato}} e si usa sempre di più per gli schermi tattili {{c:lefteri:238}}.",
+  "Il rinforzo chimico per scambio ionico, insieme al 20% di ossido di alluminio, trasforma un normale {{l:vetro-sodocalcico|vetro sodico-calcico}} in un vetro molto resistente, che si può fare più sottile {{c:lefteri:238}}.",
+  "È sei volte più resistente del vetro sodico-calcico non trattato, si flette come una plastica, resiste ai graffi e, poiché ne serve meno, è molto più leggero del vetro convenzionale {{c:lefteri:238}}."
+ ],
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Ossido di alluminio in alcuni vetri",
+   "unita": "%",
+   "didascalia": "Percentuale di ossido di alluminio: nel vetro alluminosilicato {{c:lefteri:238}}, nel vetro sodico-calcico secondo le due fonti, che non coincidono {{cv:lefteri:232}} {{cv:delcurto:195}} e nel borosilicato {{c:delcurto:195}}. Dove la fonte dà un intervallo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Alluminosilicato",
+     "valore": {
+      "v": "20",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 238
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Sodico-calcico (2014)",
+     "valore": {
+      "v": "1–3",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 232
+      }
+     },
+     "numero": 3
+    },
+    {
+     "nome": "Sodico-calcico (2015)",
+     "valore": {
+      "v": "1–8",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     },
+     "numero": 8
+    },
+    {
+     "nome": "Borosilicato",
+     "valore": {
+      "v": "2",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "più leggero del vetro convenzionale, perché se ne usa meno",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 238
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "sei volte più resistente del vetro sodico-calcico non trattato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 238
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "La resistenza permette lastre più sottili e quindi più leggere {{c:lefteri:238}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "si flette come una plastica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 238
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "buona resistenza a flessione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 238
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resistenza ai graffi superiore; ottima resistenza chimica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 238
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "più caro del vetro normale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "238-239"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È leggero e sottile {{c:lefteri:238}}.",
+  "Resiste bene ai graffi {{c:lefteri:238}}.",
+  "È molto resistente {{c:lefteri:238}}.",
+  "Resiste molto bene agli agenti chimici {{c:lefteri:238}}."
+ ],
+ "contro": [
+  "Esiste solo in lastre {{c:lefteri:238}}.",
+  "È relativamente costoso {{c:lefteri:238}}."
+ ],
+ "applicazioni": [
+  "Oltre agli schermi di telefoni, tablet e portatili, le lastre rinforzate si usano nelle auto per tetti apribili, schermi e vetrature, dove il vantaggio principale è il peso. Si applica anche agli elettrodomestici, per esempio sui frontali dei frigoriferi, e negli interni, come schermi e cabine degli ascensori, per ridurre il peso {{c:lefteri:238}}.",
+  "Il nome commerciale più noto è Gorilla® Glass, prodotto da Corning {{c:lefteri:238-239}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampa grafica sulle lastre"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "piegatura"
+   },
+   {
+    "nome": "curvature composte, entro certi limiti"
+   },
+   {
+    "nome": "laminazione con altri vetri e con plastiche"
+   }
+  ],
+  "fonte": "{{c:lefteri:239}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile, ma da un numero limitato di fornitori {{c:lefteri:239}}.",
+  "**Costo.** Più caro del vetro standard {{c:lefteri:239}}.",
+  "**Sostenibilità.** Essendo più leggero, nelle auto può contribuire a ridurre i consumi di carburante {{c:lefteri:239}}."
+ ],
+ "dubbi": [
+  "Il Del Curto non tratta il vetro alluminosilicato: la Tab. 9.2 (p. 195) cita gli «allumino-boro-silicati» per contenitori di farmaci e profumi, che non sono lo stesso materiale. La colonna del Del Curto è quindi quasi tutta n.d."
+ ],
+ "famiglia": "Ceramici, famiglia dei vetri: un vetro sodico-calcico con ossido di alluminio, rinforzato chimicamente {{c:lefteri:238}}."
+}

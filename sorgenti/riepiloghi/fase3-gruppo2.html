@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 2 completa approfondimenti e servizi; barra con 28 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 10 pagine
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 2 · aggiornato il 7 dicembre 2026</p>
+<h1>Gruppo 2 pronto: approfondimenti e pagine di servizio (28 di 139)</h1>
+<p>Ho scritto le <strong>10 pagine</strong> del secondo gruppo: i sette approfondimenti che mancavano e le tre pagine di servizio (Indice A–Z, Glossario, Bibliografia). Ora nel menu e nella home non resta nessuna voce «in preparazione», a parte le schede dei materiali.</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non c'è nessuno sbordamento orizzontale, né a 375 px né a 1280 px, e nessuna etichetta dei nuovi schemi esce dal disegno.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 28 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 28 costruite.</p>
+<div class="figs">
+<div><b>743</b><small>valori, ciascuno con libro e pagina (erano 580)</small></div>
+<div><b>24</b><small>valori «n.d.», assenti nelle fonti</small></div>
+<div><b>9</b><small>conflitti, nessuno nuovo</small></div>
+<div><b>22</b><small>dubbi sulle fonti (erano 17)</small></div>
+<div><b>39</b><small>termini spiegati, 37 voci nel glossario</small></div>
+<div><b>2</b><small>nuovi schemi SVG: momento e flessione</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 10 pagine nuove</h2>
+<table class="stack">
+<thead><tr><th>Pagina</th><th>Che cosa contiene</th><th>Grafico o tabella</th></tr></thead>
+<tbody>
+<tr><td data-l="Pagina"><strong>La selezione dei materiali</strong></td><td data-l="Contenuto">famiglie, materiale-forma-processo, fasi del progetto, vincoli e obiettivi, il percorso in quattro passi (cap. 1)</td><td data-l="Grafico">schede di definizione</td></tr>
+<tr><td data-l="Pagina"><strong>Struttura e legami</strong></td><td data-l="Contenuto">sei domande, la palla d'argilla, quattro legami, tre strutture, tre classi, le risposte (cap. 2)</td><td data-l="Grafico">Tab. 2.1 (p. 21)</td></tr>
+<tr><td data-l="Pagina"><strong>Le sollecitazioni</strong></td><td data-l="Contenuto">la sedia, forza e peso, momento, equilibrio e ribaltamento, vincoli, azioni interne (cap. 4)</td><td data-l="Grafico">schema del momento (chiave inglese)</td></tr>
+<tr><td data-l="Pagina"><strong>Il dimensionamento</strong></td><td data-l="Contenuto">sforzo e Hooke, le due verifiche, carico di punta, flessione, momento di inerzia (cap. 5)</td><td data-l="Grafico">Tab. 5.1 (p. 86); schema della trave inflessa; formule (pp. 92–94)</td></tr>
+<tr><td data-l="Pagina"><strong>Corrosione e durabilità</strong></td><td data-l="Contenuto">quattro dimensioni del manufatto, sollecitazioni, corrosione atmosferica, forme, scelta del metallo e della forma, acciaio zincato (cap. 7)</td><td data-l="Grafico">durata dello zinco (p. 165)</td></tr>
+<tr><td data-l="Pagina"><strong>Materiali e sostenibilità</strong></td><td data-l="Contenuto">debito ecologico, LCA in quattro fasi, valutazione semplificata, tre livelli di sostenibilità, fine vita (cap. 19)</td><td data-l="Grafico">Tab. 19.1 (p. 394); costo energetico di 14 materiali, scala log. (Tab. 19.2)</td></tr>
+<tr><td data-l="Pagina"><strong>Unità di misura</strong></td><td data-l="Contenuto">cifre significative, arrotondamenti, notazione scientifica, ordini di grandezza, simboli (appendice)</td><td data-l="Grafico">Tab. A.1, A.2, A.3 (pp. 406–408)</td></tr>
+<tr><td data-l="Pagina">Indice A–Z</td><td data-l="Contenuto">le 112 schede per lettera, con nome inglese, sezione e sottocategoria</td><td data-l="Grafico">ricerca immediata (funziona anche senza JS: l'elenco resta completo)</td></tr>
+<tr><td data-l="Pagina">Glossario</td><td data-l="Contenuto">i termini spiegati nel sito, raccolti automaticamente a ogni build, con il rimando alla pagina</td><td data-l="Grafico">ricerca immediata</td></tr>
+<tr><td data-l="Pagina">Bibliografia</td><td data-l="Contenuto">i due libri in APA, che cosa viene da ciascuno e dove trovare le letture consigliate</td><td data-l="Grafico">–</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Che cosa è cambiato nel codice</h2>
+<ul>
+<li>Nuovo modello <strong>servizio</strong>. Le pagine di servizio si costruiscono per ultime, così il glossario usa i termini di <em>questa</em> build.</li>
+<li>Ogni termine porta con sé le pagine citate nel suo paragrafo: il glossario le registra come fonti. Se un termine nasce da un paragrafo senza fonte, la build si ferma.</li>
+<li>Filtro di ricerca in <code>app.js</code>, senza dipendenze: il campo compare solo se il JS è attivo, altrimenti l'elenco resta tutto visibile.</li>
+<li>Due schemi SVG statici, solo con simboli (F, L, M = F × L, F/2, δ) e nessun numero disegnato a mano.</li>
+<li>Nuovo controllo sulle fonti, in <code>strumenti/verifica-delcurto.js</code>: per ogni paragrafo con fonte Del Curto cerca i suoi numeri nell'OCR delle pagine citate, lette attraverso la mappa delle pagine. Serve soprattutto a intercettare gli scambi tra pagina del PDF e pagina del libro. Accanto c'è ora anche <code>verifica-lefteri.js</code>.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Ho controllato sull'immagine della pagina tutte le tabelle e le formule usate: Tab. 2.1 (p. 21), sedia e forze (pp. 52, 53, 55), chiave inglese (p. 58), tavolo da 72 cm (p. 63), trave 150/50 N (p. 66), azioni interne (p. 69), Tab. 5.1 (p. 86), flessione e momento di inerzia (pp. 88–94), zinco (p. 165), Tab. 19.1 (p. 394), Tab. 19.2 (p. 397), Tab. A.1–A.3 (pp. 406–408).</li>
+<li>Il controllo sul Del Curto non segnala niente nei sette approfondimenti: tutti i 213 numeri compaiono nelle pagine citate. È una rete a maglie larghe, perché ignora gli esponenti e i numeri brevi si trovano facilmente, ma basta a escludere errori di pagina. Le frasi senza numeri le ho ricontrollate sul testo.</li>
+<li>Ho passato allo stesso script anche le pagine del gruppo 1: 287 numeri trovati. Gli 8 segnalati sono numeri del Lefteri nello stesso paragrafo, prezzi convertiti, oppure «1,3» scritto «1,30».</li>
+<li>Dopo una seconda rilettura ho corretto quattro frasi che dicevano più della fonte: le fasi 1 e 4 dell'LCA (p. 392 le nomina soltanto), lo «sforzo di rottura per i materiali fragili» (ora citato da p. 37), il filamento «al calor bianco» (la fonte dice solo che emette luce) e il riferimento di σ = F/A₀, che è a p. 83.</li>
+<li>La Tab. 5.1 coincide valore per valore con la Tab. 3.4 già usata in «Proprietà», quindi non ci sono conflitti nuovi.</li>
+<li>La prova negativa funziona: togliendo una citazione da una pagina di servizio e da un paragrafo con un termine, la build fallisce con 3 errori.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Asterisco della Tab. 5.1</strong> (calcestruzzo 2*, vetro 30*): la tabella a p. 86 non ha legenda. La spiegazione, «a compressione», sta sotto la Tab. 3.4 a p. 36, che riporta gli stessi valori. La cito da lì.</li>
+<li><strong>Legno «circa 10 volte» più deformabile dell'acciaio</strong> (p. 86): il libro lo calcola con E ≈ 20 GPa per ricordarlo più facilmente, anche se la tabella dà 15. Lo dico esplicitamente.</li>
+<li><strong>Freccia e lunghezza</strong> (p. 91): il testo dice che la freccia cresce «con il quadrato» della lunghezza, mentre le formule di pp. 92–94 hanno L³. Non è una contraddizione: il quadrato vale a parità di momento, ma a parità di forza anche il momento cresce con L. Per non confondere scrivo solo che la freccia cresce con la lunghezza, e riporto le formule.</li>
+<li><strong>Fig. 19.4 (pane):</strong> le percentuali della figura nell'OCR sono illeggibili. Uso solo le quattro quote del testo: 20, 15, 45 e 20%.</li>
+<li><strong>Date del 2014:</strong> l'Overshoot Day al 19 agosto e le proposte della Commissione europea le presento come fatti del 2014, non come situazione attuale.</li>
+<li><strong>Processi:</strong> ho tolto il cenno alla zincatura a caldo nel riquadro sull'acciaio zincato e i nomi dei processi (laminazione, estrusione, colata) nella pagina sulla selezione. Resta solo l'idea che forma e processo sono legati, con il rimando al sito gemello.</li>
+<li><strong>Glossario:</strong> «amorfo» ha due spiegazioni diverse (polimeri e vetri) e compaiono entrambe. Non ho aggiunto il glossario del Lefteri (pp. 242–245): se vuoi, posso riformularne le voci utili e citarle.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Dal <strong>gruppo 3</strong> si passa alle 112 schede (una è già fatta, il PP). Propongo di cominciare con i materiali più usati nel design: gli 8 <strong>polimeri di largo consumo</strong> che mancano, i 4 <strong>metalli ferrosi</strong> e i 5 <strong>vetri</strong>, 17 schede in tutto, così tre sottocategorie risultano complete.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<28)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

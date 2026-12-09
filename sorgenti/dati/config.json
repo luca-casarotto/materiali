@@ -1,0 +1,112 @@
+{
+ "nota": "Impostazioni del sito. urlSitoProcessi vuoto = la riga 'Si lavora con…' resta senza link (risposta 2 dell'utente: sito in locale).",
+ "cartellaUscita": "..",
+ "urlSitoProcessi": "",
+ "cartellaGemello": "../../processi-design",
+ "colori": {
+  "grown": "#4d7a2e",
+  "softwood": "#5f8a3a",
+  "hardwood": "#7a5a2e",
+  "fibre": "#9a7b3c",
+  "animal": "#a4573f",
+  "plant": "#3f8a5c",
+  "oil-based": "#2f5fa8",
+  "engineering-polymers": "#4b4fa8",
+  "commodity-polymers": "#2f6fb0",
+  "mined": "#5b6470",
+  "metal-non-ferrous": "#6b7a8c",
+  "metal-ferrous": "#4a5563",
+  "traditional-ceramics": "#b0603a",
+  "advanced-ceramics": "#8a4f7a",
+  "glass": "#2f8a8a"
+ },
+ "righe": {
+  "base": [
+   "densita",
+   "modulo",
+   "resistenza",
+   "allungamento",
+   "tenacita",
+   "tmax",
+   "conducibilita-termica",
+   "durabilita",
+   "ottiche",
+   "costo"
+  ],
+  "polimeri": [
+   "tg",
+   "tm",
+   "rammollimento",
+   "resistenza-chimica",
+   "resistenza-uv"
+  ]
+ },
+ "definizioniRighe": {
+  "densita": {
+   "nome": "Densità",
+   "unita": "come nella fonte"
+  },
+  "modulo": {
+   "nome": "Rigidità (modulo elastico E)",
+   "unita": "GPa"
+  },
+  "resistenza": {
+   "nome": "Resistenza",
+   "unita": "MPa"
+  },
+  "allungamento": {
+   "nome": "Deformazione a rottura (duttilità)",
+   "unita": "%"
+  },
+  "tenacita": {
+   "nome": "Tenacità",
+   "unita": ""
+  },
+  "tmax": {
+   "nome": "Massima temperatura di servizio",
+   "unita": "°C"
+  },
+  "conducibilita-termica": {
+   "nome": "Conducibilità termica",
+   "unita": ""
+  },
+  "durabilita": {
+   "nome": "Durabilità",
+   "unita": ""
+  },
+  "ottiche": {
+   "nome": "Aspetto e proprietà ottiche",
+   "unita": ""
+  },
+  "costo": {
+   "nome": "Costo",
+   "unita": "€/kg"
+  },
+  "tg": {
+   "nome": "Temperatura di transizione vetrosa Tg",
+   "unita": "°C"
+  },
+  "tm": {
+   "nome": "Temperatura di fusione Tm",
+   "unita": "°C"
+  },
+  "rammollimento": {
+   "nome": "Temperatura di rammollimento",
+   "unita": "°C"
+  },
+  "resistenza-chimica": {
+   "nome": "Resistenza chimica",
+   "unita": ""
+  },
+  "resistenza-uv": {
+   "nome": "Resistenza ai raggi UV",
+   "unita": ""
+  }
+ },
+ "cambio": {
+  "euroPerSterlina": 1.3055,
+  "origine": "Media dei cambi medi annui BCE EUR/GBP 2014 (0,80612) e 2015 (0,72584) = 0,76598 £ per €, cioè 1,3055 € per £",
+  "nota": "convertito in euro al cambio medio 2014–2015"
+ },
+ "linkApprofondimentoProcessi": "https://luca-casarotto.github.io/processi/"
+}

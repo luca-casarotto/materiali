@@ -1,0 +1,203 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dà fino a 1000 m di filo per bozzolo nel riquadro sulla produzione e una fibra di un chilometro in quello sulla sostenibilità (p. 58): i due dati coincidono. Il Del Curto nomina la seta solo per gli archi mongoli e per il rayon; la frase sulla ragnatela (p. 12) riguarda la seta di ragno."
+ ],
+ "slug": "seta",
+ "nome": "Seta",
+ "sigla": "",
+ "nomeOriginale": "Silk (from silk worms)",
+ "sintesi": "La fibra naturale più resistente, lucente per la sezione prismatica, biocompatibile e biodegradabile: un “materiale nuovo e antico” {{c:lefteri:58}}.",
+ "inBreve": [
+  "La seta fu coltivata per la prima volta in Estremo Oriente più di 5000 anni fa e diede vita a una delle prime industrie globali. Dalla via della seta è riemersa di recente come materiale rinnovabile con molte possibilità fuori dall’abbigliamento {{c:lefteri:58}}.",
+  "Nasce come una proteina tutt’altro che affascinante, secreta da una ghiandola del baco che si nutre di foglie di gelso. È la fibra naturale più resistente e riflette la luce grazie alla sua sezione triangolare e prismatica {{c:lefteri:58}}.",
+  "Il professor Fiorenzo Omenetto della Tufts University la chiama “un materiale nuovo e antico” e studia come riportarla allo stato liquido che ha nella ghiandola del baco. Anche la seta di ragno, che si è scoperta essere un ottimo conduttore di calore, e quella delle api sono allo studio {{c:lefteri:58}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Ha un alto rapporto resistenza-peso, qualità ottiche, bassa conducibilità termica; è sostenibile, biodegradabile, biocompatibile e commestibile {{c:lefteri:59}}.",
+   "Un solo bozzolo dà fino a 1000 m di filo. Oltre alla tessitura si studiano altre lavorazioni, che dipendono dalla forma che prende la seta {{c:lefteri:58}}.",
+   "La resistenza del sottilissimo filo di una ragnatela è oggi irraggiungibile per i materiali prodotti dall’uomo {{c:delcurto:12}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "La seta oltre il tessuto",
+   "didascalia": "Il primo riquadro elenca le forme in cui si studia la seta, il secondo le tecniche proposte per lavorarla {{c:lefteri:58}}.",
+   "gruppi": [
+    {
+     "titolo": "Forme allo studio",
+     "voci": [
+      "nanoparticelle",
+      "spugne",
+      "film",
+      "fibre",
+      "blocchi solidi"
+     ]
+    },
+    {
+     "titolo": "Tecniche proposte",
+     "voci": [
+      "stampa a getto d’inchiostro 2D e 3D",
+      "elettrofilatura",
+      "litografia ottica",
+      "stampaggio",
+      "microlavorazione laser",
+      "rivestimento per rotazione"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "la fibra naturale più resistente; alto rapporto resistenza-peso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "58-59"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "bassa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 59
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 59
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "riflette la luce per la sezione triangolare e prismatica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 58
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "i nuovi usi sono ancora in ricerca",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 59
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È molto resistente {{c:lefteri:58}}.",
+  "Ha qualità ottiche eccellenti {{c:lefteri:58}}.",
+  "È biocompatibile {{c:lefteri:58}}.",
+  "È sostenibile {{c:lefteri:58}}."
+ ],
+ "contro": [
+  "Gran parte delle ricerche sui nuovi usi è ancora in fase di sviluppo {{c:lefteri:58}}."
+ ],
+ "applicazioni": [
+  "Oltre alla seta tessuta, Omenetto propone impianti nel corpo al posto di vene e arterie, fibre ottiche impiantabili che conservano dati grazie alle proprietà ottiche, prodotti compostabili e plastiche sostenibili {{c:lefteri:59}}.",
+  "I Mongoli costruivano archi potentissimi incollando tendini, {{l:bambu|bambù}}, corno e seta {{c:delcurto:328}}. Il rayon, brevettato nel 1884, nacque per imitare la lucentezza della seta {{c:delcurto:241}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "tessitura",
+    "gemello": "tessitura"
+   },
+   {
+    "nome": "stampa a getto d’inchiostro 2D e 3D",
+    "gemello": "prototipazione-rapida"
+   },
+   {
+    "nome": "microlavorazione laser",
+    "gemello": "taglio-laser"
+   }
+  ],
+  "fonte": "{{c:lefteri:58}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La Cina era il cuore della via della seta ed è ancora il primo produttore mondiale, seguita dall’India {{c:lefteri:59}}.",
+  "**Costo.** La fonte non dà un prezzo: le ricerche di Omenetto sono ancora in fase di sviluppo {{c:lefteri:59}}.",
+  "**Sostenibilità.** È il materiale più “verde” che si possa avere: biodegradabile, biocompatibile e con una resa altissima, perché il baco si protegge avvolgendosi in un bozzolo fatto di un’unica fibra lunga un chilometro {{c:lefteri:58}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

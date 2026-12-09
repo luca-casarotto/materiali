@@ -1,0 +1,238 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri chiama il bambù «il materiale più leggero della natura» (p. 74), ma dà per la balsa 40 kg/m³ (p. 47), molto meno dei 300–400 kg/m³ del bambù (p. 75). La frase non è riportata.",
+  "Il Del Curto nomina il bambù solo per gli archi mongoli (p. 328): la sua colonna è n.d."
+ ],
+ "slug": "bambu",
+ "nome": "Bambù",
+ "sigla": "",
+ "nomeOriginale": "Bamboo (Bambusoideae)",
+ "sintesi": "La pianta che cresce più in fretta al mondo, fino a un metro al giorno: leggera, elasticissima, con un ottimo rapporto resistenza-peso {{c:lefteri:74}} {{c:lefteri:75}}.",
+ "inBreve": [
+  "Negli ultimi anni il bambù ha attirato tanta attenzione da sembrare il materiale del XXI secolo, simbolo di sostenibilità; è stato anche così usato per vendere il “verde” da farci credere che tutto ciò che è di bambù sia per forza ecologico {{c:lefteri:74}}.",
+  "È la pianta che cresce più in fretta al mondo: alcune specie di questa erba crescono di un metro al giorno. Nel clima giusto lo si può coltivare quasi sotto casa, con bassi costi di trasporto; cinque anni dopo la semina si può costruirci un edificio, e dopo il taglio continua a crescere. Si spacca in strisce da intrecciare in cesti e mobili e ha usi alimentari, medicinali e strutturali: il materiale ideale per un naufrago {{c:lefteri:74}}.",
+  "È usato da secoli nei paesi tropicali e subtropicali, dove le tecniche di raccolta e costruzione si tramandano da centinaia di anni. Se l’avesse inventato l’uomo, sarebbe celebrato come un materiale miracoloso, accanto al Teflon e al Velcro {{c:lefteri:74}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Pesa 300–400 kg/m³ e ha un rapporto resistenza-peso eccellente; si rinnova in fretta, si lavora con poca energia e in molti modi, e si flette bene {{c:lefteri:75}}.",
+   "I suoi molti usi nascono dalle fibre, che si spaccano e si sfilacciano: oltre alle strutture a canne, servono per i tessuti. Come per il legno, le proprietà esatte di un pezzo dipendono da dove è preso rispetto agli anelli di crescita {{c:lefteri:74}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto ad alcuni legni",
+   "unita": "kg/m³",
+   "didascalia": "Densità del bambù e di alcuni legni {{c:lefteri:15}} {{c:lefteri:27}} {{c:lefteri:41}} {{c:lefteri:43}} {{c:lefteri:75}}. Per il bambù la barra arriva al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Bambù",
+     "valore": {
+      "v": "300–400",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 75
+      }
+     },
+     "numero": 400,
+     "evidenzia": true
+    },
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "300–400",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 75
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "rapporto resistenza-peso eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 75
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "estremamente elastico; si flette bene",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "74-75"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 75
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco {{c:lefteri:74}}.",
+  "È leggero e resistente {{c:lefteri:74}}.",
+  "È estremamente elastico {{c:lefteri:74}}.",
+  "Ha moltissimi usi {{c:lefteri:74}}.",
+  "Si rinnova in fretta {{c:lefteri:74}}."
+ ],
+ "contro": [
+  "Bisogna verificare che sia raccolto e lavorato in modo responsabile {{c:lefteri:74}}."
+ ],
+ "applicazioni": [
+  "L’uso del bambù cresce quasi in fretta quanto la pianta: strumenti musicali, ripari, architettura, pavimenti, ponteggi, coperture, medicina, {{l:cellulosa|cellulosa}}, carta, ponti, cesti, mobili, compensato di bambù e frangivento in agricoltura. A Hong Kong si usa per ponteggi di edifici fino a 70 piani, perché è più flessibile dell’{{l:acciaio|acciaio}} e si piega con il vento forte: dopo i tifoni, in Asia, ponteggi d’acciaio sono crollati mentre quelli di bambù sono rimasti in piedi. Le fibre si sfilacciano anche per farne tessuti {{c:lefteri:75}}.",
+  "I Mongoli lo usavano come anima dei loro potentissimi archi compositi {{c:delcurto:328}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "spacco in strisce e intreccio",
+    "gemello": "tessitura"
+   },
+   {
+    "nome": "compensato di bambù",
+    "gemello": "laminazione-legno"
+   },
+   {
+    "nome": "strutture a canne",
+    "gemello": "strutture-telaio-legno"
+   }
+  ],
+  "fonte": "{{c:lefteri:74}} {{c:lefteri:75}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La maggior parte della raccolta avviene nell’Asia meridionale e sud-orientale tropicale {{c:lefteri:75}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economico {{c:lefteri:75}}.",
+  "**Sostenibilità.** Si rigenera da solo: a differenza del legno, che chiede rimboschimenti intensivi, ricresce appena tagliato. Trasformarlo in materiale da costruzione costa due volte e mezzo meno che con il legno tradizionale e oltre 50 volte meno che con l’acciaio; secondo l’imprenditore Gunter Pauli, su 500 m² di terreno si raccoglie una casa all’anno {{c:lefteri:74}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

@@ -1,0 +1,258 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non tratta il policaprolattone: la sua colonna è n.d."
+ ],
+ "slug": "pcl",
+ "nome": "Policaprolattone",
+ "sigla": "PCL",
+ "nomeOriginale": "PCL (Polycaprolactones)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una plastica che fonde in una tazza d’acqua calda e si modella a mano come la plastilina; poi si lavora a macchina, ed è biodegradabile {{c:lefteri:122}}.",
+ "inBreve": [
+  "I policaprolattoni smentiscono molti luoghi comuni sulle plastiche: che servano calore e pressione alti per formarle, stampi d’{{l:acciaio|acciaio}} costosi, che non siano biodegradabili e che non vadano d’accordo con il corpo umano. Sono plastiche più sensoriali e giocose, grazie a una temperatura di fusione molto più bassa delle altre: hanno un carattere più vicino a un pezzo di plastilina che a un materiale da produzione di massa {{c:lefteri:122}}.",
+  "Fondono tra 58 e 60 °C: in una tazza d’acqua calda del bollitore diventano una pasta morbida e gommosa che si tira, si allunga e si modella. Tornati a temperatura ambiente si lavorano a macchina, si forano e si tagliano, finché non si rimettono in acqua calda per fonderli di nuovo. Così hanno trovato posto sia in classe sia in fabbrica: un modo di formare a mano più vicino alla cucina che alla produzione di massa {{c:lefteri:122}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si trova in granuli o in polvere e si lavora con i normali metodi dei termoplastici: stampaggio a iniezione, estrusione e calandratura per i film. Serve anche come adesivo {{c:lefteri:122}}.",
+   "La bassa temperatura di fusione permette di formarlo a mano dopo aver sciolto i granuli in acqua bollente, e di fare pareti spesse e piene, difficili da ottenere con lo stampaggio a iniezione. Indurito a temperatura ambiente, si lavora con i normali utensili da taglio {{c:lefteri:122}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Una plastica che si modella a mano",
+   "didascalia": "Il ciclo del policaprolattone: si fonde in acqua calda, si forma a mano, si lavora da freddo e si può fondere di nuovo {{c:lefteri:122}}.",
+   "passi": [
+    {
+     "titolo": "Granuli in acqua calda",
+     "testo": "fondono tra 58 e 60 °C"
+    },
+    {
+     "titolo": "Pasta morbida",
+     "testo": "si tira, si allunga, si modella a mano"
+    },
+    {
+     "titolo": "Raffreddamento",
+     "testo": "torna rigido a temperatura ambiente"
+    },
+    {
+     "titolo": "Lavorazione",
+     "testo": "si fora e si taglia a macchina"
+    },
+    {
+     "titolo": "Di nuovo in acqua calda",
+     "testo": "si fonde e si riforma"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 123
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "fonde già in acqua calda",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 122
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza all’abrasione; biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 123
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "4–5",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 123
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "58–60",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 122
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Ottimo per modelli e prototipi fatti a mano, ma non per oggetti che si scaldano {{c:lefteri:122-123}}."
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 123
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si forma con grande facilità a bassa temperatura {{c:lefteri:122}}.",
+  "È biodegradabile {{c:lefteri:122}}.",
+  "È molto resistente {{c:lefteri:122}}.",
+  "Non è tossico e aderisce facilmente ad altri materiali {{c:lefteri:123}}.",
+  "È riciclabile {{c:lefteri:122}}."
+ ],
+ "contro": [
+  "Deriva dal petrolio, quindi non da una fonte rinnovabile {{c:lefteri:122}}."
+ ],
+ "applicazioni": [
+  "Unito al {{l:pet|PET}} nelle fibre delle cinture di sicurezza le rende più morbide e flessibili; in Corea si usa per i sacchi della spazzatura; come adesivo incolla suole, imballaggi laminati e tessuti. Poiché fonde a bassa temperatura e si forma facilmente, in medicina sostituisce il gesso per steccature e impronte dentali: un foglio ammorbidito si modella intorno all’osso rotto. Calandrato in film serve per imballaggi a contatto diretto con i cibi; si usa anche per prototipi, forme per la formatura sotto vuoto e stampi per colata {{c:lefteri:123}}. L’immagine della fonte mostra le sedie Amateur Masters di Jerszy Seymour {{c:lefteri:122}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "formatura a mano in acqua calda"
+   },
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "calandratura di film"
+   },
+   {
+    "nome": "lavorazione a macchina",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:122}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque; tra i nomi commerciali, InstaMorph®, ShapeLock®, PolyMorph®, Plastimake® e Protoplast® {{c:lefteri:123}}.",
+  "**Costo.** Da 5,22 a 6,53 €/kg {{c:lefteri:123}}.",
+  "**Sostenibilità.** Due vantaggi: fonde a bassa temperatura, quindi la lavorazione consuma poca energia, ed è biodegradabile {{c:lefteri:122}}."
+ ],
+ "famiglia": "Polimeri tecnici termoplastici a bassa temperatura di fusione {{c:lefteri:122}}."
+}

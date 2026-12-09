@@ -1,0 +1,209 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto nomina il marmo solo come esempio (p. 79, un blocco che si deforma in modo impercettibile; p. 337, una didascalia): la sua colonna è n.d."
+ ],
+ "slug": "marmo",
+ "nome": "Marmo",
+ "sigla": "",
+ "nomeOriginale": "Marble",
+ "sintesi": "La pietra del lusso e della scultura: a grana finissima, si scolpisce bene, ma è più tenera e meno resistente del granito {{c:lefteri:216}}.",
+ "inBreve": [
+  "Da millenni è un materiale nobile, diffuso nella scultura e nell’architettura {{c:lefteri:216}}.",
+  "Le rocce si dividono in tre grandi famiglie: ignee, nate dal magma o dalla lava; sedimentarie, fatte di frammenti erosi e cementati in migliaia di anni; e {{t:metamorfiche|rocce trasformate in un altro tipo di roccia nel corso di tempi lunghissimi}}, trasformate da un tipo all’altro in tempi lunghissimi. Il marmo è metamorfico: nasce dal calcare, cioè carbonato di calcio {{c:lefteri:216}}.",
+  "Può essere riccamente venato o di un bianco freddo e opaco che, in lastre sottili, diventa traslucido. Le venature continuano in tutto lo spessore, e lastre vicine si accostano a specchio per far combaciare il disegno, un effetto molto usato in architettura {{c:lefteri:216}}."
+ ],
+ "struttura": {
+  "titolo": "Perché si scolpisce bene",
+  "paragrafi": [
+   "La sua struttura cristallina è fine, molto diversa dai grani grossi del {{l:granito|granito}}: è questo che lo rende adatto all’intaglio e così amato dagli scultori {{c:lefteri:216}}.",
+   "È denso e abbastanza duro, ma non resiste all’abrasione quanto il granito e non ne ha la durezza: per una pietra è piuttosto tenero, un’altra ragione per cui si scolpisce così bene {{c:lefteri:216}}. Ha durezza Shore 45–56 {{c:lefteri:214}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Granito e marmo: quanto sono duri",
+   "unita": "durezza Shore",
+   "didascalia": "Durezza Shore delle due pietre: il granito è molto più duro del marmo {{c:lefteri:214}}. Le barre arrivano al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Granito",
+     "valore": {
+      "v": "85–100",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 214
+      }
+     }
+    },
+    {
+     "nome": "Marmo",
+     "valore": {
+      "v": "45–56",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 214
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "alta; poroso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 216
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza Shore 45–56",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 214
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "bassa resistenza a usura e agenti chimici; meno durevole del granito; sbiadisce con gli agenti atmosferici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 216
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida fino a una finitura vetrosa; traslucido in lastre sottili",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 216
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "caro da estrarre",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 217
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È denso e duro {{c:lefteri:216}}.",
+  "Evoca il lusso {{c:lefteri:216}}.",
+  "Si scolpisce molto bene {{c:lefteri:216}}."
+ ],
+ "contro": [
+  "È caro da estrarre e lavorare, con molti scarti {{c:lefteri:216}}.",
+  "Resiste poco all’usura e agli agenti chimici {{c:lefteri:216}}."
+ ],
+ "applicazioni": [
+  "Il Marble Arch di Londra è in marmo di Carrara, un marmo bianco che prende il nome dalla zona di estrazione. Si usa anche per sculture, lapidi, benché sia meno resistente del granito, ed elementi architettonici {{c:lefteri:217}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "taglio a mano"
+   },
+   {
+    "nome": "sabbiatura",
+    "gemello": "sabbiatura"
+   },
+   {
+    "nome": "taglio CNC",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "taglio a getto d’acqua",
+    "gemello": "taglio-getto-acqua"
+   }
+  ],
+  "fonte": "{{c:lefteri:216}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Nel Regno Unito ci sono diverse cave, ma il marmo arriva anche da Italia, Grecia, Portogallo e Scandinavia {{c:lefteri:217}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Come per le altre pietre, la durezza e l’estrazione producono molti scarti e solo una piccola parte si vende: estrarlo costa caro {{c:lefteri:217}}.",
+  "**Sostenibilità.** Estrazione e trasporto lasciano una forte impronta di carbonio e danneggiano l’ambiente {{c:lefteri:216}}."
+ ],
+ "famiglia": "Pietra naturale, roccia metamorfica, che qui sta tra i ceramici tradizionali {{c:lefteri:216}}."
+}

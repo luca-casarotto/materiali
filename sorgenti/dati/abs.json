@@ -1,0 +1,308 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "La massima temperatura d’impiego (90 °C) non è scritta come numero: è ricavata con la regola Tmax = Tg del SAN − 20 °C riportata nella figura 13.86 (p. 303), come per il PMMA."
+ ],
+ "slug": "abs",
+ "nome": "Acrilonitrile-butadiene-stirene",
+ "sigla": "ABS",
+ "nomeOriginale": "ABS (Acrylonitrile Butadiene Styrene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La plastica tuttofare: rigida, colorata, lucida e quasi indistruttibile, con tolleranze di stampaggio strettissime; è una matrice rigida resa tenace da una fase gommosa {{c:lefteri:98}} {{c:delcurto:303}}.",
+ "inBreve": [
+  "L’ABS è una delle plastiche più versatili: per un designer è una scelta facile in distinta materiali, quella che si indica quando non viene in mente altro {{c:lefteri:98}}.",
+  "Può essere rigido, colorato e lucido, e i mattoncini Lego mostrano quanto sia quasi indistruttibile per gli oltre 400 milioni di bambini che ci giocano ogni anno. Raggiunge una tolleranza di produzione altissima, 0,002 mm: è questa che fa funzionare sempre l’incastro tra bottoncini e tubetti, così che i mattoncini restino uniti {{c:lefteri:98}}.",
+  "Appartiene alla famiglia degli stireni e unisce tre monomeri: circa il 25% di acrilonitrile, il 20% di gomma polibutadiene e il 55% di stirene. Dosando i tre ingredienti si regolano le proprietà, con un buon equilibrio di tenacità, durezza e rigidità che lo rende competitivo con metallo, legno e altri materiali tradizionali {{c:lefteri:98}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È un {{t:polimero tenacizzato|polimero rigido a cui si aggiunge una parte di polimero gommoso per renderlo resistente agli urti; si dice anche antiurto}}: si ottiene mescolando il copolimero stirene-acrilonitrile (SAN) con il polibutadiene (PB) in rapporto 80/20 {{c:delcurto:303}}.",
+   "I due polimeri non si mescolano, quindi l’ABS è un materiale a due fasi, con due Tg: 110 °C la matrice di SAN, vetrosa a temperatura ambiente, e −80 °C il PB, gommoso. Il modulo dipende soprattutto dalla matrice e resta dell’ordine del GPa finché il SAN è vetroso; sopra i 110 °C anche la matrice diventa gommosa e il modulo scende all’ordine del MPa {{c:delcurto:303-304}}.",
+   "A temperatura ambiente la matrice lo rende rigido e la fase gommosa dispersa lo rende tenace: snerva a sforzi di circa 40 MPa e si deforma a rottura molto più del solo SAN {{c:delcurto:303-304}}. Il campo d’uso va da 20 °C sopra la Tg del PB a 20 °C sotto quella del SAN {{c:delcurto:303}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Due fasi in un solo materiale",
+   "didascalia": "L’ABS è una miscela di due polimeri che non si mescolano: una matrice rigida e una fase gommosa dispersa che la rende tenace {{c:delcurto:303}}.",
+   "gruppi": [
+    {
+     "titolo": "Matrice: SAN (80%)",
+     "evidenzia": true,
+     "voci": [
+      "stirene-acrilonitrile",
+      "vetrosa a temperatura ambiente",
+      "Tg 110 °C",
+      "dà rigidità e modulo"
+     ]
+    },
+    {
+     "titolo": "Fase dispersa: PB (20%)",
+     "voci": [
+      "polibutadiene",
+      "gommosa a temperatura ambiente",
+      "Tg −80 °C",
+      "dà tenacità agli urti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "L’ABS sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: la Tg della matrice di SAN e la massima temperatura d’impiego, pari a questa Tg meno 20 °C {{c:delcurto:303}}. L’ABS è amorfo e non ha una temperatura di fusione dei cristalli."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigidità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "dell’ordine del GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 303
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "duro e resistente ai graffi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "circa 40",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 304
+    },
+    "nota": "sforzo di snervamento"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "molto maggiore di quello del SAN",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 304
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "estremamente tenace; buona resistenza all’urto anche a bassa temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 304
+    }
+   },
+   "perIlProgetto": "È la scelta tipica per pezzi che devono resistere a urti e cadute {{c:lefteri:98}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "infiammabile alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "90",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 303
+    },
+    "nota": "calcolata con la regola Tg del SAN − 20 °C; la minima è Tg del PB + 20 °C, cioè −60 °C"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "ottima stabilità dimensionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "rigido, colorato e lucido; colori facili da riprodurre",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,90",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 99
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "110",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 303
+    },
+    "nota": "della matrice di SAN; la fase di PB ha −80 °C"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "il SAN della matrice resiste bene ai grassi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 303
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 98
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Per l’esterno conviene l’ASA, che nasce proprio per resistere ai raggi UV {{c:lefteri:100}}."
+  }
+ ],
+ "pro": [
+  "Costa poco ed è versatile {{c:lefteri:98}}.",
+  "Si lavora facilmente, senza ritiri né avvallamenti in superficie {{c:lefteri:98}}.",
+  "È tenacissimo e resiste bene agli urti {{c:lefteri:98}} {{c:delcurto:303-304}}.",
+  "È riciclabile {{c:lefteri:98}}."
+ ],
+ "contro": [
+  "È infiammabile alle alte temperature {{c:lefteri:98}}.",
+  "Resiste poco ai raggi UV {{c:lefteri:98}}."
+ ],
+ "applicazioni": [
+  "È impossibile elencare tutti gli usi: va dai Lego ai piatti doccia e ai robot da cucina, fino a tanti altri elettrodomestici. Miscelato con il {{l:pc|PC}}, dà gusci di cellulari più resistenti {{c:lefteri:99}}.",
+  "I settori principali sono le carcasse degli elettrodomestici, come telefoni e computer, gli interni delle auto, gli oggetti d’arredamento e i giocattoli {{c:delcurto:304}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "espanso strutturale"
+   },
+   {
+    "nome": "rivestimento galvanico",
+    "gemello": "galvanostegia"
+   }
+  ],
+  "fonte": "{{c:lefteri:98}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori {{c:lefteri:99}}.",
+  "**Costo.** 2,48 €/kg {{c:lefteri:99}}.",
+  "**Sostenibilità.** È riciclabile, ma deriva dal petrolio e quindi non è una scelta sostenibile; si studia un ABS “verde” che usa la gomma naturale come ingrediente {{c:lefteri:98}}."
+ ],
+ "famiglia": "Miscele di polimeri: polimeri tenacizzati, detti anche antiurto {{c:delcurto:302-303}}."
+}

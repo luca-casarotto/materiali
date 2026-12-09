@@ -1,0 +1,240 @@
+{
+ "tipo": "scheda",
+ "slug": "epp",
+ "nome": "Polipropilene espanso",
+ "sigla": "EPP",
+ "nomeOriginale": "EPP (Expanded Polypropylene Foam)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una schiuma leggera ma compatta, nota soprattutto come imballaggio, che ha usi molto più duraturi: caschi, protezioni per l’auto, tavole da surf {{c:lefteri:140-141}}.",
+ "inBreve": [
+  "L’EPP è un {{l:pp|polipropilene}} pieno d’aria. La sua qualità più particolare è proprio questa struttura alveolare, che si può regolare su diverse densità per ottenere blocchi spessi, pieni e leggeri {{c:lefteri:140}}.",
+  "Il suo limite d’immagine è lo stesso del {{l:eps|polistirene espanso}}: l’uso più visibile è l’imballaggio economico e di breve durata. Come l’EPS si può formare in pezzi con pareti molto spesse; in più si può colorare, stampare in superficie, ricevere grafiche in rilievo dallo stampo, anche con più colori nello stesso pezzo per un effetto screziato {{c:lefteri:140}}.",
+  "Si può anche stampare direttamente dentro l’involucro di altri componenti, riducendo tempi e costi di montaggio {{c:lefteri:140}}. Assorbe molto bene gli urti e isola dal calore {{c:lefteri:141}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Gli espansi sono {{t:solidi cellulari|materiali fatti di celle piene di gas, delimitate da pareti e spigoli di materiale solido}} tridimensionali. Rispetto al polimero compatto possono avere densità e modulo elastico fino a mille volte più bassi e una conducibilità termica almeno dieci volte più bassa {{c:delcurto:306-307}}.",
+   "Negli espansi a base di {{l:ps|PS}}, {{l:pe|PE}} e PP gli spigoli delle celle, quando l’espanso viene schiacciato, si deformano in modo permanente o si rompono: si parla di collasso plastico {{c:delcurto:310}}. L’energia dell’urto viene così quasi tutta dissipata e il pezzo non rimbalza; per questo questi espansi si usano per imballaggi, protezioni sportive e imbottiture dei caschi {{c:delcurto:310-311}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "celleEspanso",
+   "titolo": "Celle chiuse e celle aperte",
+   "didascalia": "Le due strutture di base degli espansi: nelle celle chiuse il materiale solido forma spigoli e pareti, nelle celle aperte solo gli spigoli; esistono anche celle parzialmente aperte {{c:delcurto:308}}. Le fonti non dicono quale struttura abbia l’EPP."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "bassa, regolabile in produzione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "140-141"
+    }
+   },
+   "delcurto": {
+    "v": "fino a mille volte inferiore a quella del polimero compatto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 307
+    },
+    "nota": "per gli espansi polimerici in genere"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "fino a mille volte inferiore a quello del polimero compatto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 307
+    },
+    "nota": "per gli espansi polimerici in genere"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "durevole, ottimo assorbimento degli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "140-141"
+    }
+   },
+   "delcurto": {
+    "v": "collasso plastico: dissipa l’energia dell’urto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 310
+    },
+    "nota": "come gli altri espansi a base di PS, PE e PP"
+   },
+   "perIlProgetto": "Un espanso che dissipa l’energia protegge senza far rimbalzare l’oggetto o la persona {{c:delcurto:311}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buon isolante termico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 141
+    }
+   },
+   "delcurto": {
+    "v": "almeno dieci volte inferiore a quella del polimero compatto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 307
+    },
+    "nota": "per gli espansi polimerici in genere"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "durevole",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 140
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si colora e si stampa, anche in più colori nello stesso pezzo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 140
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente basso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 140
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco ed è leggero {{c:lefteri:140}}.",
+  "È durevole e assorbe molto bene gli urti {{c:lefteri:140-141}}.",
+  "La densità si regola in produzione {{c:lefteri:140-141}}.",
+  "Isola dal calore e si può colorare {{c:lefteri:141}}.",
+  "È riciclabile {{c:lefteri:140}}."
+ ],
+ "contro": [
+  "Genera molti rifiuti, voluminosi e difficili da smaltire {{c:lefteri:140}}."
+ ],
+ "applicazioni": [
+  "Le sue proprietà lo rendono utile per tavole da surf e caschi da bicicletta, cassette per frutta e verdura, blocchi isolanti, protezioni contro gli urti della testa nei poggiatesta delle auto, anime dei paraurti, riempimenti del piantone dello sterzo e smorzamento acustico. Negli imballaggi può includere molle per una protezione in più {{c:lefteri:141}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio con vapore in stampi di alluminio maschio e femmina"
+   }
+  ],
+  "fonte": "{{c:lefteri:140}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori {{c:lefteri:141}}.",
+  "**Costo.** Relativamente basso {{c:lefteri:140}}.",
+  "**Sostenibilità.** Come per gli altri espansi, il vantaggio di usare poco materiale va confrontato con i rifiuti che produce e con la difficoltà di smaltire oggetti così voluminosi {{c:lefteri:140}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 140), nella pagina dell’EPP, scrive «EPS is much less brittle, offering a higher degree of flexibility»: dal contesto e dal confronto con p. 142 (l’EPS è meno flessibile e meno resistente dell’EPP) sembra riferito all’EPP. La frase non è stata usata."
+ ],
+ "famiglia": "Polimeri espansi, cioè solidi cellulari, a base di polipropilene {{c:delcurto:307}} {{c:lefteri:140}}."
+}

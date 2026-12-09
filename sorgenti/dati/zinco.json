@@ -1,0 +1,253 @@
+{
+ "tipo": "scheda",
+ "slug": "zinco",
+ "nome": "Zinco",
+ "sigla": "Zn",
+ "nomeOriginale": "Zinc (Zn)",
+ "sintesi": "Un metallo economico che fonde a bassa temperatura e si cola in pezzi complessi; soprattutto, protegge l’acciaio dalla corrosione {{c:lefteri:188}}.",
+ "inBreve": [
+  "Non ha la personalità e le associazioni forti di altri metalli, come la leggerezza di pregio del {{l:magnesio|magnesio}} o il lusso dell’{{l:argento|argento}}, e alla vista non colpisce. Eppure è un materiale importante, da solo e come compagno di altri metalli {{c:lefteri:188}}.",
+  "È il terzo metallo non ferroso più usato, dopo {{l:alluminio|alluminio}} e {{l:rame|rame}}. Le sue leghe sono i metalli che più spesso sostituiscono le plastiche nei componenti complessi {{c:lefteri:188}}.",
+  "Si può usare anche in pezzi massicci e come elemento degli ottoni, ma l’uso principale è il rivestimento dell’{{l:acciaio|acciaio}} per proteggerlo dalla corrosione {{c:delcurto:140}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Lo zinco ha densità 7,13 g/cm³, fonde a 419,5 °C e a temperatura ambiente ha reticolo esagonale compatto {{c:delcurto:140}}.",
+   "Il basso punto di fusione è uno dei motivi per cui è ideale per i getti: i getti di zinco sono ovunque ci siano parti metalliche dettagliate e complesse, per esempio sotto la cromatura di maniglie, rubinetti e cavatappi {{c:lefteri:188}}.",
+   "Ha proprietà meccaniche scarse, ma usato come rivestimento protegge l’acciaio dalla corrosione. Si corrode più lentamente dell’acciaio, e sempre meno con il tempo, perché i suoi prodotti di corrosione schermano in parte la superficie; rendono il metallo opaco e chiaro, ma in modo abbastanza uniforme {{c:delcurto:164}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto dura un rivestimento di zinco di 25–30 µm",
+   "unita": "anni",
+   "didascalia": "Durata di un rivestimento di zinco di 25–30 µm in diversi ambienti: gli inquinanti accelerano molto la corrosione {{c:delcurto:165}}. Dove la fonte dà un limite la barra arriva a quel valore.",
+   "voci": [
+    {
+     "nome": "Rurale e secco",
+     "valore": {
+      "v": "più di 100",
+      "u": "anni",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 165
+      }
+     },
+     "evidenzia": true,
+     "numero": 100
+    },
+    {
+     "nome": "Rurale e umido",
+     "valore": {
+      "v": "più di 20",
+      "u": "anni",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 165
+      }
+     },
+     "evidenzia": true,
+     "numero": 20
+    },
+    {
+     "nome": "Marino o industriale",
+     "valore": {
+      "v": "anche meno di 5",
+      "u": "anni",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 165
+      }
+     },
+     "evidenzia": true,
+     "numero": 5
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "7,13",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 140
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "160",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "sforzo di rottura indicativo; fino a 330 MPa nelle leghe"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "relativamente fragile; buona durezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 189
+    }
+   },
+   "delcurto": {
+    "v": "proprietà meccaniche scarse",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 164
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "alta resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 189
+    }
+   },
+   "delcurto": {
+    "v": "minore di quella dell’alluminio, ma superiore a quella dell’acciaio al carbonio",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 164
+    }
+   },
+   "perIlProgetto": "Sull’acciaio fa da protezione: vedi {{l:corrosione|La corrosione}} {{c:delcurto:164}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grigio-azzurro argenteo; accetta bene le finiture decorative",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 188
+    }
+   },
+   "delcurto": {
+    "v": "la corrosione lo rende opaco e chiaro",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 164
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,15",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 189
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco {{c:lefteri:188}}.",
+  "È ideale per i getti {{c:lefteri:188}}.",
+  "Resiste alla corrosione {{c:lefteri:188}}.",
+  "Si lega bene con altri metalli ed è igienico {{c:lefteri:189}}.",
+  "È riciclabile {{c:lefteri:188}}."
+ ],
+ "contro": [
+  "È relativamente fragile {{c:lefteri:188}}.",
+  "Non è bello, ma accetta bene le finiture decorative {{c:lefteri:188}}.",
+  "Gli inquinanti ne accelerano molto la corrosione {{c:delcurto:165}}."
+ ],
+ "applicazioni": [
+  "Oltre che per la {{t:zincatura|rivestimento di zinco che protegge l’acciaio dalla corrosione}} dell’acciaio, si usa in getti di lega. Le leghe di zinco si vedono di rado al naturale, perché quasi sempre sono rivestite: il comune cavatappi da cucina è spesso in lega di zinco nichelata {{c:lefteri:189}}.",
+  "È anche un elemento indispensabile per il corpo umano, dove sostiene il sistema immunitario {{c:lefteri:189}}; secondo lo US Bureau of Mines, una persona ne usa in media 331 kg nella vita {{c:lefteri:188}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "pressofusione",
+    "gemello": "pressofusione"
+   },
+   {
+    "nome": "fusione centrifuga",
+    "gemello": "fusione-centrifuga"
+   },
+   {
+    "nome": "elettrodeposizione",
+    "gemello": "galvanostegia"
+   },
+   {
+    "nome": "verniciatura",
+    "gemello": "verniciatura-spruzzo"
+   },
+   {
+    "nome": "anodizzazione",
+    "gemello": "anodizzazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:188}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È il ventiquattresimo elemento più comune sulla Terra. Ci sono miniere in tutto il mondo; le principali zone sono Cina, Australia e Perù, e nel 2010 la Cina ha prodotto il 29% dello zinco mondiale {{c:lefteri:189}}.",
+  "**Costo.** 1,50 €/kg {{c:lefteri:189}}.",
+  "**Sostenibilità.** Nel 2011, negli Stati Uniti, circa il 53% dello zinco usato veniva da recupero. Fondendo a bassa temperatura, si può sostenere che abbia meno energia incorporata dei metalli che fondono a temperature alte {{c:lefteri:188}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (pp. 166 e 188) dà per lo zinco, secondo lo US Geological Survey 2011, una produzione di «around 12,000 tons per year» e riserve di 250.000 tonnellate: cifre molto basse per il terzo metallo non ferroso più usato, forse per un errore di unità. Non sono state riportate."
+ ],
+ "famiglia": "Metalli non ferrosi {{c:delcurto:140}}."
+}

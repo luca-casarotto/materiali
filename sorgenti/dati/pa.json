@@ -1,0 +1,363 @@
+{
+ "tipo": "scheda",
+ "conflitti": [
+  "Poliammide, resistenza agli agenti chimici: limitata (lefteri p. 112) | buona (delcurto p. 290, Tab. 13.6 p. 297)"
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 112) scrive che i pezzi a parete sottile sono «particularly dimensionally stable» subito dopo aver detto che l’umidità ne riduce la resistenza: probabilmente manca una negazione. Non è riportato come pregio.",
+  "La figura 13.58 (p. 290) dà 265 °C di fusione per la PA 6,6; il testo di p. 291 dice circa 260 °C. In tabella c’è la PA 6.",
+  "La Tab. 15.3 del Del Curto (p. 321) dà 100–180 °C come massima temperatura di utilizzo dell’intero gruppo «PA, PP, PBT, PET, PC, POM», più bassa dei valori della Tab. 13.6 per alcuni di essi: in tabella si usano i valori del singolo polimero."
+ ],
+ "slug": "pa",
+ "nome": "Poliammide",
+ "sigla": "PA",
+ "nomeOriginale": "PA (Polyamide)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Il nylon: scivoloso, tenace e resistente, con basso attrito e ottima resistenza all’abrasione, tanto da sostituire spesso i metalli; il suo punto debole è l’acqua che assorbe {{c:lefteri:112}} {{c:delcurto:290}}.",
+ "inBreve": [
+  "Scoperta a quanto pare per caso in un laboratorio DuPont, la poliammide diede agli anni Quaranta un materiale rivoluzionario. Nylon, il nome commerciale DuPont, entrò nella cultura popolare: nato per sostituire la {{l:seta|seta}}, divenne il simbolo dell’età della plastica. Scorrevolezza setosa, tenacità e resistenza a trazione spiegano il successo delle calze da donna {{c:lefteri:112}}.",
+  "Oggi le poliammidi sono ovunque, dalle setole dello spazzolino alla suola delle scarpe, e come materiale stampato hanno preso il posto dei metalli in molti usi {{c:lefteri:112}}. Fu sintetizzata nel 1941 da Wallace Hume Carothers, alla DuPont {{c:delcurto:241}}.",
+  "Le formulazioni sono moltissime: PA 6,6, PA 6,12, PA 4,6, PA 6 e PA 12, con molti gradi intermedi. Le più diffuse sono la PA 6,6 e la PA 6, con proprietà meccaniche simili; più basso è il numero, più bassa è in genere la temperatura di fusione e più leggero il materiale {{c:lefteri:112}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Le poliammidi sono polimeri {{t:semicristallino|polimero fatto di due fasi: una cristallina, con catene ordinate, e una amorfa, con catene disordinate}}, con Tg di circa 60 °C e temperatura di fusione tra 180 e 260 °C, secondo la composizione chimica. Resistono bene agli agenti chimici, hanno un basso coefficiente d’attrito e resistono bene all’abrasione {{c:delcurto:290}}.",
+   "Per i gruppi ammidici della catena assorbono acqua, tanto più quanti più gruppi ammidici ci sono rispetto agli atomi di carbonio {{c:delcurto:290}}. L’acqua abbassa la Tg: nella PA 6,6 passa da 60 °C, appena stampata, a 20 °C dopo l’esposizione ad aria al 50% di umidità e a −10 °C al 100%. Il materiale diventa più tenace ma meno resistente; la temperatura di fusione resta invece costante {{c:delcurto:291}}.",
+   "Per l’umidità perde resistenza e i pezzi a parete sottile risentono nelle dimensioni {{c:lefteri:112}}. Si estrude con difficoltà, perché fusa è poco viscosa, ma si stampa bene a iniezione; si fila in fibre, si estrude in film multistrato per bottiglie, si carica con fibre di vetro e con i plastificanti diventa più flessibile {{c:lefteri:112}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanta acqua assorbe",
+   "unita": "%",
+   "didascalia": "Acqua assorbita a 23 °C fino a saturazione da quattro poliammidi {{c:delcurto:290}}. In aria al 50% di umidità i valori sono più bassi: 2,7% la PA 6, 0,7% la PA 12 {{c:delcurto:290}}.",
+   "voci": [
+    {
+     "nome": "PA 6",
+     "valore": {
+      "v": "9,5",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "PA 6,6",
+     "valore": {
+      "v": "8,5",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     }
+    },
+    {
+     "nome": "PA 11",
+     "valore": {
+      "v": "1,9",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     }
+    },
+    {
+     "nome": "PA 12",
+     "valore": {
+      "v": "1,5",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 290
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "La PA 6 sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà, per la PA 6: Tg {{c:delcurto:290}}, massima temperatura d’impiego {{c:delcurto:297}} e fusione {{c:delcurto:290}}. L’acqua assorbita abbassa la Tg {{c:delcurto:291}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "più leggera nei gradi con numero più basso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "1,13",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 290
+    },
+    "nota": "PA 6; la PA 6,6 ha 1,14"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "2,8",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    },
+    "nota": "PA 6; la PA 6,6 ha 3,0"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta resistenza a trazione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "45",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    },
+    "nota": "PA 6 al 50% di umidità; la PA 6,6 ha 60"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "aumenta con l’acqua assorbita",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 291
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "più tenace con l’acqua assorbita",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 291
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    },
+    "nota": "PA 6; la PA 6,6 ha 240"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste poco all’umidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "assorbe acqua: fino al 9,5% la PA 6",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 290
+    }
+   },
+   "perIlProgetto": "Nei pezzi di precisione va considerato che l’acqua cambia dimensioni e proprietà {{c:lefteri:112}} {{c:delcurto:291}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,55",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 113
+    },
+    "nota": "PA 6"
+   },
+   "delcurto": {
+    "v": "1,5–2,5",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 290
+    },
+    "nota": "per le più comuni"
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 60",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 290
+    },
+    "nota": "secca da stampaggio; scende con l’acqua assorbita"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "220",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 290
+    },
+    "nota": "PA 6; la PA 6,6 ha 265"
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "limitata",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 112
+    }
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "290,297"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "discreta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  }
+ ],
+ "pro": [
+  "Ha basso attrito ed è molto resistente all’abrasione {{c:lefteri:112-113}} {{c:delcurto:290}}.",
+  "Ha un’alta resistenza a trazione {{c:lefteri:112}}.",
+  "Resiste alle alte temperature {{c:lefteri:112}}.",
+  "Si mescola bene con altri materiali {{c:lefteri:113}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:112}}."
+ ],
+ "contro": [
+  "Resiste poco all’umidità {{c:lefteri:112}} {{c:delcurto:290-291}}.",
+  "La resistenza agli agenti chimici è limitata {{c:lefteri:112}}."
+ ],
+ "applicazioni": [
+  "I gradi rinforzati con fibra di vetro sostituiscono spesso il metallo, anche in parti strutturali di mobili e in usi faticosi come le attrezzature sportive. Si trova in tessuti, tappeti, corde di strumenti musicali, cinture di sicurezza, ingranaggi, cuscinetti e camme; le fibre in lenze e tappeti. Il film, tenace e poco permeabile ai gas, serve per imballare cibi, anche quelli da bollire nella busta {{c:lefteri:113}}.",
+  "Il mercato principale di PA 6 e PA 6,6 è il tessile, ma si usano anche nei trasporti, nell’elettronica e nell’arredamento {{c:delcurto:291}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "filatura di fibre"
+   },
+   {
+    "nome": "estrusione di film multistrato"
+   },
+   {
+    "nome": "rinforzo con fibre di vetro"
+   }
+  ],
+  "fonte": "{{c:lefteri:112}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; tra i nomi commerciali, Nylon®, Perlon®, Grilon® ed Enkalon® {{c:lefteri:112-113}}.",
+  "**Costo.** La PA 6 costa 3,33 €/kg {{c:lefteri:113}}; le poliammidi più comuni tra 1,5 e 2,5 €/kg {{c:delcurto:290}}.",
+  "**Sostenibilità.** È un termoplastico e si può riciclare, ma oggi la PA usata dai consumatori non si ricicla in grandi quantità; alcuni fornitori offrono PA da scarti industriali. I gradi rinforzati con fibre sono difficili da riciclare {{c:lefteri:112}}. I tecnopolimeri come il nylon costano 120–180 MJ/kg di energia, quelli riciclati 15–20 {{c:delcurto:397}}."
+ ],
+ "famiglia": "Polimeri semicristallini {{c:delcurto:290}}."
+}

@@ -1,0 +1,278 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri paragona la resina fenolica a «urea, melamine formaldehyde and urea formaldehyde» (p. 120), ripetendo l’urea: nel testo sono nominate una volta sola."
+ ],
+ "slug": "fenolica",
+ "nome": "Resina fenolica",
+ "sigla": "PF",
+ "nomeOriginale": "PF (Phenol-formaldehyde, aka Phenolic)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La bachelite: il primo grande termoindurente, scuro, duro e isolante, che aprì l’età della plastica; oggi ha pochi usi, dai manici delle pentole ai laminati {{c:lefteri:120}} {{c:delcurto:241}}.",
+ "inBreve": [
+  "La resina fenolica evoca i “vecchi tempi”: il suo marrone semilucido ricorda i mercatini dell’usato, dove oggetti consumati aspettano che la moda li renda di nuovo desiderabili. Con questa plastica di un’epoca passata è difficile che succeda {{c:lefteri:120}}.",
+  "Messa a punto da Leo Baekeland nel 1907, è stata un termoindurente pionieristico, che annunciò l’età della plastica del Novecento {{c:lefteri:120}}. Fenolo e formaldeide, due sostanze chimiche comunissime, diedero la Bakelite, dura e resistente ai solventi, usata per l’isolamento elettrico: il primo grande successo commerciale dei polimeri sintetici {{c:delcurto:241}}.",
+  "All’inizio imitava altri materiali, legno o ceramica, con la sua superficie marrone torbida. Solo a metà Novecento arrivarono plastiche più facili da produrre in colori vivaci invece della tavolozza scura della Bakelite {{c:lefteri:120}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È un {{t:termoindurenti|plastiche che, una volta formate, non si possono più fondere}}: le lavorazioni possibili sono poche. Si stampa a compressione e si trova come resina colata, che si lavora a macchina o si intaglia; a differenza di quasi tutti i termoplastici si può stampare con spessori variabili {{c:lefteri:120}}.",
+   "I termoindurenti nascono da polimeri a basso peso molecolare, di solito liquidi o gommosi, mescolati con agenti reticolanti: una reazione, avviata da un catalizzatore, dal calore o dai raggi ultravioletti, li trasforma in un solido vetroso {{c:delcurto:322}}.",
+   "Negli usi si può paragonare a {{l:urea-formaldeide|urea-formaldeide}} e {{l:melammina|melammina-formaldeide}}, ma ha meno colori della melammina. Oggi le plastiche alla formaldeide hanno pochi usi, perché i termoplastici si lavorano in molti più modi {{c:lefteri:120}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Un laminato ad alta pressione",
+   "didascalia": "Come si fanno i laminati di carta impregnata, il primo dei quali fu la “formica” {{c:delcurto:332-333}}.",
+   "passi": [
+    {
+     "titolo": "Carta kraft",
+     "testo": "più strati"
+    },
+    {
+     "titolo": "Impregnazione",
+     "testo": "con adesivi fenolici o melamminici"
+    },
+    {
+     "titolo": "Assemblaggio a caldo",
+     "testo": "pressioni tra 70 e 100 bar"
+    },
+    {
+     "titolo": "Laminato HPL",
+     "testo": "buone proprietà ed elevata durabilità"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 121
+    }
+   },
+   "delcurto": {
+    "v": "dura",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 241
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "alta resistenza all’urto, ma fragile in pareti sottili",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "120-121"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resistenza al calore eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 121
+    }
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 321
+    },
+    "nota": "resine fenoliche come matrice di compositi"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente stabilità dimensionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 121
+    }
+   },
+   "delcurto": {
+    "v": "elevata, nei laminati",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 333
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "marrone semilucido; pochi colori",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "120-121"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,30",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 121
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 121
+    }
+   },
+   "delcurto": {
+    "v": "resiste ai solventi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 241
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "È un ottimo isolante elettrico {{c:lefteri:121}} {{c:delcurto:241}}."
+ ],
+ "pro": [
+  "Costa poco {{c:lefteri:120}}.",
+  "È robusta e resistente {{c:lefteri:120}}.",
+  "Ha un’eccellente stabilità dimensionale {{c:lefteri:120}}.",
+  "Non è tossica ed è disponibile ovunque {{c:lefteri:120}}."
+ ],
+ "contro": [
+  "I colori sono pochi {{c:lefteri:120}}.",
+  "Può essere fragile {{c:lefteri:120}}.",
+  "Non si ricicla {{c:lefteri:120}}."
+ ],
+ "applicazioni": [
+  "Negli oggetti di consumo gli usi sono pochi: la spugna per composizioni floreali, il legante dei pannelli di legno lamellare, posaceneri, tappi di profumo, bocce da bowling, manici di pentole, maniglie di porte, spine e interruttori domestici e piastre dei ferri da stiro a vapore {{c:lefteri:121}}. L’immagine della fonte mostra il manico di una pentola Le Creuset {{c:lefteri:120}}.",
+  "Con la carta kraft forma laminati ad alta pressione; il primo fu la “formica”, nata all’inizio del Novecento per sostituire la mica nelle parti elettriche e poi usata per pannelli da interni {{c:delcurto:333}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "colata di resina"
+   },
+   {
+    "nome": "lavorazione a macchina e intaglio",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "laminati ad alta pressione"
+   }
+  ],
+  "fonte": "{{c:lefteri:120}} {{c:delcurto:333}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori; tra i nomi commerciali, Bakelite®, Novotex® e Oasis® {{c:lefteri:120-121}}.",
+  "**Costo.** 1,70 €/kg {{c:lefteri:121}}.",
+  "**Sostenibilità.** Come tutti i termoindurenti non si può rifondere né riformare {{c:lefteri:120}}."
+ ],
+ "famiglia": "Polimeri termoindurenti {{c:lefteri:120}}."
+}

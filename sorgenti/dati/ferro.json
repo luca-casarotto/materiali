@@ -1,0 +1,309 @@
+{
+ "tipo": "scheda",
+ "slug": "ferro",
+ "nome": "Ferro e ghisa",
+ "sigla": "Fe",
+ "nomeOriginale": "Iron (Fe)",
+ "sintesi": "Uno degli elementi più abbondanti e uno dei materiali più antichi: oggi si usa soprattutto come base dell’acciaio, e da solo quasi solo in getti di ghisa o come ferro battuto {{c:lefteri:194}}.",
+ "inBreve": [
+  "Il ferro ha segnato un momento della storia umana: lavorandolo si sono potuti fare nuovi utensili per trasformare il mondo. Oltre che come base dell’{{l:acciaio|acciaio}}, però, oggi un progettista lo sceglie di rado allo stato grezzo {{c:lefteri:194}}.",
+  "Allo stato grezzo si lavora in getti o come ferro battuto, termine che indica il metallo «lavorato», cioè formato: il ferro battuto è in genere più tenace e meno fragile della ghisa. Il carbonio è l’aggiunta che più ne cambia le proprietà: in generale più carbonio c’è, più il materiale è fragile {{c:lefteri:194}}.",
+  "Culturalmente è visto come un materiale rozzo, non raffinato, scelto non per la bellezza ma per le prestazioni e per il suo peso; la superficie grigia e ruvida lo lega all’industria {{c:lefteri:194}}. Puro è molto duttile, si corrode facilmente ed è magnetico {{c:lefteri:195}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il ferro puro cambia struttura cristallina con la temperatura: a temperatura ambiente è ferrite, con reticolo cubico a corpo centrato; a 911 °C diventa austenite, cubica a facce centrate; a 1392 °C torna cubica a corpo centrato fino alla fusione {{c:delcurto:121}}. La temperatura di fusione è 1536 °C per una fonte {{cv:delcurto:121}} e 1538 °C per l’altra {{cv:lefteri:195}}.",
+   "Non si usa mai puro, ma sempre in lega con il carbonio e altri elementi: sotto il 2,06% di carbonio si ha un acciaio, sopra una ghisa {{c:delcurto:121}}. La {{t:ghisa|lega di ferro e carbonio con un tenore di carbonio tra il 2,06 e il 4%, che contiene in genere anche silicio}} fonde più facilmente dell’acciaio e si cola anche in forme complesse, resiste bene alla corrosione atmosferica e costa poco; però è fragile, ha basse caratteristiche meccaniche e non si deforma plasticamente, né a caldo né a freddo {{c:delcurto:128}}.",
+   "Le ghise si classificano secondo la forma del carbonio: bianche, con carbonio legato al ferro come cementite; grigie, con lamelle di {{l:grafite|grafite}}; malleabili, con noduli; sferoidali, con sferoidi regolari; conchigliate, grigie dentro e bianche in superficie; legate, con aggiunte di altri elementi {{c:delcurto:128-129}}. Le grigie sono le più diffuse {{c:delcurto:129}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Densità del ferro e degli altri metalli principali",
+   "unita": "g/cm³",
+   "didascalia": "Densità dei sei metalli principali {{c:delcurto:121}}. Il ferro è tra i più pesanti, poco sotto il rame.",
+   "voci": [
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "7,9",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "8,9",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "2,7",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "4,5",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "1,7",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "7,1",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "pesante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 194
+    }
+   },
+   "delcurto": [
+    {
+     "v": "7,9",
+     "u": "g/cm³",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 121
+     },
+     "nota": "tabella dei metalli"
+    },
+    {
+     "v": "7,87",
+     "u": "g/cm³",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 121
+     },
+     "nota": "nel testo"
+    }
+   ]
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "elevata rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 195
+    }
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "valore indicativo per il metallo commercialmente puro o in lega commerciale"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "molto resistente; buona resistenza a compressione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "194-195"
+    }
+   },
+   "delcurto": {
+    "v": "400",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "sforzo di rottura indicativo; nelle ghise grigie 100–350 MPa {{c:delcurto:129}}"
+   },
+   "perIlProgetto": "Le ghise resistono molto a compressione, a volte più degli acciai {{c:delcurto:130}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "puro è molto duttile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 195
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "la ghisa è relativamente fragile; il ferro battuto è più tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 194
+    }
+   },
+   "delcurto": {
+    "v": "le ghise sono fragili",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "128,130"
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "78,2",
+    "u": "W/m K",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "scarsa resistenza alla corrosione: puro si corrode facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "194-195"
+    }
+   },
+   "delcurto": {
+    "v": "le ghise resistono bene alla corrosione atmosferica",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 128
+    }
+   },
+   "perIlProgetto": "Vedi la pagina {{l:corrosione|La corrosione}} {{c:lefteri:194}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grigio lucente, superficie ruvida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 194
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "il metallo meno costoso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 195
+    }
+   },
+   "delcurto": {
+    "v": "le ghise costano relativamente poco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 128
+    }
+   },
+   "perIlProgetto": "I getti in ghisa grigia sono i meno costosi: per pezzi di forma complessa conviene considerarli per primi {{c:delcurto:129}}."
+  }
+ ],
+ "pro": [
+  "Si lavora in molti modi {{c:lefteri:194}}.",
+  "Costa poco {{c:lefteri:194-195}} {{c:delcurto:128}}.",
+  "È molto resistente, soprattutto a compressione {{c:lefteri:194-195}} {{c:delcurto:130}}.",
+  "Le ghise grigie smorzano le vibrazioni {{c:delcurto:129}}.",
+  "È riciclabile {{c:lefteri:194}}."
+ ],
+ "contro": [
+  "L’estrazione ha un forte impatto ambientale {{c:lefteri:194}}.",
+  "La ghisa è fragile {{c:lefteri:194}} {{c:delcurto:128}}.",
+  "Il ferro resiste poco alla corrosione {{c:lefteri:194}}.",
+  "La ghisa non si deforma plasticamente, né a caldo né a freddo {{c:delcurto:128}}."
+ ],
+ "applicazioni": [
+  "La ghisa è stata il materiale della rivoluzione industriale: ponti, edifici, macchine, trasporti; la torre Eiffel è in ferro battuto. Oggi si usa per pentole, tombini e limatura di ferro magnetica {{c:lefteri:195}}.",
+  "Le ghise grigie servono dove contano peso e basso costo, come nei contrappesi degli ascensori; per tombini e griglie stradali, corpi di pompe e turbine, tubi per acqua dolce; per i basamenti dei motori, grazie allo smorzamento delle vibrazioni {{c:delcurto:129}}; per alberi di trasmissione e ingranaggi, grazie alla resistenza a compressione {{c:delcurto:130}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione del ferro battuto"
+   },
+   {
+    "nome": "colata in getti"
+   }
+  ],
+  "fonte": "{{c:lefteri:194}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È uno degli elementi più abbondanti della Terra. Secondo lo US Geological Survey la Cina produce quasi metà del ferro del mondo, che nel 2011 era di 700 milioni di tonnellate {{c:lefteri:194-195}}.",
+  "**Costo.** Il prezzo varia con il tipo, ma in genere è il metallo meno costoso {{c:lefteri:195}}.",
+  "**Sostenibilità.** L’impatto ambientale viene soprattutto dall’estrazione del minerale e dal calore necessario per trasformarlo {{c:lefteri:194}}."
+ ],
+ "conflitti": [
+  "temperatura di fusione del ferro: 1536 °C (delcurto p. 121) | 1538 °C (lefteri p. 195)"
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli ferrosi {{c:delcurto:121}}."
+}

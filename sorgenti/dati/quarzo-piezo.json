@@ -1,0 +1,158 @@
+{
+ "tipo": "scheda",
+ "slug": "quarzo-piezo",
+ "nome": "Quarzo piezoelettrico",
+ "sigla": "",
+ "nomeOriginale": "Quartz Piezoelectrics",
+ "sintesi": "Un cristallo che genera elettricità quando viene deformato e cambia forma quando è attraversato da una corrente: è già negli accendini e negli orologi, e promette di raccogliere energia dal movimento {{c:lefteri:240}}.",
+ "inBreve": [
+  "I materiali piezoelettrici generano una carica elettrica quando vengono deformati, colpiti o piegati, oppure cambiano forma quando ricevono una carica elettrica. Sono una delle tecnologie più diffuse tra i materiali intelligenti, soprattutto per raccogliere energia {{c:lefteri:240}}.",
+  "Per capire il principio basta un righello appoggiato al bordo di un tavolo e fatto vibrare: se fosse di materiale piezoelettrico, la vibrazione produrrebbe elettricità capace di accendere una luce {{c:lefteri:240}}.",
+  "L’idea non è nuova: questi cristalli, estratti dal quarzo, furono scoperti negli anni Ottanta dell’Ottocento da Pierre Curie. Difficile, fino a poco tempo fa, era ottenere abbastanza elettricità da renderli utili {{c:lefteri:240}}."
+ ],
+ "struttura": {
+  "titolo": "Un effetto che si trova anche nei ceramici",
+  "paragrafi": [
+   "Lo stesso effetto si ritrova in alcuni ceramici elettrici: sviluppano uno sforzo sotto un campo elettrico, o viceversa, e servono per esempio nei trasduttori dei microfoni e negli accendini del gas di casa {{c:delcurto:187}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "effettoPiezo",
+   "titolo": "L’effetto piezoelettrico nei due sensi",
+   "didascalia": "A sinistra la deformazione genera una carica elettrica; a destra una carica elettrica cambia la forma del cristallo {{c:lefteri:240-241}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 241
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "Le due fonti non danno proprietà meccaniche o termiche del quarzo piezoelettrico: la sua caratteristica è il comportamento elettrico, generare elettricità vibrando e cambiare forma con la corrente {{c:lefteri:241}}."
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:240}}.",
+  "È un materiale intelligente {{c:lefteri:240}}.",
+  "Permette di ricavare energia rinnovabile dal movimento {{c:lefteri:240}}.",
+  "È diffuso {{c:lefteri:240}}."
+ ],
+ "contro": [
+  "Secondo la fonte non ha svantaggi di rilievo {{c:lefteri:240}}."
+ ],
+ "applicazioni": [
+  "I cristalli piezoelettrici sono già molto usati in accendini per sigarette e per il gas, microfoni, dispositivi che generano suoni per sonar e ultrasuoni, tweeter degli altoparlanti e orologi al quarzo {{c:lefteri:240}}.",
+  "Si possono sfruttare ovunque c’è energia meccanica sprecata, come le vibrazioni: si immaginano luci di cabina degli aerei alimentate dalle vibrazioni dei motori, pavimenti da ballo o strade che producono energia. Fibre piezoelettriche sono già state messe negli scarponi per ricaricare il GPS e negli stivali di gomma per ricaricare i telefoni a un festival musicale {{c:lefteri:240}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "cristalli naturali o sintetici"
+   },
+   {
+    "nome": "fibre composite piezoelettriche ceramiche"
+   }
+  ],
+  "fonte": "{{c:lefteri:240-241}}"
+ },
+ "provenienza": [
+  "**Provenienza.** I cristalli di quarzo non sono gli unici piezoelettrici, ma i più usati. Le aziende produttrici sono poche ma in rapida crescita; il quarzo piezoelettrico si produce anche come cristallo sintetico {{c:lefteri:241}}.",
+  "**Costo.** Relativamente economico {{c:lefteri:241}}.",
+  "**Sostenibilità.** Produrre elettricità con i combustibili fossili ha un costo ambientale alto: convertire il movimento in energia è uno dei campi più innovativi per la sostenibilità {{c:lefteri:240-241}}."
+ ],
+ "dubbi": [
+  "Il Del Curto (p. 187) parla di ceramici piezoelettrici, non del quarzo: per questo la sua colonna nella tabella è tutta n.d. e il riferimento compare solo nel riquadro."
+ ],
+ "famiglia": "Un cristallo, considerato un materiale intelligente; nella classificazione per provenienza sta tra i vetri {{c:lefteri:240}}."
+}

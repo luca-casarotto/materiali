@@ -1,0 +1,298 @@
+{
+ "tipo": "scheda",
+ "slug": "tungsteno",
+ "nome": "Tungsteno",
+ "sigla": "W",
+ "nomeOriginale": "Tungsten (W, aka Wolfram)",
+ "sintesi": "Un metallo pesantissimo e durissimo, con la resistenza alla temperatura più alta tra i metalli: il materiale dei filamenti delle lampadine {{c:lefteri:178-179}}.",
+ "inBreve": [
+  "Come il {{l:titanio|titanio}}, il tungsteno è diventato per i designer un simbolo di prestazioni avanzate. Ma mentre il titanio ha il miglior rapporto resistenza/peso tra i metalli, il tungsteno è un metallo superpesante: il nome viene dallo svedese e significa «pietra pesante» {{c:lefteri:178}}.",
+  "Evoca tecnologia, durezza e in certi prodotti qualità superiore, come nelle freccette. Nel design ha usi piuttosto limitati, ma le sue proprietà meritano attenzione {{c:lefteri:178}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Oltre al peso, le sue qualità principali sono una durezza eccezionale e la resistenza alle alte temperature, la più alta tra i metalli. Ha uno dei punti di fusione più alti, 3410 °C, e alle alte temperature dà il massimo della sua resistenza {{c:lefteri:178-179}}.",
+   "La {{t:durezza|capacità di un materiale di resistere alla penetrazione: un materiale duro resiste a graffi, usura e abrasione ed è difficile da lavorare}} non è la stessa cosa della {{t:tenacità|capacità di un materiale di assorbire l’energia di un urto senza rompersi}}: il tungsteno è durissimo, e quindi resiste a graffi, usura e abrasione ed è difficile da lavorare {{c:lefteri:178}}.",
+   "La sua forma più nota è il carburo di tungsteno, che come tutti i carburi ha il punto di fusione più alto tra i materiali tecnici {{c:lefteri:178}}. Si lega anche con {{l:acciaio|acciaio}}, {{l:cromo|cromo}}, bronzo, cobalto, {{l:rame|rame}} e {{l:argento|argento}} {{c:lefteri:179}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove fonde il tungsteno",
+   "unita": "°C",
+   "didascalia": "Temperatura di fusione di alcuni metalli e leghe {{c:lefteri:165-186}} {{c:delcurto:121}} {{c:delcurto:130}} {{c:delcurto:136}} {{c:delcurto:140}}.",
+   "voci": [
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "232",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "250",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "419,5",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 140
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "650",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "1083",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 130
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "1455",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 186
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1536",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "1768,3",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "3410",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "molto alta: è un metallo superpesante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "178-179"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alle alte temperature dà il massimo della resistenza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 178
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "la più alta resistenza alla temperatura tra i metalli",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 178
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "alta resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 179
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "70",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 179
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È molto duro e denso {{c:lefteri:178}}.",
+  "Resiste alla corrosione {{c:lefteri:178}}.",
+  "Resiste alle alte temperature {{c:lefteri:178}}.",
+  "Ha bassa tossicità {{c:lefteri:179}}.",
+  "È riciclabile {{c:lefteri:178}}."
+ ],
+ "contro": [
+  "È difficile da fondere e da lavorare alle macchine {{c:lefteri:178}}."
+ ],
+ "applicazioni": [
+  "Come «metallo duro» si usa soprattutto nell’industria pesante, per formare e tagliare altri materiali, in particolare gli acciai da utensili: ha trasformato il settore degli utensili. È il metallo del filamento delle lampadine a incandescenza e, con {{l:alluminio|alluminio}}, cobalto, rame e {{l:zinco|zinco}}, della punta delle penne a sfera {{c:lefteri:179}}.",
+  "Usi meno comuni sono i gioielli in tungsteno e carburo di tungsteno, durissimi e antigraffio, i pesi da pesca, i proiettili, i vetri che si scuriscono da soli, con strati di ossido di tungsteno, le incudini per saldatura e i fili riscaldanti dei lunotti delle auto; nelle freccette il suo peso ne stabilizza la traiettoria {{c:lefteri:179}}. In polvere si mette nelle scarpe da calcio, per spostare il peso verso il punto d’impatto e controllare meglio la palla {{c:lefteri:178}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "sinterizzazione delle polveri"
+   },
+   {
+    "nome": "lavorazione alle macchine utensili",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:178}}"
+ },
+ "provenienza": [
+  "**Provenienza.** In natura non si trova libero; il minerale principale è la wolframite. Estrazione e mercato sono dominati dalla Cina, che produce più di metà del totale mondiale: nel 2011 la produzione era di 72.000 tonnellate, con riserve di 3.100.000 tonnellate {{c:lefteri:179}}.",
+  "**Costo.** 91,39 €/kg {{c:lefteri:179}}.",
+  "**Sostenibilità.** Non ci sono grandi problemi ambientali, ma la polvere di tungsteno ha effetti lievi sugli animali e secondo alcuni studi potrebbe essere un «contaminante emergente». Si ricicla, e il 30% della produzione viene da materiale riciclato {{c:lefteri:178}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli non ferrosi; è uno dei «metalli duri» {{c:lefteri:179}}."
+}

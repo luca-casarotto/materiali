@@ -1,0 +1,308 @@
+{
+ "tipo": "scheda",
+ "slug": "pp",
+ "nome": "Polipropilene",
+ "sigla": "PP",
+ "nomeOriginale": "PP (Polypropylene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Plastica economica, colorata e dal tatto ceroso: la sua dote più nota è sopportare flessioni ripetute senza rompersi {{c:lefteri:150}}.",
+ "inBreve": [
+  "È una delle plastiche più facili da riconoscere: dagli anni Novanta è il materiale di moltissimi oggetti colorati, opachi e traslucidi. La sua qualità più utile è la resistenza alla flessione ripetuta, che permette di stampare in un pezzo unico una {{t:cerniera a film|sottile lamina dello stesso materiale che unisce due parti di un oggetto e funziona da cardine}}, come quella dei tappi dei tubetti di dentifricio, capace di aprirsi e chiudersi centinaia di volte {{c:lefteri:150}}.",
+  "Rispetto al polietilene ha proprietà simili, ma è più leggero e si ammorbidisce a una temperatura più alta: 160 °C contro 100 °C. Esiste in una sola forma principale, con però molti gradi commerciali: c'è anche una versione quasi trasparente al posto del normale aspetto lattiginoso. Rinforzato con fibra di vetro diventa più rigido e resistente, abbastanza per oggetti grandi come gli arredi {{c:lefteri:150}}.",
+  "Per un progettista conta soprattutto il rapporto tra prestazioni e prezzo: costa poco, si colora bene e si lavora con molte tecnologie, per questo si trova a ogni livello dei prodotti di consumo {{c:lefteri:150-151}}."
+ ],
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PP sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e Tm {{c:delcurto:287}}, massima temperatura d'impiego {{c:delcurto:297}}, temperatura di rammollimento {{c:lefteri:150}}. Rammollimento e massima temperatura d'impiego sono grandezze diverse: per questo i due segni non coincidono."
+  },
+  {
+   "id": "cernieraFilm",
+   "titolo": "La cerniera a film",
+   "didascalia": "Schema animato di un tappo con cerniera integrata: corpo, coperchio e cerniera sono un unico pezzo di PP, che si piega a ogni apertura {{c:lefteri:150}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "inferiore a quella del PE",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    }
+   },
+   "delcurto": {
+    "v": "0,90–0,91",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 288
+    },
+    "nota": "varia con il grado di cristallinità"
+   },
+   "perIlProgetto": "Meno di 1 g/cm³: pesa meno di un pari volume d'acqua {{c:delcurto:288}} {{c:delcurto:29-30}}."
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "2,0",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "Con cariche minerali o fibra di vetro diventa più rigido, abbastanza per oggetti grandi come gli arredi {{c:lefteri:150}}."
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "35",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "150-151"
+    }
+   },
+   "delcurto": {
+    "v": "tenace a temperatura ambiente, fragile alle basse temperature",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 287
+    }
+   },
+   "perIlProgetto": "Attenzione agli oggetti usati al freddo, per esempio all'esterno d'inverno {{c:delcurto:287}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "buona resistenza alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 151
+    }
+   },
+   "delcurto": {
+    "v": "145",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "Regge il calore abbastanza da essere usato per le vaschette di cibo da scaldare nel microonde {{c:lefteri:151}}."
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "naturalmente lattiginoso; esiste un grado quasi trasparente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    }
+   },
+   "delcurto": {
+    "v": "indice di rifrazione n = 1,49",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 255
+    }
+   },
+   "perIlProgetto": "Il tipico aspetto opaco-traslucido viene dalla struttura semicristallina, che diffonde la luce {{c:delcurto:48}}."
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,55",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 151
+    }
+   },
+   "delcurto": {
+    "v": "1,30",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "287,297"
+    }
+   },
+   "perIlProgetto": "È tra le plastiche economiche {{c:lefteri:150}} {{c:delcurto:287}}."
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa −10",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 287
+    }
+   },
+   "perIlProgetto": "Sotto la Tg la parte amorfa è vetrosa e le catene si muovono poco {{c:delcurto:262}} {{c:delcurto:279}}; e il PP diventa fragile alle basse temperature {{c:delcurto:287}}."
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 165",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 287
+    }
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "160",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    },
+    "nota": "contro 100 °C del PE"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 151
+    }
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "287,297"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "scarsa: servono additivi per l'uso all'esterno",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 150
+    }
+   },
+   "delcurto": {
+    "v": "molto scarsa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "Per oggetti da esterno va richiesto un grado stabilizzato ai raggi UV {{c:lefteri:150}}."
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente e con molte tecnologie {{c:lefteri:150}}.",
+  "Sopporta flessioni ripetute: consente la cerniera a film {{c:lefteri:150}}.",
+  "È tenace e resiste bene agli agenti chimici {{c:lefteri:150-151}} {{c:delcurto:287}}.",
+  "Tiene bene il colore ed è adatto al contatto con gli alimenti {{c:lefteri:150-151}}.",
+  "Costa poco ed è riciclabile {{c:lefteri:150-151}}."
+ ],
+ "contro": [
+  "Resiste poco ai raggi UV: all'esterno servono additivi {{c:lefteri:150}} {{c:delcurto:297}}.",
+  "Diventa fragile alle basse temperature {{c:delcurto:287}}."
+ ],
+ "applicazioni": [
+  "È il materiale di tutto ciò che richiede una cerniera integrata e durevole, dai tappi dei tubetti agli imballaggi per cibo da asporto da scaldare nel microonde; lo sono anche i cestini di plastica venduti in grandissime quantità e, nella versione rinforzata con fibra di vetro, gli arredi {{c:lefteri:150-151}}. Tra i derivati ci sono il PP espanso ({{l:epp|EPP}}) e un PP autorinforzato {{c:lefteri:151}}.",
+  "I settori principali sono l'automobile (paraurti, plance, parti dell'abitacolo), gli elettrodomestici (per esempio le vasche delle lavatrici, in versione rinforzata con fibre di vetro), l'imballaggio (film, vaschette, contenitori) e le fibre tessili per tappeti e tessuti da arredo e da sport {{c:delcurto:289}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   },
+   {
+    "nome": "estrusione di schiume"
+   },
+   {
+    "nome": "fustellatura e piegatura della lastra",
+    "gemello": "fustellatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:150}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque, da molti produttori in tutto il mondo {{c:lefteri:151}}.",
+  "**Costo.** 2,02 €/kg {{c:lefteri:151}}; 1,30 €/kg {{c:delcurto:287}} {{c:delcurto:297}}.",
+  "**Sostenibilità.** È contrassegnato dal numero 5 nel simbolo di riciclo e si ricicla dove esiste una raccolta efficace {{c:lefteri:150}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Polimeri semicristallini, uno dei polimeri «di massa» {{c:delcurto:248}} {{c:delcurto:285}}. {{c:delcurto:287-289}}",
+ "struttura": {
+  "titolo": "Com'è fatto",
+  "paragrafi": [
+   "Il PP è un polimero {{t:semicristallino|polimero fatto di due fasi: una cristallina, con catene ordinate, e una amorfa, con catene disordinate}}. La sua {{t:temperatura di transizione vetrosa (Tg)|temperatura sopra la quale la parte amorfa di un polimero passa da rigida e vetrosa a gommosa}} è di circa −10 °C, mentre la {{t:temperatura di fusione (Tm)|temperatura a cui fondono i cristalli del polimero}} è di circa 165 °C {{c:delcurto:287}} {{c:delcurto:279}}.",
+   "A temperatura ambiente il PP è tenace, alle basse temperature diventa fragile {{c:delcurto:287}}. Poiché la sua Tg è sotto la temperatura ambiente, la sua rigidità a temperatura ambiente dipende dal {{t:grado di cristallinità|quota del polimero che è in forma cristallina}} {{c:delcurto:280}}.",
+   "La cristallinità si regola in produzione: aumenta con l'{{t:isotatticità|regolarità con cui i gruppi laterali sono disposti sempre dallo stesso lato della catena}} e diminuisce se nella catena si inserisce un {{t:co-monomero|secondo monomero fatto polimerizzare insieme a quello principale, così che la catena contenga unità di due tipi}}, di solito l'1–4% di etilene {{c:delcurto:288-289}} {{c:delcurto:297}}. La curva sforzo-deformazione a temperatura ambiente somiglia a quella del {{l:pe|polietilene}} ad alta densità {{c:delcurto:288-289}}."
+  ]
+ }
+}

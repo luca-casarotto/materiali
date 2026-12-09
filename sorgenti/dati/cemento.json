@@ -1,0 +1,314 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Le tabelle del Del Curto (pp. 30–46) danno valori del calcestruzzo, non del cemento: nella scheda sono tutti segnati «calcestruzzo». I 500 °C del Portland (Lefteri p. 213) e i 490 °C del calcestruzzo (Del Curto p. 46) riguardano materiali diversi e non sono trattati come conflitto.",
+  "A p. 36 del Del Curto il calcestruzzo ha resistenza «2*», e l’asterisco rimanda a «A compressione» (verificato sull’immagine della pagina). Il valore è riportato com’è, ma è molto più basso delle classi di resistenza a compressione del cemento a p. 215 (32,5–52,5 MPa).",
+  "Del Curto p. 218: «la resistenza meccanica del calcestruzzo è superiore di 10-15 volte la resistenza a trazione» (verificato sull’immagine): la fonte non dice quale resistenza; nella scheda è riportato con le stesse parole."
+ ],
+ "slug": "cemento",
+ "nome": "Cemento",
+ "sigla": "",
+ "nomeOriginale": "Cement",
+ "sintesi": "Il legante del calcestruzzo, il materiale più usato nelle costruzioni: con l’acqua fa presa e diventa pietra, e oggi entra anche nel design di oggetti {{c:lefteri:212}} {{c:delcurto:217}}.",
+ "inBreve": [
+  "Nel 2002 una mostra al Royal Institute of British Architects raccontava l’ascesa del calcestruzzo “dall’utilità al lusso”: in cento anni ha cambiato il nostro ambiente e continua a ridefinire funzioni e significati {{c:lefteri:212}}.",
+  "Il cemento è l’ingrediente principale del calcestruzzo, il suo impiego maggiore. È una miscela di calcare, argilla e scisto: con l’acqua la polvere fa presa e si può gettare in stampo. Troppa acqua lo rende meno duro, troppo poca impedisce alla reazione di completarsi. Il più comune nelle costruzioni è il cemento Portland, che indurito diventa simile alla pietra {{c:lefteri:212}}.",
+  "Designer come Alexa Lixfeld lo hanno portato sulla tavola; Nicolas le Moigne, con il produttore di fibrocemento Eternit, ha ricavato sgabelli da materiale grezzo di recupero {{c:lefteri:212}}."
+ ],
+ "struttura": {
+  "titolo": "Legante, malta, calcestruzzo",
+  "paragrafi": [
+   "È un {{t:legante idraulico|materiale inorganico in polvere che, impastato con acqua, fa presa e indurisce anche sott’acqua e poi mantiene resistenza e stabilità}}: impastato con acqua indurisce e resta resistente anche sott’acqua. Si ottiene macinando il {{t:clinker|prodotto della cottura in forno di una miscela di argilla e calcare, da cui si ricava per macinazione il cemento Portland}}, cotto in forno rotante a 1400–1650 °C; almeno il 66% sono silicati di calcio, e piccole aggiunte di gesso regolano i tempi di presa {{c:delcurto:214}} {{c:delcurto:215}}.",
+   "La sigla CEM, seguita dal tipo e da un numero, 32,5, 42,5 o 52,5, indica la classe di resistenza a compressione in MPa a 28 giorni: a quella data si sono sviluppate di norma il 90% delle proprietà meccaniche {{c:delcurto:215}} {{c:delcurto:216}}.",
+   "Raramente si usa da solo: con aggregati fini sotto i 5 mm forma la malta, con aggregati fino a 10 cm il calcestruzzo. Gli aggregati costano poco e soprattutto limitano il ritiro della pasta {{c:delcurto:216}} {{c:delcurto:217}}.",
+   "Come la maggior parte dei ceramici il calcestruzzo ha una resistenza meccanica 10–15 volte superiore a quella a trazione: per i carichi di flessione e trazione si arma con {{l:acciaio|acciaio}}. È alcalino, pH 13, e così protegge dalla corrosione le barre d’acciaio annegate al suo interno {{c:delcurto:218}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto cemento c’è nel calcestruzzo",
+   "unita": "% del calcestruzzo",
+   "didascalia": "Composizione tipica del calcestruzzo: il cemento Portland ne è solo una piccola parte {{c:delcurto:217}}. Le barre arrivano al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Aggregato grossolano",
+     "valore": {
+      "v": "31–50",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 217
+      }
+     }
+    },
+    {
+     "nome": "Aggregato fine",
+     "valore": {
+      "v": "24–30",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 217
+      }
+     }
+    },
+    {
+     "nome": "Acqua",
+     "valore": {
+      "v": "14–21",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 217
+      }
+     }
+    },
+    {
+     "nome": "Cemento Portland",
+     "valore": {
+      "v": "7–15",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 217
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Fino a che temperatura resiste",
+   "unita": "°C",
+   "didascalia": "Temperatura sopportata dal cemento Portland e dal Ciment Fondu®, un cemento più pregiato {{c:lefteri:213}}.",
+   "voci": [
+    {
+     "nome": "Ciment Fondu®",
+     "valore": {
+      "v": "2000",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 213
+      }
+     }
+    },
+    {
+     "nome": "Cemento Portland",
+     "valore": {
+      "v": "500",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 213
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "2,5",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 30
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "20",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccezionale a compressione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 213
+    }
+   },
+   "delcurto": {
+    "v": "2",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "calcestruzzo, a compressione"
+   },
+   "perIlProgetto": "Il cemento si classifica per resistenza a compressione dopo 28 giorni: classi 32,5, 42,5 e 52,5 MPa {{c:delcurto:215}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,4",
+    "u": "MPa·m½",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "500",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 213
+    },
+    "nota": "cemento Portland"
+   },
+   "delcurto": {
+    "v": "490",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "scarso isolante termico ed elettrico",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 44
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "il colore si cambia facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 213
+    }
+   },
+   "delcurto": {
+    "v": "opaco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "calcestruzzo"
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente basso, ma alti costi di produzione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 213
+    }
+   },
+   "delcurto": {
+    "v": "0,05",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 32
+    },
+    "nota": "calcestruzzo"
+   }
+  }
+ ],
+ "noteProprieta": [
+  "Nella terza colonna quasi tutti i valori sono del calcestruzzo, uno dei dodici materiali rappresentativi delle tabelle di confronto, e non del cemento da solo {{c:delcurto:30}} {{c:delcurto:36}}."
+ ],
+ "pro": [
+  "Ha una resistenza a compressione straordinaria {{c:lefteri:212}}.",
+  "Si getta facilmente {{c:lefteri:212}}.",
+  "Permette molti colori ed effetti {{c:lefteri:212}}.",
+  "È riciclabile {{c:lefteri:212}}."
+ ],
+ "contro": [
+  "Produrlo richiede molta energia {{c:lefteri:212}}.",
+  "Pone problemi ambientali {{c:lefteri:212}}.",
+  "Ha alti costi di produzione {{c:lefteri:212}}."
+ ],
+ "applicazioni": [
+  "L’uso principale è il calcestruzzo, fatto di cemento, sabbia e un aggregato inerte, di solito piccole pietre, e destinato soprattutto all’edilizia. Artisti e designer ne hanno trovato nuovi usi: gioielli, mobili, piani di cucina e stoviglie. Serve anche per le stuccature {{c:lefteri:213}}.",
+  "Il calcestruzzo è il materiale più usato nelle costruzioni {{c:delcurto:217}}. Con il biossido di titanio diventa fotocatalitico e autopulente, come nella chiesa Dives in Misericordia a Roma {{c:delcurto:219}}; esistono calcestruzzi traslucidi con fibre ottiche e calcestruzzi ultraperformanti, usati anche per mobili {{c:delcurto:220}} {{c:delcurto:222}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "getto in stampo"
+   }
+  ],
+  "fonte": "{{c:lefteri:212}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Dopo l’acqua, il cemento è il prodotto più usato del pianeta; la Cina ne produce la metà {{c:lefteri:213}}. Tra i derivati: il Portland bianco e grigio; il Ciment Fondu®, più resistente, adatto a forme complesse e disponibile in colori ricchi; l’Eternit, un fibrocemento riciclabile al 100% {{c:lefteri:213}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: il materiale costa relativamente poco, ma produrlo è caro {{c:lefteri:213}}. Il calcestruzzo costa 0,05 €/kg, cioè 0,12 €/dm³, ed è tra i materiali più economici {{c:delcurto:31}} {{c:delcurto:32}}.",
+  "**Sostenibilità.** Il cemento è considerato uno dei grandi ostacoli verso un’economia a basse emissioni: i forni bruciano molto carbone e l’estrazione del calcare libera anidride carbonica, stimata in 5 miliardi di tonnellate l’anno entro il 2050. Sempre più aziende riciclano il calcestruzzo come macerie; contiene {{l:cromo|cromo}}, che lo rende irritante per la pelle {{c:lefteri:212}}."
+ ],
+ "famiglia": "Ceramici tradizionali; in un’altra classificazione è un legante idraulico, trattato con malte e calcestruzzi {{c:delcurto:209}} {{c:delcurto:214}}."
+}

@@ -1,0 +1,284 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Tg e prezzo del Del Curto sono diversi nel testo (20–50 °C e 2,50–4,20 €/kg, p. 294) e nella Tab. 13.6 (30 °C e 2,50–4 €/kg, p. 297), che riporta valori medi (p. 296): si usa il testo, come nella pagina dei polimeri tecnici.",
+  "La Tab. 15.3 del Del Curto (p. 321) dà 100–180 °C come massima temperatura di utilizzo dell’intero gruppo «PA, PP, PBT, PET, PC, POM», più bassa dei valori della Tab. 13.6 per alcuni di essi: in tabella si usano i valori del singolo polimero."
+ ],
+ "slug": "pbt",
+ "nome": "Polibutilentereftalato",
+ "sigla": "PBT",
+ "nomeOriginale": "PBT (Polybutylene Terephthalate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Un poliestere tecnico parente del PET: resistente, rigido e tenace anche in pareti sottili, cristallizza in fretta e si stampa con cicli brevi {{c:lefteri:114}} {{c:delcurto:294}}.",
+ "inBreve": [
+  "I prodotti diventano sempre più piccoli e ai materiali si chiede di lavorare in sezioni sempre più sottili, senza perdere la resistenza alla torsione che ci si aspetta da un prodotto di qualità. Il PBT è un poliestere tecnico tenace, della stessa famiglia del {{l:pet|PET}} {{c:lefteri:114}}.",
+  "Le sue doti principali sono resistenza e rigidità; è versatile per i molti gradi e per le cariche e i rinforzi con cui si stampa. Non ha la cedevolezza di plastiche di largo consumo come {{l:pp|PP}}, {{l:ps|PS}} e HDPE: è più resistente anche dell’{{l:abs|ABS}} e dà una sensazione di pezzo solido e di valore anche in stampati piccoli e sottili {{c:lefteri:114}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "PET e PBT sono poliesteri: hanno il gruppo estere nella catena. Il PBT ha Tg tra 20 e 50 °C e fonde a circa 230 °C; cristallizza facilmente e si usa per articoli tecnici anche senza rinforzo di fibre. Le curve di modulo dei due poliesteri si somigliano e differiscono soprattutto per la Tg {{c:delcurto:294}}.",
+   "Poiché cristallizza in fretta, i cicli di stampaggio sono brevi e le temperature dello stampo più basse di molte altre plastiche ad alte prestazioni. Si caricano bene fibre di vetro per aumentare la resistenza a trazione; resiste agli agenti chimici, motivo per cui si miscela spesso con il {{l:pc|PC}} {{c:lefteri:114}}.",
+   "Si stampa a iniezione, si estrude, si soffia e si usa per incapsulare componenti; nei pezzi elettrici si salda al laser. Accetta molto bene finiture, rivestimenti metallici e decorazioni per sublimazione molto durevoli, e cariche minerali o fibre di vetro per aumentare la rigidità {{c:lefteri:114}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PBT sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg, che la fonte dà tra 20 e 50 °C (il punto è sul valore più basso), e fusione {{c:delcurto:294}}; massima temperatura d’impiego {{c:delcurto:297}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,31",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigidità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 115
+    }
+   },
+   "delcurto": {
+    "v": "2,1",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta; più dell’ABS",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "114-115"
+    }
+   },
+   "delcurto": {
+    "v": "55",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenacità all’urto eccezionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 115
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "adatto all’uso prolungato ad alta temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 115
+    }
+   },
+   "delcurto": {
+    "v": "210",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza all’usura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 115
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "accetta bene finiture e decorazioni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 114
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "3,20",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 115
+    }
+   },
+   "delcurto": {
+    "v": "2,50–4,20",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "20–50",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    },
+    "nota": "la Tab. 13.6 dà il valore medio di 30 °C"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 230",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "114-115"
+    }
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È resistente e tenace {{c:lefteri:114}}.",
+  "Resiste all’usura {{c:lefteri:114}}.",
+  "Si stampa con cicli brevi {{c:lefteri:114}} {{c:delcurto:294}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:114}}."
+ ],
+ "contro": [
+  "Costa relativamente tanto rispetto alle plastiche di largo consumo {{c:lefteri:114}}."
+ ],
+ "applicazioni": [
+  "Finiture esterne delle auto, come coperture dei tergicristalli, maniglie e gusci degli specchietti; maniglie dei forni e manici dei ferri da stiro. È anche il materiale della spina elettrica pieghevole premiata del designer sudcoreano Min-Kyu Choi {{c:lefteri:115}}. L’immagine della fonte mostra la sedia Myto di Konstantin Grcic {{c:lefteri:114}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "saldatura laser"
+   },
+   {
+    "nome": "rivestimento galvanico",
+    "gemello": "galvanostegia"
+   }
+  ],
+  "fonte": "{{c:lefteri:114}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; tra i nomi commerciali, Ultradur® e Crastin® {{c:lefteri:114-115}}.",
+  "**Costo.** 4,18 €/kg {{c:lefteri:115}}; tra circa 2,50 e 4,20 €/kg {{c:delcurto:294}}.",
+  "**Sostenibilità.** Scorre molto bene, si attacca meno allo stampo e richiede meno calore: il processo consuma meno energia e i cicli sono più veloci; è riciclabile {{c:lefteri:114}}."
+ ],
+ "famiglia": "Polimeri semicristallini, famiglia dei poliesteri {{c:delcurto:294}}."
+}

@@ -1,0 +1,235 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina il cedro: la sua colonna è n.d."
+ ],
+ "slug": "cedro-rosso",
+ "nome": "Cedro rosso",
+ "sigla": "",
+ "nomeOriginale": "Red Cedar (Juniperus spp.)",
+ "sintesi": "Il legno profumato delle matite: rossiccio, a grana fine e regolare, facile da lavorare e tra gli alberi meno minacciati {{c:lefteri:14}}.",
+ "inBreve": [
+  "Temperare una matita ha qualcosa di terapeutico: il profumo pepato del legno appena tagliato è inconfondibile. La matita è un oggetto di legno con un rapporto immediato con chi la usa: la si tiene, la si intacca con l’unghia, la si annusa, la si appuntisce e la si mordicchia, finché da oggetto ben proporzionato diventa un mozzicone {{c:lefteri:14}}.",
+  "Quel profumo viene dal cedro rosso, un legno dal durame bruno-rossiccio e dalla grana liscia e fine. Le prime matite prodotte in serie nacquero in Germania nel Seicento; negli Stati Uniti il 75% delle matite vendute è giallo, per uno standard ottocentesco in cui il giallo era segno di prestigio {{c:lefteri:14}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Ha una densità media, 380 kg/m³, una grana diritta, fine e regolare, e poca rigidità; non si presta alla curvatura a vapore {{c:lefteri:15}}.",
+   "Si lavora bene a mano e a macchina e consuma poco le lame, ma inchiodato tende a spaccarsi {{c:lefteri:14}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre conifere",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei cinque legni di conifera; per il pino la fonte dà un intervallo e la barra arriva al valore più alto {{c:lefteri:15}} {{c:lefteri:17}} {{c:lefteri:19}} {{c:lefteri:21}} {{c:lefteri:23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     }
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     }
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     }
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "380",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 15
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "bassa rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 15
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tende a spaccarsi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 14
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "il profumo tiene lontane le tarme",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 15
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "durame bruno-rossiccio; grana diritta, fine e regolare",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "14-15"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo moderato, facile da trovare",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 15
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente {{c:lefteri:14}}.",
+  "Ha un profumo aromatico {{c:lefteri:14}}.",
+  "Ha una grana diritta e regolare {{c:lefteri:14}}.",
+  "È sostenibile {{c:lefteri:14}}."
+ ],
+ "contro": [
+  "Tende a spaccarsi {{c:lefteri:14}}.",
+  "Si curva male a vapore {{c:lefteri:14}}."
+ ],
+ "applicazioni": [
+  "Il profumo lo fa usare per scatole da sigari, armadi e cassapanche, dove tiene lontane le tarme, bare e impiallacciature per mobili. I trucioli di scarto si distillano per ricavarne oli essenziali {{c:lefteri:15}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione con utensili a mano e a macchina",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:14}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Soprattutto dagli Stati Uniti orientali e dal Canada; anche da Uganda, Kenya e Tanzania {{c:lefteri:15}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Il tipo più comune è il cedro rosso occidentale, a prezzo moderato e facile da trovare {{c:lefteri:15}}.",
+  "**Sostenibilità.** Secondo l’Unione internazionale per la conservazione della natura (IUCN), il cedro rosso è tra gli alberi meno minacciati {{c:lefteri:14}}."
+ ],
+ "famiglia": "Legni di conifera, detti legni dolci: vengono dalle gimnosperme e sono il 40% della produzione mondiale di legno {{c:delcurto:227}}."
+}

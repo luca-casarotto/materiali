@@ -1,0 +1,313 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "La trasmittanza del PS è 92% nel testo (p. 271) e 88% nella Tab. 13.2 (p. 275), che dà 92% al PMMA: le due cifre sono riportate entrambe, ciascuna con la sua pagina."
+ ],
+ "slug": "ps",
+ "nome": "Polistirene",
+ "sigla": "PS",
+ "nomeOriginale": "PS (Polystyrene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Limpido come l’acqua, rigido, economico e facile da stampare, ma fragile: è la plastica dei vassoi dei cioccolatini, delle penne BIC e dei bicchieri usa e getta {{c:lefteri:128}} {{c:delcurto:271}}.",
+ "inBreve": [
+  "Nonostante la limpidezza cristallina, il polistirene non fa pensare alla qualità: basta il fruscio del vassoio in una scatola di cioccolatini o un modellino Airfix. Come {{l:pe|polietilene}} e {{l:pp|polipropilene}}, per il designer è economico e facile da lavorare {{c:lefteri:128}}.",
+  "La sua dote principale è una limpidezza come quella dell’acqua: si pensi agli scomparti del frigorifero o alle penne BIC. È abbastanza duro, prende bene il colore, e la sottigliezza dei bicchieri usa e getta dà un’idea della sua rigidità {{c:lefteri:128}}.",
+  "Ha meno varianti del polietilene, ma diversi gradi: l’HIPS, polistirene antiurto, contiene particelle di gomma che migliorano la resistenza all’urto. Nella famiglia degli stireni ci sono anche {{l:abs|ABS}}, SAN e SMA, adatti a usi tecnici, e il {{l:eps|polistirene espanso}}, dall’aspetto completamente diverso {{c:lefteri:128}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È un polimero amorfo, vetroso a temperatura ambiente, e come il {{l:pvc|PVC}} è un polimero di massa. È trasparente ma si graffia facilmente e resiste poco agli agenti chimici {{c:delcurto:271}}. A temperatura ambiente è fragile: cede per {{t:crazing|formazione di microfessure (in inglese crazes) con cui alcuni polimeri cedono, con una rottura di tipo fragile}}, e per questo si usa soprattutto per oggetti usa e getta. Si può tenacizzare con una seconda fase gommosa, come nell’HIPS, e si usa anche espanso {{c:delcurto:271-272}}.",
+   "Fu sintetizzato nel 1930 {{c:delcurto:241}}. Si lavora con tutte le tecniche standard: stampaggio a iniezione, termoformatura, espansione. Puro è piuttosto fragile; miscelato diventa più resistente ma meno limpido {{c:lefteri:128}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "La famiglia degli stireni",
+   "didascalia": "Il polistirene e i suoi parenti più stretti, con le sigle {{c:lefteri:128-129}}.",
+   "gruppi": [
+    {
+     "titolo": "Polistirene e varianti",
+     "evidenzia": true,
+     "voci": [
+      "PS: limpido, rigido, fragile",
+      "HIPS: con particelle di gomma",
+      "EPS: espanso per imballaggi"
+     ]
+    },
+    {
+     "titolo": "Stireni per usi tecnici",
+     "voci": [
+      "ABS",
+      "SAN (stirene-acrilonitrile)",
+      "SMA (stirene-anidride maleica)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PS sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg {{c:delcurto:271}} e massima temperatura d’impiego, pari a Tg − 20 °C {{c:delcurto:275}}. Il PS è amorfo e non ha una temperatura di fusione dei cristalli."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,04",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 271
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "buona rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "128-129"
+    }
+   },
+   "delcurto": {
+    "v": "3,0",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 128
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "minore di quello del PMMA",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 272
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "fragile allo stato puro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "128-129"
+    }
+   },
+   "delcurto": {
+    "v": "molto fragile a temperatura ambiente",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   },
+   "perIlProgetto": "Per pezzi che devono reggere urti conviene l’HIPS, il grado antiurto {{c:lefteri:128}} {{c:delcurto:272}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "80",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "basso ritiro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 129
+    }
+   },
+   "delcurto": {
+    "v": "si graffia facilmente; sensibilità all’invecchiamento moderata",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "271,275"
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "limpidezza come quella dell’acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 128
+    }
+   },
+   "delcurto": [
+    {
+     "v": "trasmittanza 92%",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 271
+     }
+    },
+    {
+     "v": "trasmittanza 88%, torbidità < 3%, indice di rifrazione 1,59",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 275
+     }
+    }
+   ]
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,30",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 128
+    }
+   },
+   "delcurto": {
+    "v": "circa 1,60",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "271,275"
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "100",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 271
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "scarsa; sensibile ai grassi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "271,275"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "media",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   }
+  }
+ ],
+ "pro": [
+  "Si stampa facilmente {{c:lefteri:128}}.",
+  "È limpidissimo {{c:lefteri:128}} {{c:delcurto:271}}.",
+  "È rigido e resistente {{c:lefteri:128}}.",
+  "È tra le plastiche trasparenti più economiche {{c:lefteri:128}}.",
+  "È disponibile ovunque e tra le plastiche più riciclate {{c:lefteri:128}}."
+ ],
+ "contro": [
+  "Allo stato puro è piuttosto fragile {{c:lefteri:128}} {{c:delcurto:271}}.",
+  "Si graffia facilmente e resiste poco agli agenti chimici {{c:delcurto:271}}."
+ ],
+ "applicazioni": [
+  "Per il basso costo e la facilità di lavorazione ha moltissimi usi: posate, bicchieri e piatti usa e getta, imballaggi per alimenti, custodie dei CD, penne e rasoi BIC, scomparti del frigorifero, modellini Airfix, che sfruttano la sua fragilità, e vassoi dei cioccolatini. Il polistirene espanso serve per imballaggi e isolamento termico {{c:lefteri:128}}. L’immagine della fonte mostra la sedia Sparkling di Marcel Wanders per Magis {{c:lefteri:128}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   },
+   {
+    "nome": "espansione"
+   }
+  ],
+  "fonte": "{{c:lefteri:128}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori {{c:lefteri:129}}.",
+  "**Costo.** 1,70 €/kg, una delle plastiche trasparenti più economiche {{c:lefteri:128}}; circa 1,6 €/kg {{c:delcurto:271}}.",
+  "**Sostenibilità.** È una delle plastiche più riciclate, come mostrano i tanti prodotti di Remarkable, che raccoglie i bicchieri gettati vicino ai distributori d’acqua e li trasforma in matite colorate; si riconosce dal numero 6 nel simbolo del riciclo {{c:lefteri:128}}."
+ ],
+ "famiglia": "Polimeri amorfi, uno dei polimeri «di massa» {{c:delcurto:271}}."
+}

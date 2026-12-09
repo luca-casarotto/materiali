@@ -1,0 +1,272 @@
+{
+ "tipo": "approfondimento",
+ "slug": "unita-misura",
+ "titolo": "Unità di misura e ordini di grandezza",
+ "descrizione": "Cifre significative, arrotondamenti, notazione scientifica, prefissi e unità del Sistema Internazionale.",
+ "sintesi": "Numeri e unità di misura vanno scritti con cura: le cifre dicono quanto è preciso un dato, e il Sistema Internazionale evita ambiguità {{c:delcurto:400}} {{c:delcurto:411}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Perché le convenzioni",
+   "paragrafi": [
+    "Conviene usare poche grandezze, ben conosciute, con numeri semplici e unità standard. Il riferimento è il Sistema Internazionale delle unità di misura (SI), valido in tutto il mondo e in Italia anche per legge {{c:delcurto:400}}.",
+    "Nell’Unione Europea il SI è il linguaggio ufficiale per le relazioni tecniche e scientifiche, le comunicazioni commerciali e gli atti legali {{c:delcurto:410}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Quante cifre servono",
+   "paragrafi": [
+    "Si misurano una lastra di vetro temprato e un lenzuolo di lino delle stesse dimensioni. Con un metro da sarta, diviso in centimetri, si legge 215 × 173 cm, cioè 3,7625 m². Con un metro da muratore, diviso in millimetri, 2153 × 1728 mm, cioè 3,720384 m². I due risultati sono diversi perché lo strumento è diverso {{c:delcurto:400-401}}.",
+    "Con due cifre le superfici diventano 3,8 e 3,7 m²; a occhio, con una cifra, sono entrambe 4 m². La precisione giusta dipende dall’uso: la lastra si ordina con le misure al millimetro, perché togliere vetro è difficile, e con il peso al kilogrammo; il lenzuolo si ordina abbondante e se ne indica il peso in grammi, per sottolinearne la leggerezza {{c:delcurto:401}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Regole per scrivere e usare i numeri",
+   "voci": [
+    {
+     "nome": "Il peso degli zeri",
+     "paragrafi": [
+      "1 000 000 m indica solo l’ordine di grandezza: gli zeri non sono stati misurati. 0,0200 m indica invece una misura precisa al decimo di millimetro: gli zeri finali sono significativi {{c:delcurto:402}}."
+     ]
+    },
+    {
+     "nome": "Arrotondare",
+     "paragrafi": [
+      "Si guarda solo la cifra subito dopo quella da arrotondare: da 0 a 4 si lascia, da 5 a 9 si aumenta di uno. Arrotondare a cascata aumenta l’errore: 14,6 va portato direttamente a 10, non prima a 15 e poi a 20 {{c:delcurto:402-403}}."
+     ]
+    },
+    {
+     "nome": "Il dato più grossolano comanda",
+     "paragrafi": [
+      "Un risultato non può essere più preciso del dato meno preciso. Sommando la superficie dell’Europa, quella di Manhattan e quella di un tavolo si ottiene la superficie dell’Europa; dividendo 242 per 121 si scrive 2,00 e non 2 {{c:delcurto:403-404}}."
+     ],
+     "progetto": "Il computer e la calcolatrice danno molte più cifre di quante abbiano senso: il risultato va ragionato {{c:delcurto:403}}."
+    },
+    {
+     "nome": "Arrotondare alla fine",
+     "paragrafi": [
+      "I dati si elaborano tutti insieme così come sono, e si arrotonda solo il risultato. In un esempio, arrotondare i dati prima del calcolo dà 9,0 invece di 7,3: un errore del 23% {{c:delcurto:404-405}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Notazione scientifica e prefissi",
+   "paragrafi": [
+    "Nella notazione scientifica si scrivono solo le cifre significative, seguite da una potenza di 10 che dice l’ordine di grandezza: 2 340 000 diventa 2,340 × 10⁶, 0,0000234 diventa 2,34 × 10⁻⁵. Così si confrontano subito valori molto diversi {{c:delcurto:405-406}}.",
+    "In alternativa si mette davanti all’unità, senza spazio, un prefisso che vale una potenza di 10: 2 340 000 m sono 2,340 Mm, 0,0000234 m sono 23,4 µm, 0,234 m sono 234 mm {{c:delcurto:406-407}}."
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "I prefissi più usati",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 406
+   },
+   "intro": [
+    "Tra due prefissi vicini c’è un salto di tre ordini di grandezza {{c:delcurto:406}}."
+   ],
+   "colonne": [
+    "Fattore",
+    "Prefisso",
+    "Simbolo"
+   ],
+   "righe": [
+    [
+     "× 10⁹",
+     "giga",
+     "G"
+    ],
+    [
+     "× 10⁶",
+     "mega",
+     "M"
+    ],
+    [
+     "× 10³",
+     "kilo",
+     "k (minuscola)"
+    ],
+    [
+     "× 10⁻³",
+     "milli",
+     "m"
+    ],
+    [
+     "× 10⁻⁶",
+     "micro",
+     "µ"
+    ],
+    [
+     "× 10⁻⁹",
+     "nano",
+     "n"
+    ]
+   ],
+   "note": [
+    "Il SI accetta anche etto (10², h), deca (10¹, da), deci (10⁻¹, d) e centi (10⁻², c). I prefissi composti sono vietati {{c:delcurto:406}}."
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Le grandezze fondamentali",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 407
+   },
+   "intro": [
+    "Con queste grandezze si può esprimere qualsiasi altra grandezza. L’unità della massa è il kilogrammo, un multiplo del grammo; le ultime due grandezze si usano in illuminotecnica {{c:delcurto:407}}."
+   ],
+   "colonne": [
+    "Grandezza",
+    "Unità",
+    "Simbolo"
+   ],
+   "righe": [
+    [
+     "lunghezza",
+     "metro",
+     "m"
+    ],
+    [
+     "massa",
+     "kilogrammo",
+     "kg"
+    ],
+    [
+     "tempo",
+     "secondo",
+     "s"
+    ],
+    [
+     "intensità di corrente elettrica",
+     "ampere",
+     "A"
+    ],
+    [
+     "temperatura",
+     "kelvin",
+     "K (maiuscola)"
+    ],
+    [
+     "quantità di sostanza",
+     "mole",
+     "mol"
+    ],
+    [
+     "intensità luminosa",
+     "candela",
+     "cd"
+    ],
+    [
+     "angolo piano",
+     "radiante",
+     "rad"
+    ],
+    [
+     "angolo solido",
+     "steradiante",
+     "sr"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Sei grandezze derivate",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 408
+   },
+   "colonne": [
+    "Grandezza",
+    "Unità e simbolo",
+    "Altre unità SI equivalenti",
+    "In unità fondamentali"
+   ],
+   "righe": [
+    [
+     "frequenza",
+     "hertz, Hz",
+     "–",
+     "s⁻¹"
+    ],
+    [
+     "forza",
+     "newton, N",
+     "–",
+     "kg m s⁻²"
+    ],
+    [
+     "pressione, tensione",
+     "pascal, Pa",
+     "N m⁻²",
+     "kg m⁻¹ s⁻²"
+    ],
+    [
+     "energia, lavoro, calore",
+     "joule, J",
+     "N m",
+     "kg m² s⁻²"
+    ],
+    [
+     "potenza",
+     "watt, W",
+     "J s⁻¹",
+     "kg m² s⁻³"
+    ],
+    [
+     "resistenza elettrica",
+     "ohm, Ω",
+     "V A⁻¹",
+     "kg m² s⁻³ A⁻²"
+    ]
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Ordini di grandezza da ricordare",
+   "voci": [
+    {
+     "nome": "Volumi",
+     "paragrafi": [
+      "10 litri sono 10 dm³, cioè 0,01 m³: un volume che si tiene tra le braccia. 1 m³ sono 1000 litri e, se è acqua, pesa una tonnellata. 1 km³ sono 10⁹ m³, una collina larga e lunga qualche kilometro {{c:delcurto:408}}."
+     ]
+    },
+    {
+     "nome": "Lavoro e potenza",
+     "paragrafi": [
+      "Sollevare 100 libri da 1 kg su uno scaffale alto 1 m richiede circa 1 kJ di lavoro. Se si spostano uno alla volta in 200 s la potenza è 5 W, alla portata di un bambino; se si sollevano tutti insieme in 4 s è 250 W, roba da pesista {{c:delcurto:408-409}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Scrivere bene i simboli",
+   "voci": [
+    {
+     "nome": "Spazi e punti",
+     "paragrafi": [
+      "I simboli si separano con uno spazio e non hanno il punto finale: s è il secondo, mentre «sec.» è un’abbreviazione qualsiasi. Per il calore specifico J kg⁻¹ K⁻¹ è più chiaro di J/kg K, dove non si capisce se il kelvin sta sopra o sotto la frazione {{c:delcurto:409}}."
+     ]
+    },
+    {
+     "nome": "Maiuscole e minuscole",
+     "paragrafi": [
+      "k minuscola è il prefisso kilo, K maiuscola senza il simbolo di grado è il kelvin: si scrive kg, non Kg {{c:delcurto:410}}."
+     ]
+    },
+    {
+     "nome": "Attenzione agli accostamenti",
+     "paragrafi": [
+      "m N è metro per newton, il momento di una forza (meglio N m); mN, tutto attaccato, è il millinewton. Il litro si scrive l, ma spesso si preferisce L per non confonderlo con il numero 1 {{c:delcurto:410}}."
+     ]
+    }
+   ]
+  }
+ ]
+}

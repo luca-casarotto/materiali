@@ -1,0 +1,202 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto tratta il PLA solo nel capitolo 17, escluso dal progetto: la sua colonna è n.d."
+ ],
+ "slug": "pla",
+ "nome": "Acido polilattico",
+ "sigla": "PLA",
+ "nomeOriginale": "PLA (Polylactic Acid)",
+ "sintesi": "Una delle prime e più diffuse plastiche “verdi”: dall’amido di mais o canna, trasparente, rigida e compostabile, ma poco durevole e ancora più cara delle plastiche da petrolio {{c:lefteri:90}} {{c:lefteri:91}}.",
+ "inBreve": [
+  "Con le nanotecnologie, i materiali intelligenti e i compositi, le plastiche verdi sono tra le famiglie di materiali che crescono più in fretta. Ci sono plastiche che esibiscono le loro credenziali di riciclo, come quelle della britannica Smile Plastics, tra le prime al mondo a produrre lastre da vasetti di yogurt, stivali di gomma e cover di telefoni; e anche i grandi gruppi petrolchimici esplorano fonti rinnovabili {{c:lefteri:90}}.",
+  "Uno dei primi e più popolari ingredienti delle plastiche verdi è l’acido polilattico. Si basa sull’estrazione del carbonio dalle piante, che a loro volta lo hanno tolto all’aria con la fotosintesi: il carbonio è conservato negli amidi, che si scompongono in zuccheri vegetali {{c:lefteri:90}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si rinnova ogni anno, ha poco odore, è compostabile, trasparente e rigido, con una buona finitura superficiale; è poco durevole {{c:lefteri:91}}.",
+   "Mais, {{l:canna-zucchero|canna da zucchero}} o altre piante ricche di amido si macinano e se ne separa l’amido, da cui si ottiene destrosio grezzo; con una fermentazione simile a quella del vino e della birra, il destrosio diventa acido lattico {{c:lefteri:90}}.",
+   "Si lavora con le tecniche standard della plastica: estrusione di espansi, stampaggio a iniezione, termoformatura e calandratura {{c:lefteri:90}}. Si può modificare per farne fibre, espansi, emulsioni e intermedi chimici {{c:lefteri:91}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dall’amido al PLA",
+   "didascalia": "Come si passa da una pianta ricca di amido all’acido polilattico {{c:lefteri:90}}.",
+   "passi": [
+    {
+     "titolo": "Mais o canna da zucchero",
+     "testo": "il carbonio viene dalla fotosintesi"
+    },
+    {
+     "titolo": "Macinazione",
+     "testo": "si separa l’amido"
+    },
+    {
+     "titolo": "Destrosio grezzo"
+    },
+    {
+     "titolo": "Fermentazione",
+     "testo": "come per il vino e la birra"
+    },
+    {
+     "titolo": "Acido lattico e PLA"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "buona rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 91
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "poco durevole; compostabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 91
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "buona trasparenza; buona finitura superficiale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 91
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "non ancora competitivo con le plastiche da petrolio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 91
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si produce in molti modi {{c:lefteri:90}}.",
+  "È trasparente {{c:lefteri:90}}.",
+  "È rigido {{c:lefteri:90}}.",
+  "È compostabile {{c:lefteri:90}}."
+ ],
+ "contro": [
+  "Costa più delle plastiche da petrolio {{c:lefteri:90}}.",
+  "È poco durevole {{c:lefteri:90}}."
+ ],
+ "applicazioni": [
+  "Carte di credito, bottiglie d’acqua soffiate, gusci di prodotti elettronici, emulsioni all’acqua, abbigliamento, piastrelle di moquette, film rigidi e flessibili per contenitori termoformati di cibi e bevande {{c:lefteri:91}}. L’immagine della fonte mostra cuffie in bioplastica di Michael Young {{c:lefteri:90}}.",
+  "Pressato con fogli di carta, il PLA fonde e li lega in pezzi molto resistenti {{c:lefteri:56}}; è adatto al contatto con gli alimenti {{c:lefteri:57}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   },
+   {
+    "nome": "estrusione di espansi"
+   },
+   {
+    "nome": "calandratura"
+   },
+   {
+    "nome": "soffiaggio di bottiglie",
+    "gemello": "soffiaggio"
+   }
+  ],
+  "fonte": "{{c:lefteri:90}} {{c:lefteri:91}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si ricava da patate, mais e canna da zucchero; si trova facilmente da molti fornitori, con molti nomi commerciali {{c:lefteri:91}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: queste plastiche non sono ancora competitive con quelle da petrolio {{c:lefteri:91}}.",
+  "**Sostenibilità.** I PLA sono biodegradabili e compostabili; rispetto a plastiche tradizionali come {{l:pet|PET}} e {{l:ps|PS}} rilasciano il 60% in meno di gas serra e usano il 50% in meno di energia non rinnovabile. Il problema principale di questa prima generazione di bioplastiche è l’uso di colture alimentari e di terreno come materia prima {{c:lefteri:90}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

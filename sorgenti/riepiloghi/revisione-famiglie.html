@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Revisione, collegamenti nelle famiglie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Revisione d’insieme, seconda parte · aggiornato il 9 dicembre 2026</p>
+<h1>Anche famiglie e approfondimenti ora portano alle schede</h1>
+<p>Dopo le schede ho collegato i testi delle 3 sezioni, delle 12 sottocategorie e degli approfondimenti. Quando una di queste pagine nomina un materiale che ha la sua scheda, la prima menzione porta alla scheda. Così gli elenchi delle sezioni («Porcellana, bone china, terraglia, gres…») e gli esempi degli approfondimenti, come la patina verde del rame o l’alluminio anodizzato, diventano punti di partenza.</p>
+<p><code>node build.js</code> supera tutti i controlli. Il test nel browser su tutte le 139 pagine, a 375 px e a 1280 px, non trova nulla.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine, tutte controllate"></div>
+<div class="figs">
+<div><b>431</b><small>collegamenti nei testi (erano 30 prima della revisione, 268 dopo la prima parte)</small></div>
+<div><b>150</b><small>collegamenti nuovi in famiglie e approfondimenti</small></div>
+<div><b>13</b><small>collegamenti nuovi nelle schede, grazie ai nomi brevi</small></div>
+<div><b>0</b><small>errori nel test del browser</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Che cosa ho fatto</h2>
+<ul>
+<li><strong>Lo stesso strumento, esteso.</strong> <code>strumenti/collega-schede.js --famiglie</code> lavora sui paragrafi, sulle introduzioni e sulle schede-sottocategoria delle pagine di famiglia e degli approfondimenti. Come per le schede, collega solo la prima menzione e fa vincere il nome più lungo.</li>
+<li><strong>Nomi brevi.</strong> Alcune schede hanno un nome lungo, come «Leghe di magnesio», «Porcellana bone china» o «Ossido di zirconio (zirconia)», mentre i testi dicono «magnesio», «bone china», «zirconia». Ho aggiunto le forme brevi per bone china, magnesio, borosilicato, allumina, silice e zirconia. Restano esclusi i casi con un altro senso, come «ossido di magnesio» nel vetro.</li>
+<li><strong>Esempi collegati negli approfondimenti.</strong> Corrosione (rame, alluminio e titanio anodizzati, zinco, acciaio inossidabile), proprietà (la scelta della pentola), struttura e legami, dimensionamento (la panchina di marmo), sostenibilità (alluminio e acciaio riciclati).</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Un errore evitato</h2>
+<p>Alla prima prova lo strumento avrebbe sbagliato su una menzione a inizio paragrafo: il pezzo di testo cercato nei generatori restava una parola sola, «Porcellana», e sarebbe stato sostituito in 6 punti diversi. L’ho visto prima di scrivere qualsiasi file.</p>
+<p>Ora il pezzo cercato si allarga anche verso destra finché è unico. Più copie identiche si accettano solo se il pezzo è lungo almeno 80 caratteri, cioè quando è la stessa pagina definita in due generatori.</p>
+</section>
+
+<section class="band">
+<h2>Verifiche</h2>
+<ul class="check">
+<li>Ho fatto una copia di dati e generatori prima delle modifiche. Il confronto con la copia mostra che l’unico cambiamento è l’aggiunta dei collegamenti: tolti i <code>{{l:…}}</code>, i testi sono identici.</li>
+<li>La rigenerazione completa in una cartella a parte coincide con i dati del sito.</li>
+<li>Due pagine sono scritte a mano, polimeri di largo consumo e proprietà: per loro ho corretto solo il JSON, riscritto con l’indentazione degli altri file.</li>
+<li>Test nel browser: nessuno sbordo, link rotto, link annidato, link alla pagina stessa o id doppio; nessuna £ e nessun marcatore non risolto.</li>
+<li>Controllata a occhio la pagina dei materiali estratti, quella con più collegamenti in fila.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Con questa la revisione d’insieme è chiusa: schede, famiglie, approfondimenti e glossario sono allineati e tutte le pagine passano i controlli.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+{
+ "tipo": "scheda",
+ "conflitti": [
+  "Silicone, massima temperatura d’impiego: 250 °C (lefteri p. 132) | 300 °C (delcurto p. 278)"
+ ],
+ "dubbi": [
+  "Il Lefteri converte −100 °C in «212 ºF» (p. 132): la conversione è sbagliata; è riportato solo il valore in °C.",
+  "La Tab. 13.3 del Del Curto (p. 278) non dà il prezzo del silicone: la cella è n.d."
+ ],
+ "slug": "silicone",
+ "nome": "Silicone",
+ "sigla": "",
+ "nomeOriginale": "Silicone",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Più che un materiale, un ingrediente che migliora gli altri: la gomma siliconica è morbida, calda al tatto, inerte e regge da −100 °C a temperature altissime {{c:lefteri:132}} {{c:delcurto:278}}.",
+ "inBreve": [
+  "Parlare di siliconi significa parlare di qualcosa che potenzia e rende possibili altri materiali, più che di un materiale preciso. Nascono dal silicio, uno degli elementi più abbondanti sulla Terra, e danno valore a molti prodotti grazie alla resistenza alla temperatura e a un tatto caldo, morbido e gommoso {{c:lefteri:132}}.",
+  "Un prodotto innovativo che ne sfrutta le qualità è Sugru: una pasta modellabile che indurisce da sola e permette di adattare oggetti esistenti, per esempio dando al manico di un utensile una presa comoda e antiscivolo {{c:lefteri:132}}.",
+  "Così versatili, i siliconi migliorano inchiostri, vernici, tessuti, rivestimenti e naturalmente la gomma siliconica, e si abbinano ad altri materiali. Nel 1943 Corning Glass e Dow Chemical iniziarono a produrre gomma siliconica di carbonio, idrogeno, ossigeno e silicio {{c:lefteri:132}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La gomma siliconica, o polidimetilsilossano, è uno degli {{t:elastomeri|polimeri con Tg sotto la temperatura ambiente e modulo elastico dell’ordine del MPa, che recuperano in modo totale e immediato la deformazione}} reticolati chimicamente; non si reticola con lo zolfo ma con altri agenti. Ha la Tg più bassa della tabella degli elastomeri, −100 °C, e la massima temperatura d’impiego più alta, 300 °C {{c:delcurto:275}} {{c:delcurto:278}}.",
+   "È flessibilissimo e piacevole al tatto, dall’aspetto traslucido come l’acqua fino a colori del tutto opachi; il campo di temperature d’impiego va da −100 a +250 °C. È chimicamente inerte e, con la flessibilità, adatto a usi medici come protesi e cuscini ortopedici {{c:lefteri:132}}.",
+   "Si stampa a iniezione, si estrude, si calandra, si soffia, si stampa per rotazione e si stampa come inchiostro {{c:lefteri:132}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il silicone sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e massima temperatura d’impiego della gomma siliconica {{c:delcurto:278}}. Un’altra fonte dà un campo d’impiego da −100 a +250 °C {{c:lefteri:132}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "flessibilità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "dell’ordine del MPa, come tutti gli elastomeri",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "resistenza all’abrasione e alla lacerazione scarse",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "flessibilissimo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "assorbe gli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "250",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    },
+    "nota": "campo d’impiego da −100 a +250 °C"
+   },
+   "delcurto": {
+    "v": "300",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "caldo al tatto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "chimicamente inerte",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "ottima resistenza a ossigeno e ozono",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "da traslucido come l’acqua a colori opachi; si colora facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "5–12",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 133
+    },
+    "nota": "secondo il grado"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "−100",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 132
+    }
+   },
+   "delcurto": {
+    "v": "ottima ai solventi, discreta agli idrocarburi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  }
+ ],
+ "pro": [
+  "È estremamente versatile {{c:lefteri:132}}.",
+  "Resiste molto bene al calore e agli agenti chimici {{c:lefteri:132}} {{c:delcurto:278}}.",
+  "Si produce con molte tecniche {{c:lefteri:132}}.",
+  "È disponibile ovunque {{c:lefteri:132}}."
+ ],
+ "contro": [
+  "Costa relativamente tanto {{c:lefteri:132}}.",
+  "Può essere difficile da stampare {{c:lefteri:132}}.",
+  "Non si ricicla {{c:lefteri:132}}.",
+  "Resiste poco all’abrasione e alla lacerazione {{c:delcurto:278}}."
+ ],
+ "applicazioni": [
+  "Gli usi sono moltissimi, secondo la forma: sigillante negli imballaggi e in bagno, base di inchiostri per tessuti che non si crepano quando si tendono, oggetti per alte temperature come le teglie da forno {{c:lefteri:133}}. In medicina, protesi e cuscini ortopedici {{c:lefteri:132}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione e calandratura"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "stampaggio rotazionale",
+    "gemello": "stampaggio-rotazionale"
+   },
+   {
+    "nome": "stampa di inchiostri",
+    "gemello": "serigrafia"
+   }
+  ],
+  "fonte": "{{c:lefteri:132}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori {{c:lefteri:133}}.",
+  "**Costo.** Da 6,53 a 15,67 €/kg, secondo il grado {{c:lefteri:133}}.",
+  "**Sostenibilità.** Non è riciclabile né biodegradabile, ma negli impianti di depurazione viene assorbito dai solidi delle acque di scarico {{c:lefteri:132}}."
+ ],
+ "famiglia": "Elastomeri reticolati chimicamente {{c:delcurto:278}}."
+}

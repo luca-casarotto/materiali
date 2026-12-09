@@ -1,0 +1,379 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "hardwood",
+ "conflitti": [
+  "Balsa, densità: 40 kg/m³ (lefteri p. 47) | circa 0,2 g/cm³ (delcurto p. 231)"
+ ],
+ "titolo": "Legni di latifoglia",
+ "originale": "Grown — Hardwood",
+ "descrizione": "Tredici legni di latifoglia: densità, costo relativo, derivati del legno.",
+ "sintesi": "Tredici legni molto diversi tra loro, dalla balsa leggerissima al bosso pesante e compatto {{c:lefteri:24-49}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "I legni di latifoglia sono detti legni duri e rappresentano circa il 60% della produzione mondiale di legno {{c:delcurto:227}}. Anche qui il nome è botanico: il {{l:pioppo-tremolo|pioppo tremolo}}, per esempio, è più tenero di alcuni legni di conifera come il pino {{c:lefteri:41}}.",
+    "Molti si curvano bene a vapore – {{l:frassino|frassino}}, {{l:faggio|faggio}}, acero, {{l:hickory|hickory}}, {{l:betulla|betulla}} – e diversi sono scelti per la venatura e la finitura, come {{l:noce|noce}}, {{l:quercia|quercia}} e frassino {{c:lefteri:27}} {{c:lefteri:29}} {{c:lefteri:31}} {{c:lefteri:35}} {{c:lefteri:37}} {{c:lefteri:39}} {{c:lefteri:49}}.",
+    "Nel legno la densità va di pari passo con resistenza e rigidità: più un legno è denso, più è resistente e rigido {{c:delcurto:231-232}}. In natura si va da circa 1,3 g/cm³ del guaiaco a circa 0,2 g/cm³ della {{l:balsa|balsa}} {{c:delcurto:231}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le tredici schede",
+   "intro": [
+    "Ogni legno ha la sua scheda {{c:lefteri:24-49}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto pesano",
+   "unita": "kg/m³",
+   "didascalia": "Densità di ciascun legno. Per il teak la fonte dà un intervallo: la barra arriva al valore più alto {{c:lefteri:24-49}}.",
+   "voci": [
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     }
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     }
+    },
+    {
+     "nome": "Balsa",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "La densità della balsa",
+   "paragrafi": [
+    "Per la balsa le due fonti non coincidono: una indica 40 kg/m³ {{cv:lefteri:47}}, l’altra circa 0,2 g/cm³, cioè 200 kg/m³ {{cv:delcurto:231}}. Le riportiamo entrambe."
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Costo a confronto",
+   "colonne": [
+    "Legno",
+    "Costo"
+   ],
+   "intro": [
+    "Per i legni non ci sono prezzi al kg, ma confronti: la quercia sta a metà della gamma e il {{l:teak|teak}} costa circa cinque volte tanto {{c:lefteri:27}} {{c:lefteri:33}}."
+   ],
+   "righe": [
+    {
+     "slug": "tiglio",
+     "nome": "Tiglio",
+     "celle": [
+      {
+       "v": "relativamente economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 25
+       }
+      }
+     ]
+    },
+    {
+     "slug": "quercia",
+     "nome": "Quercia",
+     "celle": [
+      {
+       "v": "a metà della gamma di prezzo dei legni duri",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 27
+       }
+      }
+     ]
+    },
+    {
+     "slug": "faggio",
+     "nome": "Faggio",
+     "celle": [
+      {
+       "v": "prezzo economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 29
+       }
+      }
+     ]
+    },
+    {
+     "slug": "acero",
+     "nome": "Acero",
+     "celle": [
+      {
+       "v": "prezzo moderato",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 31
+       }
+      }
+     ]
+    },
+    {
+     "slug": "teak",
+     "nome": "Teak",
+     "celle": [
+      {
+       "v": "circa cinque volte più caro della quercia",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 33
+       }
+      }
+     ]
+    },
+    {
+     "slug": "noce",
+     "nome": "Noce",
+     "celle": [
+      {
+       "v": "costo relativamente alto",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 35
+       }
+      }
+     ]
+    },
+    {
+     "slug": "betulla",
+     "nome": "Betulla",
+     "celle": [
+      {
+       "v": "prezzo moderato, simile a quercia e acero",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 37
+       }
+      }
+     ]
+    },
+    {
+     "slug": "frassino",
+     "nome": "Frassino",
+     "celle": [
+      {
+       "v": "prezzo moderato, simile alla quercia",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 39
+       }
+      }
+     ]
+    },
+    {
+     "slug": "pioppo-tremolo",
+     "nome": "Pioppo tremolo",
+     "celle": [
+      {
+       "v": "relativamente economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 41
+       }
+      }
+     ]
+    },
+    {
+     "slug": "salice",
+     "nome": "Salice",
+     "celle": [
+      {
+       "v": "massello a prezzo moderato, vimini economici",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 43
+       }
+      }
+     ]
+    },
+    {
+     "slug": "bosso",
+     "nome": "Bosso",
+     "celle": [
+      {
+       "v": "tra i legni è caro, perché raro e a crescita lenta",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 45
+       }
+      }
+     ]
+    },
+    {
+     "slug": "balsa",
+     "nome": "Balsa",
+     "celle": [
+      {
+       "v": "relativamente economica",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 47
+       }
+      }
+     ]
+    },
+    {
+     "slug": "hickory",
+     "nome": "Hickory",
+     "celle": [
+      {
+       "v": "fascia media",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 49
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "I derivati del legno",
+   "paragrafi": [
+    "I derivati del legno si ottengono riducendo il legno in elementi più piccoli e incollandoli di nuovo {{c:delcurto:234}}. Il compensato sovrappone strati sottili, di 1–3 mm, con le fibre orientate in direzioni diverse: più strati ci sono, meno il pannello si comporta diversamente nelle varie direzioni, ma più costa {{c:delcurto:235}}.",
+    "Il truciolato ha una densità di 0,5–0,8 g/cm³; l’MDF, fatto di fibre di legno incollate, di 0,5–0,9 g/cm³, con spessori da 2 a 50 mm {{c:delcurto:236}}. Il legno lamellare incolla lamelle con le fibre parallele: si ottengono elementi strutturali di qualsiasi dimensione e forma, anche curvi, più resistenti del legno massiccio {{c:delcurto:236}}.",
+    "Con il fuoco il legno forma in superficie uno strato carbonizzato che rallenta la combustione degli strati interni {{c:delcurto:234}}."
+   ]
+  }
+ ]
+}

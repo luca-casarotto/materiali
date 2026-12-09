@@ -1,0 +1,218 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non tratta la vetroceramica: la sua colonna è n.d. Nello schema il confronto con il vetro sodico-calcico usa il Del Curto p. 195 (§9.4), non le pagine escluse del §9.5."
+ ],
+ "slug": "vetroceramica",
+ "nome": "Vetroceramica",
+ "sigla": "",
+ "nomeOriginale": "Glass Ceramics (aka Vitro Ceramics)",
+ "sintesi": "Un “super materiale” che unisce vetro e ceramica: sopporta gli sbalzi di temperatura, gli urti e i graffi, e quasi non si dilata con il calore {{c:lefteri:218}}.",
+ "inBreve": [
+  "Come si trasforma un materiale in un’esperienza per chi lo usa? La vetroceramica è un buon esempio. La prima metà del Novecento è stata una nuova età dei materiali, non solo per i tanti arrivati allora, ma perché il futuro si raccontava attraverso le loro promesse {{c:lefteri:218}}.",
+  "Uno dei successi di quel periodo fu proprio la vetroceramica, che univa le proprietà del vetro e della ceramica e soprattutto resisteva agli shock termici. Rispetto al vetro comune resiste anche molto meglio a urti e graffi {{c:lefteri:218}}.",
+  "Negli anni Cinquanta voleva dire teglie da passare dal congelatore al forno caldo, una “comodità” perfetta per la pubblicità. Poi è diventata il piano liscio dei fornelli, al posto delle pesanti piastre di ghisa: una superficie facile da pulire {{c:lefteri:218}}."
+ ],
+ "struttura": {
+  "titolo": "Rispetto al vetro comune",
+  "paragrafi": [
+   "Quasi non si dilata con il calore e sopporta temperature estreme; può essere traslucida od opaca {{c:lefteri:219}}.",
+   "Il {{l:vetro-sodocalcico|vetro sodico-calcico}} comune, invece, rammollisce a bassa temperatura, che ne limita l’uso sopra i 300 °C, e ha un alto coefficiente di dilatazione termica, che lo rende poco resistente agli sbalzi di temperatura {{c:delcurto:195}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Vetro comune e vetroceramica",
+   "didascalia": "Il primo riquadro riassume il vetro sodico-calcico {{c:delcurto:195}}, il secondo la vetroceramica {{c:lefteri:218-219}}.",
+   "gruppi": [
+    {
+     "titolo": "Vetro sodico-calcico",
+     "voci": [
+      "costa poco, si lavora bene",
+      "rammollisce presto: oltre 300 °C no",
+      "alto coefficiente di dilatazione",
+      "resiste poco agli sbalzi termici"
+     ]
+    },
+    {
+     "titolo": "Vetroceramica",
+     "evidenzia": true,
+     "voci": [
+      "relativamente cara",
+      "resiste al calore estremo",
+      "dilatazione termica quasi nulla",
+      "resiste agli shock termici",
+      "resiste a urti e graffi"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "non porosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta resistenza agli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "alta resistenza agli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resistenza al calore estrema",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "dilatazione termica quasi nulla; alta resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste ai graffi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 218
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "traslucida od opaca",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente cara",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 219
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora in molti modi {{c:lefteri:218}}.",
+  "Resiste molto agli shock termici {{c:lefteri:218}}.",
+  "Resiste molto agli urti {{c:lefteri:218}}.",
+  "Resiste ai graffi {{c:lefteri:218}}."
+ ],
+ "contro": [
+  "Costa relativamente molto {{c:lefteri:218}}.",
+  "Alcune vetroceramiche si producono con metalli pesanti, con problemi per l’ambiente {{c:lefteri:218}}."
+ ],
+ "applicazioni": [
+  "Secondo Corning nasce dalle ogive dei missili, che dovevano reggere alte temperature: un ricercatore ne portò un campione a casa e la moglie scoprì che andava benissimo anche per cucinare. Oltre a pentole e piani cottura, serve per gli sportelli di stufe a gas e a carbone e come supporto degli specchi dei telescopi, sfruttando la sua bassa dilatazione termica {{c:lefteri:218}}.",
+  "Tra i marchi principali c’è Ceran® di Schott, uno dei più diffusi per i piani cottura: la superficie non porosa è proposta anche come barbecue da interno, su cui cuocere direttamente {{c:lefteri:219}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "pressatura"
+   },
+   {
+    "nome": "soffiatura",
+    "gemello": "soffiatura-vetro"
+   },
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "colata"
+   },
+   {
+    "nome": "ceramizzazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:218}}"
+ },
+ "provenienza": [
+  "**Provenienza.** I grandi produttori di vetro, come Corning, Schott e Saint-Gobain, producono varie vetroceramiche {{c:lefteri:219}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente cara {{c:lefteri:219}}.",
+  "**Sostenibilità.** Alcune vetroceramiche si producono usando metalli pesanti {{c:lefteri:219}}."
+ ],
+ "famiglia": "Tra vetro e ceramica; nella classificazione per provenienza sta tra i ceramici tradizionali {{c:lefteri:218}}."
+}

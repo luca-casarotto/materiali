@@ -1,0 +1,110 @@
+/* ===== Aggiunte per "Materiali per il design" ===== */
+:root { --dc: #b4561f; --lf: #2f6fb0; }
+.testata .contenitore { align-items: center; }
+.marchio a, .marchio .in-arrivo { font-weight: 700; font-size: 1.05rem; }
+.nav-principale { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .95rem; }
+.in-arrivo { color: var(--testo-2); text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+h1 .sigla { font-size: .6em; color: var(--carta); background: var(--famiglia); border-radius: 6px; padding: .05em .4em; vertical-align: middle; }
+.categoria { border-left: 6px solid var(--famiglia); }
+.sezione { border-top: 4px solid color-mix(in srgb, var(--famiglia) 55%, white); }
+h2 .num { background: var(--famiglia); }
+.cit { font-size: .85em; color: var(--testo-2); white-space: nowrap; }
+dfn { font-style: normal; font-weight: 600; border-bottom: 1px dotted var(--testo-2); cursor: help; }
+.indice-scheda ol { display: flex; flex-wrap: wrap; gap: .3rem .5rem; list-style: none; padding: 0; margin: 1rem 0; counter-reset: s; }
+.indice-scheda li { counter-increment: s; }
+.indice-scheda a { display: inline-block; padding: .3rem .7rem; border: 1px solid var(--bordo); border-radius: 999px; background: var(--carta); text-decoration: none; font-size: .9rem; }
+.indice-scheda a::before { content: counter(s) " · "; color: var(--testo-2); }
+dl.nomi { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1rem; margin: 0; }
+dl.nomi dt { font-weight: 600; color: var(--testo-2); }
+dl.nomi dd { margin: 0; }
+.originale-inline { color: var(--testo-2); font-style: italic; }
+.aggiunge { border-left: 6px solid var(--dc); background: color-mix(in srgb, var(--dc) 7%, white); padding: .8rem 1rem; border-radius: 6px; margin-top: 1rem; }
+.aggiunge h3, .aggiunge h2 { color: var(--dc); }
+.tabella-scorri { overflow-x: auto; }
+.tabella-proprieta th, .tabella-proprieta td { width: auto; }
+.tabella-proprieta thead th { background: #eef1f4; font-size: .9rem; }
+.tabella-proprieta tbody th { width: 20%; }
+.tabella-proprieta td.significa { font-size: .9rem; color: var(--testo-2); min-width: 14rem; }
+.tabella-proprieta .unita, .tabella-dodici .unita { display: block; font-weight: 400; font-size: .8rem; color: var(--testo-2); }
+.cella-valore + .cella-valore { border-top: 1px dashed var(--bordo); margin-top: .3rem; padding-top: .3rem; }
+.valore { font-weight: 600; }
+.nota-valore { display: block; font-size: .82rem; color: var(--testo-2); }
+.da-verificare { font-size: .75rem; font-weight: 700; color: var(--ko); border: 1px solid var(--ko); border-radius: 4px; padding: 0 .3rem; }
+.avvertenza { font-size: .9rem; color: var(--testo-2); max-width: 75ch; }
+.pro-contro { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 1rem; }
+.pro { border-left: 5px solid var(--ok); padding-left: .8rem; }
+.contro { border-left: 5px solid var(--ko); padding-left: .8rem; }
+.pro li, .contro li { margin-bottom: .4rem; }
+.si-lavora { background: #f6f7f9; border-radius: 6px; padding: .6rem .8rem; }
+.figura-schema { margin: 0 0 1rem; }
+.figura-schema figcaption { font-size: .92rem; color: var(--testo-2); margin-top: .5rem; max-width: 80ch; }
+.schema text { font-family: inherit; }
+.schema .et { font-size: 14px; fill: var(--testo); }
+.schema .et-forte { font-size: 15px; font-weight: 700; fill: var(--testo); }
+.schema .et-nd { font-size: 14px; font-weight: 700; fill: var(--testo-2); }
+.schema .et-chiaro { font-size: 15px; font-weight: 700; fill: #fff; }
+.schema .et-fascia { font-size: 12px; fill: var(--testo); }
+.asse-pieno { stroke: var(--testo); stroke-width: 1.5; }
+.zero { stroke: var(--testo-2); stroke-width: 1; stroke-dasharray: 4 3; }
+.pt-dc { fill: var(--dc); stroke: #fff; stroke-width: 1.5; }
+.pt-lf { fill: var(--lf); stroke: #fff; stroke-width: 1.5; }
+.pt-tm { fill: var(--testo); }
+.fascia-tenace { fill: color-mix(in srgb, var(--famiglia) 22%, white); stroke: color-mix(in srgb, var(--famiglia) 60%, white); }
+.barra { fill: var(--famiglia); }
+.linea-curva { fill: none; stroke: var(--famiglia); stroke-width: 4; stroke-linecap: round; }
+.area-tenacita { fill: color-mix(in srgb, var(--famiglia) 14%, transparent); stroke: none; }
+.cerniera-linea { fill: none; stroke: var(--fuso); stroke-width: 3; }
+.coperchio-anim { transform-box: view-box; transform-origin: 362px 194px; animation: apri-chiudi 4s ease-in-out infinite; }
+@keyframes apri-chiudi { 0%, 15% { transform: rotate(0deg); } 45%, 60% { transform: rotate(105deg); } 90%, 100% { transform: rotate(0deg); } }
+.in-pausa .coperchio-anim { animation-play-state: paused; }
+.dati-grafico { margin-top: .6rem; font-size: .92rem; }
+.dati-grafico summary { cursor: pointer; font-weight: 600; }
+.tabella-dodici th, .tabella-dodici td { width: auto; font-size: .88rem; }
+.tabella-dodici td { text-align: right; }
+.griglia-card .card h3 { color: var(--famiglia); }
+.per-progetto { border-top: 1px dashed var(--bordo); padding-top: .4rem; }
+.controlli select { font: inherit; padding: .4rem .6rem; border-radius: 8px; border: 1px solid var(--testo-2); min-height: 44px; margin-left: .5rem; }
+.indice-cat li a { font-weight: 600; }
+@media (max-width: 600px) { dl.nomi { grid-template-columns: 1fr; } dl.nomi dd { margin-bottom: .4rem; } }
+@media (prefers-reduced-motion: reduce) { .coperchio-anim { animation: none; } }
+.schema g[hidden] { display: none; }
+
+.definizione { font-size: .88em; color: var(--testo-2); }
+.solo-ridotto { display: none; }
+.coperchio-aperto { fill: none; stroke: var(--finito); stroke-width: 2; stroke-dasharray: 6 4; }
+@media (prefers-reduced-motion: reduce) { .solo-ridotto { display: inline; } .cerniera .btn-anim { display: none; } }
+/* schede-collegamento di home e sezioni */
+.indice-link li p { margin: .35rem 0 0; font-size: .95rem; color: var(--testo); }
+.indice-link li a { font-size: 1.05rem; }
+
+/* ---- Pagine di servizio: glossario e bibliografia ---- */
+.glossario { margin: 0; }
+.glossario > div { padding: .6rem 0; border-bottom: 1px solid var(--bordo); }
+.glossario > div[hidden] { display: none; }
+.glossario dt { font-weight: 700; }
+.glossario dd { margin: .2rem 0 0; }
+.glossario-dove { display: block; font-size: .9rem; color: var(--testo-2); }
+.bibliografia { list-style: none; padding: 0; }
+.bibliografia > li { border-left: 4px solid var(--accento); padding: .2rem 0 .2rem 1rem; margin: 0 0 1.5rem; }
+.bibliografia .apa { font-size: 1.05rem; padding-left: 2em; text-indent: -2em; }
+/* ---- Schemi statici: forze, travi, momenti ---- */
+.schema .forza { stroke: var(--dc); stroke-width: 3; fill: none; }
+.schema .forza-punta { fill: var(--dc); }
+.schema .trave { fill: color-mix(in srgb, var(--famiglia) 22%, white); stroke: var(--testo); stroke-width: 1.5; }
+.schema .trave-ombra { fill: none; stroke: var(--testo-2); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.schema .appoggio { fill: var(--testo-2); }
+.schema .asse-neutro { fill: none; stroke: var(--testo); stroke-width: 1.2; stroke-dasharray: 8 5; }
+.schema .zona-tesa { fill: color-mix(in srgb, var(--dc) 20%, transparent); }
+.schema .zona-compressa { fill: color-mix(in srgb, var(--famiglia) 40%, transparent); }
+.schema .quota { fill: none; stroke: var(--testo-2); stroke-width: 1; }
+/* schemi del gruppo 3: espansi, piezoelettrico, PVA */
+.schema .cella-chiusa { fill: color-mix(in srgb, var(--famiglia) 18%, white); stroke: var(--testo); stroke-width: 2.5; }
+.schema .spigolo { stroke: var(--testo); stroke-width: 3; stroke-linecap: round; }
+.schema .vertice { fill: var(--testo); }
+.schema .filo { fill: none; stroke: var(--testo); stroke-width: 2; }
+.schema .lampada { fill: #f3d36b; stroke: var(--testo); stroke-width: 2; }
+.schema .pila { stroke: var(--testo); stroke-width: 4; }
+.schema .acqua { fill: color-mix(in srgb, var(--famiglia) 10%, white); stroke: color-mix(in srgb, var(--famiglia) 40%, white); }
+.schema .fibra { fill: none; stroke: var(--famiglia); stroke-width: 5; stroke-linecap: round; }
+.schema .goccia { fill: color-mix(in srgb, var(--famiglia) 45%, white); }
+.nota-gemello { font-size: .8rem; color: var(--testo-2); }

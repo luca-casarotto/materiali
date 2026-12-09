@@ -1,0 +1,280 @@
+{
+ "tipo": "scheda",
+ "slug": "oro",
+ "nome": "Oro",
+ "sigla": "Au",
+ "nomeOriginale": "Gold (Au)",
+ "sintesi": "Il metallo del valore e del lusso: malleabilissimo, inalterabile e simbolo di status, ma raro e costoso {{c:lefteri:160}}.",
+ "inBreve": [
+  "È uno dei materiali più importanti della storia, per la cultura come per l’economia. Insieme a {{l:rame|rame}}, {{l:argento|argento}}, piombo, {{l:stagno|stagno}}, ferro e mercurio ha formato da solo, per 7700 anni, la famiglia dei metalli conosciuti; ed è l’unico di loro chimicamente stabile: tutti gli altri reagiscono con l’ossigeno e con altri elementi e si corrodono {{c:lefteri:160}}.",
+  "Non è mai stato un materiale da designer industriale. I gioiellieri lo usano di continuo, ma fuori dalla gioielleria l’oro rischia di sembrare kitsch, voluto o eccessivo. Come metro di valore e simbolo di status non è stato sostituito da materiali più recenti, come {{l:fibra-carbonio|fibra di carbonio}} e {{l:titanio|titanio}}: ne basta pochissimo perché un prodotto sembri di lusso {{c:lefteri:160}}.",
+  "È l’unico metallo che negli ambienti naturali non si ossida, perché la sua trasformazione in ossido non è spontanea {{c:delcurto:163}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La purezza dell’oro si misura in {{t:carati|parti d’oro su 24: l’oro a 24 carati è puro, quello a 18 carati contiene 18 parti d’oro su 24, cioè il 75%}}: 24 carati indicano l’oro puro, 18 carati un metallo con 18 parti d’oro su 24, cioè al 75% {{c:lefteri:160}}.",
+   "È estremamente malleabile e si può battere in fogli così sottili da lasciar passare la luce: con 28 grammi d’oro si copre una superficie di 16 m². È una delle ragioni per cui da millenni lo si lavora e lo si applica nei gioielli {{c:lefteri:160}}.",
+   "È anche molto pesante: con 19,3 kg/dm³ ha una densità molto più alta di metalli ritenuti pesanti come il piombo e il mercurio, e più alta anche dell’uranio impoverito {{c:delcurto:30}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa l’oro",
+   "unita": "kg/dm³",
+   "didascalia": "Densità dell’oro e di altri metalli: l’oro supera anche quelli considerati pesanti come piombo e mercurio {{c:delcurto:30}}.",
+   "voci": [
+    {
+     "nome": "Oro",
+     "valore": {
+      "v": "19,3",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Uranio impoverito",
+     "valore": {
+      "v": "18,9",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    },
+    {
+     "nome": "Mercurio",
+     "valore": {
+      "v": "13,5",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    },
+    {
+     "nome": "Piombo",
+     "valore": {
+      "v": "11,3",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "7,8",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "2,7",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "1,8",
+      "u": "kg/dm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 30
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "denso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 160
+    }
+   },
+   "delcurto": {
+    "v": "19,3",
+    "u": "kg/dm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 30
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "estremamente malleabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 160
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "elevata",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 161
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste alla corrosione e non si ossida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "160-161"
+    }
+   },
+   "delcurto": {
+    "v": "l’unico metallo che non si ossida negli ambienti naturali",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 163
+    }
+   },
+   "perIlProgetto": "Non formando prodotti di corrosione, nei contatti elettrici evita le distorsioni dei segnali {{c:delcurto:163}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida fino a una buona finitura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 161
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "33245",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 161
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Rarità e costo ne limitano l’uso {{c:lefteri:160}}."
+  }
+ ],
+ "pro": [
+  "È estremamente malleabile {{c:lefteri:160}}.",
+  "Conduce molto bene il calore e l’elettricità {{c:lefteri:160}}.",
+  "È biocompatibile {{c:lefteri:160}}.",
+  "Non si corrode {{c:lefteri:160}} {{c:delcurto:163}}.",
+  "È riciclabile {{c:lefteri:160}}."
+ ],
+ "contro": [
+  "Rarità e costo ne limitano l’uso {{c:lefteri:160}}.",
+  "La sua estrazione pone problemi ambientali ed etici {{c:lefteri:160}}."
+ ],
+ "applicazioni": [
+  "Oltre che nei gioielli e nelle decorazioni si usa in lega per i restauri dentali, nei contatti e connettori placcati dell’elettronica, dove argento e rame si anneriscono troppo, nei dispositivi biomedicali e nelle nanotecnologie, e come rivestimento dei vetri per ridurre il passaggio del calore {{c:lefteri:161}}.",
+  "Da sempre è usato per oggetti carichi di significati simbolici; oggi anche nell’industria, per i contatti elettrici delle apparecchiature elettroniche più sofisticate {{c:delcurto:163}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "fusione"
+   },
+   {
+    "nome": "doratura"
+   },
+   {
+    "nome": "elettrodeposizione",
+    "gemello": "galvanostegia"
+   },
+   {
+    "nome": "battitura in foglia"
+   },
+   {
+    "nome": "filatura in fili"
+   }
+  ],
+  "fonte": "{{c:lefteri:160}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il primo produttore è la Cina, seguita da Australia e Stati Uniti; altri grandi produttori sono Indonesia, Perù, Russia e Ghana {{c:lefteri:161}}. Secondo una stima del World Gold Council della fine del 1999, tutto l’oro mai estratto formerebbe un cubo di 19,35 m di lato {{c:lefteri:160}}.",
+  "**Costo.** 43.401 €/kg {{c:lefteri:161}}.",
+  "**Sostenibilità.** Oltre alla rarità, i problemi stanno nell’estrazione, spesso in paesi in via di sviluppo: condizioni di lavoro, rifiuti tossici, miniere in aree protette, scarti abbandonati. Per separare l’oro dal minerale si usa anche il mercurio, molto tossico. In compenso 28 grammi d’oro bastano a rivestire 92 m² di vetro, che respinge il sole e riduce i costi di raffrescamento degli edifici {{c:lefteri:160}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli preziosi; è il più nobile dei metalli {{c:delcurto:163}}."
+}

@@ -1,0 +1,185 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "metal-ferrous",
+ "titolo": "Metalli ferrosi",
+ "originale": "Mined — Metal: Ferrous",
+ "descrizione": "Ferro, acciaio, acciaio inossidabile e molibdeno: costo e caratteristiche.",
+ "sintesi": "Il ferro e le sue leghe, insieme al molibdeno. Dell’acciaio si producono circa 700 milioni di tonnellate l’anno, settanta volte il rame {{c:lefteri:194-201}} {{c:delcurto:130}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Il ferro non si usa quasi mai puro ma in lega con il carbonio e altri elementi. Sotto il 2,06% di carbonio la lega è un {{l:acciaio|acciaio}}, sopra è una ghisa {{c:delcurto:121}}. La densità degli acciai è vicina a quella del ferro, 7,87 g/cm³ {{c:delcurto:121}}.",
+    "L’acciaio è tenace, economico, pesante, si corrode e si ricicla {{c:lefteri:201}}. L’{{l:acciaio-inox|acciaio inossidabile}} non si corrode, si lucida a specchio, resiste alle alte temperature ma costa di più {{c:lefteri:199}}. Il ferro è il meno costoso dei metalli {{c:lefteri:195}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le quattro schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:194-201}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto costano",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg; dove la fonte dà un intervallo la barra arriva al valore più alto. Per il ferro non c’è un prezzo numerico {{c:lefteri:194-201}}.",
+   "voci": [
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "Molibdeno",
+     "valore": {
+      "v": "57–76",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 197
+      }
+     }
+    },
+    {
+     "nome": "Acciaio inossidabile",
+     "valore": {
+      "v": "3,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 199
+      }
+     }
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "0,40–0,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 201
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Acciai e ghise",
+   "paragrafi": [
+    "Gli acciai da costruzione sono circa l’80% di tutto l’acciaio prodotto {{c:delcurto:123}}. Per gli acciai di qualità più resistenti, come il Cor-Ten che resiste alla corrosione atmosferica, il limite elastico tipico è di 450 MPa {{c:delcurto:124}}.",
+    "Gli acciai inossidabili sono solo il 2% della produzione di acciaio, ma tra i più importanti: con almeno il 12% di {{l:cromo|cromo}} resistono alla corrosione e si usano nell’industria chimica, alimentare e farmaceutica, nell’arredamento e nei casalinghi {{c:delcurto:124}}. Gli austenitici sono oltre il 60% degli inossidabili; il più tipico è l’AISI 304, detto 18/8 o 18/10, e l’aggiunta del 2–3% di {{l:molibdeno|molibdeno}} dà l’AISI 316, più resistente alla corrosione localizzata {{c:delcurto:126}}.",
+    "Le ghise sono fragili ma resistono molto a compressione, a volte più degli acciai: si usano per alberi di trasmissione e ingranaggi {{c:delcurto:130}}."
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Il ferro a confronto con gli altri metalli",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 121
+   },
+   "intro": [
+    "Le proprietà fisiche e le caratteristiche meccaniche indicative dei sei metalli principali, nel metallo commercialmente puro o in lega commerciale {{c:delcurto:121}}."
+   ],
+   "colonne": [
+    "Proprietà",
+    "Ferro",
+    "Rame",
+    "Alluminio",
+    "Titanio",
+    "Magnesio",
+    "Zinco"
+   ],
+   "righe": [
+    [
+     "Densità (g/cm³)",
+     "7,9",
+     "8,9",
+     "2,7",
+     "4,5",
+     "1,7",
+     "7,1"
+    ],
+    [
+     "Temperatura di fusione (°C)",
+     "1536",
+     "1083",
+     "660",
+     "1668",
+     "650",
+     "420"
+    ],
+    [
+     "Resistività a 20 °C (µΩ·cm)",
+     "10,1",
+     "1,7",
+     "2,7",
+     "54",
+     "160",
+     "6,60"
+    ],
+    [
+     "Conducibilità termica (W/m K)",
+     "78,2",
+     "397",
+     "238",
+     "21,6",
+     "7,8",
+     "–"
+    ],
+    [
+     "Dilatazione termica 20–100 °C (10⁻⁶/K)",
+     "12,1",
+     "17,0",
+     "23,5",
+     "8,9",
+     "23",
+     "31"
+    ],
+    [
+     "Modulo elastico E (GPa)",
+     "200",
+     "125",
+     "74",
+     "105",
+     "45",
+     "–"
+    ],
+    [
+     "Sforzo di rottura (MPa)",
+     "400",
+     "235",
+     "260",
+     "275",
+     "152",
+     "160"
+    ],
+    [
+     "Limite elastico (MPa)",
+     "200",
+     "100",
+     "150",
+     "205",
+     "110",
+     "50"
+    ],
+    [
+     "Sforzo di rottura massimo delle leghe (MPa)",
+     "1800",
+     "550",
+     "550",
+     "1500",
+     "379",
+     "330"
+    ]
+   ]
+  }
+ ]
+}

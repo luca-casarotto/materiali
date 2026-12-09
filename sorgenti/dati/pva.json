@@ -1,0 +1,298 @@
+{
+ "tipo": "scheda",
+ "slug": "pva",
+ "nome": "Alcol polivinilico",
+ "sigla": "PVA",
+ "nomeOriginale": "PVA (Polyvinyl Alcohol)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La plastica della colla vinilica bianca: solubile in acqua e biodegradabile, si usa per adesivi, rivestimenti, film e filati che si sciolgono {{c:lefteri:154-155}}.",
+ "inBreve": [
+  "Quasi tutti l’abbiamo incontrato come colla vinilica bianca per il legno. Oltre che come adesivo si usa ancora in forma liquida per rivestire carte e tessuti e per rifinire il cuoio; per oggetti tridimensionali l’uso è limitato, proprio perché si scioglie in acqua {{c:lefteri:154}}.",
+  "Uno degli usi più interessanti è il filato solubile in acqua. Lo scioglimento si può impostare a una temperatura qualsiasi tra 30 e 95 °C; prima di sciogliersi le fibre si accorciano del 50% {{c:lefteri:154}}.",
+  "Questa proprietà serve nel tessile, dove la fibra si aggiunge ai tessuti quando serve una forza di trazione, per esempio in filtri e bende mediche; si usa anche come materiale «a perdere» nella produzione di capi d’abbigliamento {{c:lefteri:154}}."
+ ],
+ "schemi": [
+  {
+   "id": "fibraPVA",
+   "titolo": "Una fibra di PVA in acqua",
+   "didascalia": "Nell’acqua alla temperatura scelta, tra 30 e 95 °C, la fibra si accorcia del 50% e poi si scioglie {{c:lefteri:154}}."
+  },
+  {
+   "id": "confronto",
+   "titolo": "Il PVA tra le plastiche di largo consumo: costo",
+   "unita": "€/kg",
+   "didascalia": "Prezzi al kg delle plastiche di largo consumo per cui la fonte dà un numero {{c:lefteri:143-157}}. Per i poliuretani il prezzo è quello del TPU {{c:lefteri:153}}.",
+   "voci": [
+    {
+     "nome": "EPS",
+     "valore": {
+      "v": "1,30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 143
+      }
+     }
+    },
+    {
+     "nome": "PET",
+     "valore": {
+      "v": "1,30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 147
+      }
+     }
+    },
+    {
+     "nome": "PMMA",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 149
+      }
+     }
+    },
+    {
+     "nome": "PP",
+     "valore": {
+      "v": "1,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 151
+      }
+     }
+    },
+    {
+     "nome": "PUR (TPU)",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 153
+      }
+     }
+    },
+    {
+     "nome": "PVA",
+     "valore": {
+      "v": "0,75",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 155
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "PVC",
+     "valore": {
+      "v": "0,65",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 157
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "elevata resistenza a trazione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "154-155"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "biodegradabile e solubile in acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 154
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Si scioglie: va escluso per oggetti a contatto con l’acqua, ma è perfetto per capsule e film che devono sparire {{c:lefteri:154-155}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "polarizza la luce",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "154-155"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "0,75",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 155
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "si scioglie in acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 154
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È biodegradabile e solubile in acqua {{c:lefteri:154}}.",
+  "Ha un’elevata resistenza a trazione {{c:lefteri:154-155}}.",
+  "Polarizza la luce {{c:lefteri:154-155}}.",
+  "Lascia poche ceneri {{c:lefteri:155}}."
+ ],
+ "contro": [
+  "In forma stampabile è poco disponibile rispetto ad altre plastiche {{c:lefteri:154-155}}."
+ ],
+ "applicazioni": [
+  "Oltre ad adesivi e filati, dalla solubilità in acqua nascono film per imballaggio. Nella pesca l’esca si mette in sacchetti di PVA che si sciolgono in acqua; lo stesso principio vale per le capsule di detersivo liquido per lavatrice {{c:lefteri:155}}.",
+  "La struttura cristallina del PVA polarizza la luce: per questo si usa nei filtri di luce, come i polarizzatori dicroici {{c:lefteri:155}}. Tra i nomi commerciali ci sono Solvron®, Mowiol®, Poval® e Mowiflex® {{c:lefteri:155}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione di film in bolla e in piano"
+   },
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   }
+  ],
+  "fonte": "{{c:lefteri:154}}"
+ },
+ "provenienza": [
+  "**Provenienza.** In forma stampabile è poco disponibile rispetto a molte altre plastiche {{c:lefteri:155}}.",
+  "**Costo.** 0,98 €/kg {{c:lefteri:155}}.",
+  "**Sostenibilità.** I vantaggi ambientali sono chiari: è biodegradabile e solubile in acqua {{c:lefteri:154}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Polimeri di largo consumo {{c:lefteri:154}}."
+}

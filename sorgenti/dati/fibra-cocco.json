@@ -1,0 +1,212 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il nome latino nel Lefteri è stampato «Cocod nucifera» (p. 50): è un refuso per Cocos nucifera. Il Del Curto non nomina la fibra di cocco: la sua colonna è n.d."
+ ],
+ "slug": "fibra-cocco",
+ "nome": "Fibra di cocco",
+ "sigla": "",
+ "nomeOriginale": "Coconut Fibres (Cocos nucifera)",
+ "sintesi": "La fibra arruffata che protegge il cocco quando cade: tenace, elastica, traspirante e compostabile, per imbottiture e imballaggi {{c:lefteri:50}} {{c:lefteri:51}}.",
+ "inBreve": [
+  "In una vecchia poltrona con le cuciture aperte si vede spesso un’imbottitura bruna, ruvida e fibrosa: può essere {{l:crine|crine}} gommato o fibra di cocco. Come il {{l:bambu|bambù}}, il cocco sta diventando uno dei simboli dei materiali “verdi”; ma a differenza di altri materiali vegetali, a innovare non è il tronco, è il frutto {{c:lefteri:50}}.",
+  "Aprendo un cocco fresco si vede quanto è protetto il seme: dalla buccia dura allo strato arruffato di fibra, che fa da paraurti primitivo perché il guscio non si rompa cadendo dall’albero. Grazie a questo frutto la palma ha fama di albero tra i più produttivi al mondo {{c:lefteri:50}}.",
+  "Il guscio duro è servito per piccole piastrelle da pavimento resistenti all’usura. Più nota è la fibra, ruvida, rigida ed elastica, che secca si usa per ogni tipo di imbottitura; secondo un fornitore, anche per imballaggi di uova, profumi e regali di lusso {{c:lefteri:50}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È compostabile; la struttura aperta la rende traspirante e fonoisolante. È resistente, molto tenace, relativamente rigida e buona a trazione; è impermeabile, anche se le fibre si gonfiano in acqua {{c:lefteri:51}}.",
+   "Per sfruttarle al meglio le fibre si lavano, si asciugano, si arricciano con una filatura e si fissano al vapore. Poi si possono agugliare, per legarle tra loro, o unire al {{l:lattice|lattice}} in fogli di vari spessori, che si formano in 3D sotto pressa o si fustellano {{c:lefteri:50}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla fibra al foglio",
+   "didascalia": "Le fasi con cui la fibra di cocco diventa un materiale da imbottitura o da imballaggio {{c:lefteri:50}}.",
+   "passi": [
+    {
+     "titolo": "Lavaggio e asciugatura"
+    },
+    {
+     "titolo": "Arricciatura",
+     "testo": "con un processo di filatura"
+    },
+    {
+     "titolo": "Fissaggio a vapore"
+    },
+    {
+     "titolo": "Agugliatura o lattice",
+     "testo": "le fibre si legano; con il lattice, fogli"
+    },
+    {
+     "titolo": "Formatura",
+     "testo": "pressatura in 3D o fustellatura"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "relativamente rigida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 51
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buona, soprattutto a trazione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 51
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "elastica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 50
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "molto tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 51
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "infiammabile: per alcuni usi va trattata con ritardanti di fiamma",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 50
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "impermeabile; le fibre si gonfiano in acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 51
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bruna, ruvida e arruffata",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 50
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "scarto dell’industria dell’olio di cocco; prezzo variabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 51
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Lascia passare l’aria e isola dal rumore {{c:lefteri:50}}.",
+  "È resistente e tenace {{c:lefteri:50}}.",
+  "È molto sostenibile e compostabile {{c:lefteri:50}}."
+ ],
+ "contro": [
+  "È infiammabile: per alcuni usi va trattata con un ritardante di fiamma {{c:lefteri:50}}."
+ ],
+ "applicazioni": [
+  "L’imbottitura che la fibra dà al cocco si trasferisce, per biomimesi, a scarpe, materassi e imbottiti. Spesso è ricoperta di lattice naturale, che aggiunge elasticità, per suole e cuscini. Serve anche per imballaggi, corde e spugne abrasive, si lavora per alimenti e olio e fa da rinforzo naturale nel calcestruzzo, da isolante, da zerbino e da spazzola. Poiché in acqua si gonfia, nelle barche chiude gli spazi tra le tavole {{c:lefteri:51}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "agugliatura"
+   },
+   {
+    "nome": "pressatura in forme 3D",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "fustellatura",
+    "gemello": "fustellatura"
+   },
+   {
+    "nome": "imbottitura",
+    "gemello": "imbottitura"
+   }
+  ],
+  "fonte": "{{c:lefteri:50}} {{c:lefteri:51}}"
+ },
+ "provenienza": [
+  "**Provenienza.** India e Sri Lanka sono i maggiori coltivatori ed esportatori di cocco {{c:lefteri:51}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Essendo uno scarto agricolo dell’industria dell’olio di cocco è facile da trovare e può sostituire materiali da costruzione più cari, ma il prezzo varia con l’uso {{c:lefteri:51}}.",
+  "**Sostenibilità.** A differenza di molti alberi da frutto, la palma porta frutti a diversi gradi di maturazione e ne dà da 50 a 100 all’anno {{c:lefteri:50}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

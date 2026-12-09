@@ -1,0 +1,323 @@
+{
+ "tipo": "scheda",
+ "slug": "ottone-bronzo",
+ "nome": "Ottone e bronzo",
+ "sigla": "",
+ "nomeOriginale": "Brass & Bronze",
+ "sintesi": "Le leghe di rame più note: si colano benissimo anche in forme complesse, resistono alla corrosione e costano meno del rame, ma possono sembrare antiquate {{c:lefteri:166-167}}.",
+ "inBreve": [
+  "L’ottone sembra fermo nel tempo: non fa pensare all’estetica moderna, ma a epoche antiche, con il suo colore caldo da zucchero di canna. Le sue qualità acustiche ne hanno fatto il materiale di molti strumenti musicali, dalle campane alle trombe, e come l’{{l:argento|argento}} si ossida e va lucidato, un piccolo rito legato al suo uso {{c:lefteri:166}}.",
+  "Rispetto al {{l:rame|rame}} puro le sue leghe sono più resistenti, si colano meglio, si lavorano meglio alle macchine utensili e resistono meglio alla corrosione, soprattutto in acqua di mare {{c:delcurto:131}}.",
+  "Non sono materiali unici ma vaste famiglie, ciascuna con proprietà diverse {{c:lefteri:166}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La definizione non è la stessa nelle due fonti. Per una l’ottone semplice contiene circa il 65% di rame e non più del 40% di {{l:zinco|zinco}}, e il termine bronzo indica in genere le leghe di rame in cui l’elemento principale aggiunto è lo {{l:stagno|stagno}} o lo zinco {{cv:lefteri:166}}. Per l’altra gli ottoni sono leghe rame-zinco e i bronzi leghe rame-stagno, con stagno di norma fino al 12% e a volte fino al 25% {{cv:delcurto:131-132}}.",
+   "Negli ottoni la resistenza e la duttilità crescono aggiungendo zinco fino al 30% circa; oltre, la resistenza continua a crescere fino al 45% di zinco ma la duttilità cala in fretta {{c:delcurto:131}}. Gli ottoni rossi, con il 5–20% di zinco, sono i più lavorabili alle macchine e i più resistenti alla corrosione, con colori dal rosa al dorato; i gialli, con il 30–35%, uniscono resistenza e ottima duttilità e sopportano forti deformazioni a freddo; quelli con il 35–40% hanno le migliori caratteristiche meccaniche ma si lavorano male a freddo {{c:delcurto:132}}.",
+   "Lo stagno aumenta la durezza e la resistenza all’usura del rame molto più dello zinco {{c:delcurto:132}}: il bronzo delle statue ne contiene circa il 10%, la metà di quello usato per pezzi tecnici più tenaci come le pale delle turbine {{c:lefteri:166}}. Aggiungendo {{l:nichel|nichel}} agli ottoni si ottengono i {{t:metalli bianchi|leghe di rame, zinco e nichel di colore simile all’argento, come alpacche e packfong}}, bianchi come l’argento e molto più resistenti degli ottoni {{c:delcurto:133}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Limite elastico del rame e delle sue leghe",
+   "unita": "MPa",
+   "didascalia": "Limite elastico del rame puro {{c:delcurto:130}}, degli ottoni {{c:delcurto:132}} e dei bronzi {{c:delcurto:133}}, allo stato ricotto e incrudito. Dove la fonte dà un intervallo o un valore massimo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Rame puro",
+     "valore": {
+      "v": "76",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 130
+      }
+     }
+    },
+    {
+     "nome": "Rame incrudito",
+     "valore": {
+      "v": "365",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 130
+      }
+     }
+    },
+    {
+     "nome": "Ottoni",
+     "valore": {
+      "v": "75–180",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 132
+      }
+     },
+     "evidenzia": true,
+     "numero": 180
+    },
+    {
+     "nome": "Ottoni incruditi",
+     "valore": {
+      "v": "fino a 450",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 132
+      }
+     },
+     "evidenzia": true,
+     "numero": 450
+    },
+    {
+     "nome": "Bronzi ricotti",
+     "valore": {
+      "v": "75–200",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 133
+      }
+     },
+     "evidenzia": true,
+     "numero": 200
+    },
+    {
+     "nome": "Bronzi incruditi",
+     "valore": {
+      "v": "600",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 133
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buona resistenza e duttilità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 167
+    }
+   },
+   "delcurto": {
+    "v": "75–200",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "132-133"
+    },
+    "nota": "limite elastico: 75–180 negli ottoni, 75–200 nei bronzi ricotti; incruditi fino a 450 e 600"
+   },
+   "perIlProgetto": "Il {{t:incrudimento|aumento di resistenza e durezza di un metallo ottenuto deformandolo plasticamente a freddo}} può più che raddoppiare il limite elastico {{c:delcurto:132-133}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "duttile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 166
+    }
+   },
+   "delcurto": {
+    "v": "negli ottoni cresce con lo zinco fino al 30% circa, poi cala in fretta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 131
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 167
+    }
+   },
+   "delcurto": {
+    "v": "i bronzi resistono molto alla corrosione, anche in acqua di mare",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 132
+    }
+   },
+   "perIlProgetto": "Per conservare l’aspetto metallico gli ottoni vanno lucidati spesso; i colori che il bronzo prende corrodendosi sono invece spesso apprezzati {{c:delcurto:163}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "colore caldo, da zucchero di canna",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 166
+    }
+   },
+   "delcurto": {
+    "v": "ottoni dal rosa al dorato; metalli bianchi simili all’argento",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "132-133"
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,50",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 167
+    },
+    "nota": "meno del rame"
+   },
+   "delcurto": {
+    "v": "gli ottoni rossi, con più rame, costano più di quelli ricchi di zinco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 132
+    }
+   }
+  }
+ ],
+ "pro": [
+  "Si cola molto bene {{c:lefteri:166}} {{c:delcurto:131}}.",
+  "Si adatta a molti processi produttivi {{c:lefteri:166}}.",
+  "Resiste alle radiazioni nucleari {{c:lefteri:166-167}}.",
+  "È resistente e duttile {{c:lefteri:166}}.",
+  "Costa meno del rame e si lavora bene alle macchine utensili {{c:lefteri:167}}.",
+  "È antimicrobico e conduce molto bene l’elettricità {{c:lefteri:167}}.",
+  "È riciclabile {{c:lefteri:166}}."
+ ],
+ "contro": [
+  "Può avere un’aria antiquata {{c:lefteri:166}}.",
+  "Per via dello zinco la saldatura può essere difficile {{c:lefteri:166}}.",
+  "Gli ottoni più ricchi di zinco si lavorano male a freddo {{c:delcurto:132}}."
+ ],
+ "applicazioni": [
+  "Le leghe di ottone si usano per spine elettriche, attacchi delle lampadine, strumenti medici, pressacavi, cuscinetti, ruote dentate, raccordi domestici e idraulici, parti di aerei, treni e auto. Un uso tipico sono le viti per legno, che sfruttano la resistenza alla corrosione; come il rame, si usa dove servono proprietà antimicrobiche, soprattutto negli ospedali {{c:lefteri:167}}.",
+  "Ogni tipo di ottone ha i suoi usi: monete e medaglie, ferramenta marina, conduttori elettrici, strumenti musicali, radiatori, impieghi navali, corrimani {{c:delcurto:132}}. I bronzi si usano per monete e guarnizioni, ingranaggi e cuscinetti, getti resistenti all’usura, statue e campane {{c:delcurto:133}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "fusione in sabbia",
+    "gemello": "fusione-sabbia"
+   },
+   {
+    "nome": "pressofusione",
+    "gemello": "pressofusione"
+   },
+   {
+    "nome": "forgiatura",
+    "gemello": "forgiatura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "elettroformatura",
+    "gemello": "elettroformatura"
+   },
+   {
+    "nome": "tranciatura",
+    "gemello": "punzonatura-tranciatura"
+   },
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   },
+   {
+    "nome": "lavorazione alle macchine utensili",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "tornitura in lastra",
+    "gemello": "tornitura-lastra"
+   },
+   {
+    "nome": "brasatura",
+    "gemello": "brasatura"
+   },
+   {
+    "nome": "saldatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:166}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Ottone e bronzo sono fatti soprattutto di rame, e il Cile è una delle fonti principali {{c:lefteri:167}}.",
+  "**Costo.** 3,26 €/kg, meno del rame {{c:lefteri:167}}.",
+  "**Sostenibilità.** L’ottone si produce spesso da rottami riciclati: nel Regno Unito i produttori usano quasi il 100% di rottame d’ottone. Il rame, suo ingrediente principale, si produce in circa 16 milioni di tonnellate l’anno, con riserve sfruttabili di circa 690 milioni {{c:lefteri:166}}."
+ ],
+ "conflitti": [
+  "definizione di bronzo: lega di rame con stagno o zinco come elemento principale (lefteri p. 166) | lega rame-stagno, mentre le leghe rame-zinco sono ottoni (delcurto p. 131-132)"
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 166) dà per lo zinco una produzione di «around 12,000 tonnes per year» con riserve di 250.000 tonnelate: cifre che non sono state riportate (vedi la scheda dello zinco).",
+  "L’OCR del Del Curto a p. 133 legge «1 600 MPa» per il bronzo incrudito: sull’immagine della pagina si legge «600 MPa», il valore usato."
+ ],
+ "famiglia": "Leghe di rame {{c:delcurto:131}}."
+}

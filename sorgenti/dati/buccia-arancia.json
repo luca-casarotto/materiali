@@ -1,0 +1,212 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri stima che, se un terzo dei 19 milioni di tonnellate di arance brasiliane va all’industria, gli scarti sono «95,000,000,000 tonnes» (p. 88): il numero è impossibile, perché supera la produzione stessa. Non è riportato.",
+  "Il Del Curto non parla di buccia d’arancia: la sua colonna è n.d."
+ ],
+ "slug": "buccia-arancia",
+ "nome": "Buccia d’arancia",
+ "sigla": "",
+ "nomeOriginale": "Orange Peel",
+ "sintesi": "Un materiale rigido e stampabile ricavato dagli scarti dei succhi d’arancia, legato solo con la pectina della buccia: si propone al posto dell’MDF {{c:lefteri:88}} {{c:lefteri:89}}.",
+ "inBreve": [
+  "Questo sottoprodotto dell’industria dei succhi è un materiale rinnovabile e compostabile. Come mostrano tanti casi, i designer trasformano scarti insoliti e biomateriali in nuove forme producibili, con nuove “ricette” fatte di ingredienti naturali: dopo BioCouture di Suzanne Lee, un altro esempio è APeel di Alkesh Parmar {{c:lefteri:88}}.",
+  "Parmar ha trasformato buccia, albedo e semi scartati dai succhi d’arancia in un materiale rigido e stampabile. Secondo la FAO il Brasile è il primo produttore di arance al mondo, con circa 19 milioni di tonnellate nel 2011 {{c:lefteri:88}}.",
+  "APeel usa solo leganti naturali e organici, senza resine né leganti sintetici, ed è pensato per consumare il meno possibile di acqua ed energia con metodi di produzione economici. Duro o flessibile secondo la ricetta, usa la buccia essiccata in particelle, che danno la texture grossa, e come legante la pectina della buccia. E sì, profuma di agrumi, ma solo se lo si strofina {{c:lefteri:88}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È molto resistente e denso, conduce bene il calore, assorbe bene il suono, neutralizza gli odori, è compostabile e resta impermeabile per periodi limitati {{c:lefteri:89}}.",
+   "Si stampa a compressione, si cola e si estrude; in lastre si taglia al laser e si lavora con le normali macchine per il legno. Parmar studia anche la stampa 3D rapida {{c:lefteri:88}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dallo scarto al materiale",
+   "didascalia": "Come gli scarti dei succhi d’arancia diventano APeel, e come si lavorano {{c:lefteri:88}}.",
+   "passi": [
+    {
+     "titolo": "Scarti dei succhi",
+     "testo": "buccia, albedo e semi"
+    },
+    {
+     "titolo": "Buccia essiccata",
+     "testo": "particelle che danno la texture"
+    },
+    {
+     "titolo": "Legante: la pectina",
+     "testo": "nessuna resina sintetica"
+    },
+    {
+     "titolo": "Formatura",
+     "testo": "compressione, colata o estrusione"
+    },
+    {
+     "titolo": "Lastre",
+     "testo": "taglio laser, macchine per il legno"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 89
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "duro o flessibile secondo la ricetta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 88
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 89
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buon conduttore di calore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 89
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "impermeabile per periodi limitati; compostabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 89
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "texture grossa; profumo di agrumi se strofinato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 88
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "può costare meno dei materiali tipo cartone, simile all’MDF",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 89
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si produce in molti modi {{c:lefteri:88}}.",
+  "Usa gli scarti dell’industria alimentare {{c:lefteri:88}}.",
+  "È sostenibile al 100% {{c:lefteri:88}}."
+ ],
+ "contro": [
+  "Le arance sono stagionali: garantire la fornitura tutto l’anno è difficile {{c:lefteri:88}}."
+ ],
+ "applicazioni": [
+  "Parmar lo propone al posto dell’MDF in edilizia e come materiale per prototipi. Altri usi: tacchi di scarpe al posto del poliuretano, solette che neutralizzano gli odori, confezioni per cosmetici, vasi, contenitori per uova e vassoi per la frutta {{c:lefteri:89}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "taglio laser delle lastre",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "lavorazione con macchine per il legno",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "stampa 3D (allo studio)",
+    "gemello": "prototipazione-rapida"
+   }
+  ],
+  "fonte": "{{c:lefteri:88}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Le arance crescono nei climi tropicali e subtropicali, e il Brasile è di gran lunga il primo produttore. APeel potrebbe diventare un materiale “locale” nei paesi caldi dove crescono le arance {{c:lefteri:89}}.",
+  "**Costo.** È difficile dare un prezzo preciso: rispetto ai materiali tipo cartone può costare meno, e come alternativa sostenibile all’MDF ha un costo paragonabile {{c:lefteri:89}}.",
+  "**Sostenibilità.** Secondo Parmar ci sono circa 15,6 milioni di tonnellate di scarti di agrumi l’anno da trasformare. Usare colture alimentari per i materiali è spesso criticato perché toglie cibo; APeel usa invece solo uno scarto che di solito non serve a nulla {{c:lefteri:88}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

@@ -1,0 +1,421 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "La Tab. 13.2 (p. 275) dà la massima temperatura d’impiego come Tg − 20 °C, ma per il PC scrive 135 °C, mentre 150 − 20 = 130 °C: è riportato il valore stampato.",
+  "La Tab. 13.2 dà al PC una resistenza ai raggi UV «buona» (p. 275), mentre il testo dice che tende a ingiallire (p. 273): la nota lo segnala.",
+  "La Tab. 15.3 del Del Curto (p. 321) dà 100–180 °C come massima temperatura di utilizzo dell’intero gruppo «PA, PP, PBT, PET, PC, POM», più bassa dei valori della Tab. 13.6 per alcuni di essi: in tabella si usano i valori del singolo polimero."
+ ],
+ "slug": "pc",
+ "nome": "Policarbonato",
+ "sigla": "PC",
+ "nomeOriginale": "PC (Polycarbonate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La plastica trasparente più tenace e diffusa: sostituisce il vetro in vetrate e bicchieri, regge alte temperature, ma ingiallisce al sole e si discute per il bisfenolo A {{c:lefteri:116}} {{c:delcurto:273}}.",
+ "inBreve": [
+  "Molti materiali sono molto trasparenti, ma se alla trasparenza si unisce la tenacità, la plastica più diffusa e adatta è il policarbonato. È la plastica che sostituisce il vetro in usi diversi come vetrate e bicchieri: nei locali pubblici, dove i reati commessi con vetri rotti sono un problema crescente, l’industria delle bevande lo usa da tempo al posto del vetro {{c:lefteri:116}}.",
+  "È uno dei termoplastici più tenaci, con ottima limpidezza e una certa resistenza ai graffi; ma chi ha messo questi bicchieri in lavastoviglie sa che presto diventano opachi. Si miscela facilmente con altre plastiche, come {{l:abs|ABS}} o {{l:pet|PET}}, per renderle più tenaci {{c:lefteri:116}}.",
+  "È sempre più associato al bisfenolo A (BPA), un estrogeno di sintesi e possibile interferente ormonale usato per aumentarne la durezza: può migrare dal materiale con l’uso, i graffi e le sollecitazioni, e questo potrebbe portare a ritirarlo dagli oggetti a contatto con i cibi, come i biberon {{c:lefteri:116}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È un polimero {{t:amorfo|con atomi o catene disposti senza un ordine regolare}}, vetroso a temperatura ambiente, con una Tg alta, 150 °C. È trasparente, resiste bene alla fiamma, ma tende a ingiallire ai raggi ultravioletti e resiste poco all’abrasione {{c:delcurto:273}}.",
+   "A temperatura ambiente snerva per scorrimento, quindi si comporta in modo tenace. La tenacità però cala anche molto in presenza di intagli, con spessori grandi, alle basse temperature e a contatto con sostanze come le benzine {{c:delcurto:274}}.",
+   "Si stampa a iniezione, si estrude, si soffia e si espande, con macchine standard. Si trova anche in lastre estruse per vetrate, piane o alveolari {{c:lefteri:116}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove si usa il policarbonato",
+   "unita": "%",
+   "didascalia": "Quota dei principali settori d’impiego del policarbonato {{c:delcurto:275}}.",
+   "voci": [
+    {
+     "nome": "Elettrico ed elettronico",
+     "valore": {
+      "v": "38",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Lastre",
+     "valore": {
+      "v": "20",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    },
+    {
+     "nome": "Altri",
+     "valore": {
+      "v": "14",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    },
+    {
+     "nome": "CD, CD-ROM e DVD",
+     "valore": {
+      "v": "12",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    },
+    {
+     "nome": "Auto",
+     "valore": {
+      "v": "10",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    },
+    {
+     "nome": "Medicale",
+     "valore": {
+      "v": "3",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    },
+    {
+     "nome": "Imballaggio",
+     "valore": {
+      "v": "3",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 275
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PC sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg {{c:delcurto:273}} e massima temperatura d’impiego della tabella dei polimeri amorfi, 135 °C {{c:delcurto:275}}; la tabella dei dodici materiali dà 120 °C {{c:delcurto:46}}. Il PC è amorfo e non ha una temperatura di fusione dei cristalli."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,2",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 273
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": [
+    {
+     "v": "2,3",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 275
+     },
+     "nota": "Tab. 13.2"
+    },
+    {
+     "v": "2,2",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36
+     },
+     "nota": "Tab. 3.4"
+    }
+   ]
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "discreta durezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 117
+    }
+   },
+   "delcurto": {
+    "v": "65",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "110",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "molto tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "116-117"
+    }
+   },
+   "delcurto": {
+    "v": "3,5",
+    "u": "MPa·√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "tenace a temperatura ambiente, meno con intagli, forti spessori e freddo"
+   },
+   "perIlProgetto": "Evitare intagli e spigoli vivi: è lì che la tenacità cala di più {{c:delcurto:274}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "alta temperatura d’esercizio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "116-117"
+    }
+   },
+   "delcurto": [
+    {
+     "v": "135",
+     "u": "°C",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 275
+     },
+     "nota": "Tab. 13.2"
+    },
+    {
+     "v": "120",
+     "u": "°C",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 46
+     },
+     "nota": "Tab. 3.6"
+    }
+   ]
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buon isolante",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 44
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "in lavastoviglie diventa presto opaco",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 116
+    }
+   },
+   "delcurto": {
+    "v": "sensibilità all’invecchiamento alta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "limpidezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "116-117"
+    }
+   },
+   "delcurto": {
+    "v": "trasmittanza 89%, torbidità < 3%, indice di rifrazione 1,58",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "273,275"
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,90",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 117
+    }
+   },
+   "delcurto": [
+    {
+     "v": "3,50",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": "273,275"
+     }
+    },
+    {
+     "v": "4,20",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 32
+     },
+     "nota": "Tab. 3.3"
+    }
+   ]
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "150",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 273
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "sensibile alle benzine",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "274,275"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    },
+    "nota": "ma tende a ingiallire ai raggi ultravioletti"
+   }
+  }
+ ],
+ "pro": [
+  "È molto versatile e si lavora facilmente {{c:lefteri:116}}.",
+  "È tenace e resistente {{c:lefteri:116}} {{c:delcurto:274}}.",
+  "È limpidissimo {{c:lefteri:116}} {{c:delcurto:273}}.",
+  "Resiste bene alla fiamma {{c:delcurto:273}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:116}}."
+ ],
+ "contro": [
+  "La lavorazione consuma molta energia {{c:lefteri:116}}.",
+  "Ci sono possibili problemi di biocompatibilità, per il bisfenolo A {{c:lefteri:116}}.",
+  "Ingiallisce ai raggi ultravioletti e resiste poco all’abrasione {{c:delcurto:273}}."
+ ],
+ "applicazioni": [
+  "Miscelato con l’ABS rende più resistenti agli urti i gusci dei cellulari; la limpidezza lo rende adatto a finestre infrangibili, la tenacità a visiere dei caschi e occhiali. È il materiale di CD e DVD e del guscio del primo iMac {{c:lefteri:117}}. L’immagine della fonte mostra il portariviste Front Page di Kartell {{c:lefteri:116}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione di lastre piane e alveolari"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "espansione"
+   }
+  ],
+  "fonte": "{{c:lefteri:116}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; un nome commerciale noto è Lexan® {{c:lefteri:117}}.",
+  "**Costo.** 3,79 €/kg {{c:lefteri:117}}. Circa 3,50 €/kg secondo il capitolo sui polimeri {{cv:delcurto:273}}, 4,20 €/kg secondo la tabella dei dodici materiali {{cv:delcurto:32}}.",
+  "**Sostenibilità.** Come tutti i termoplastici, se non è miscelato con fibre si può rifondere e riusare; si riconosce dal numero 7 nel simbolo del riciclo. Regge alte temperature d’esercizio, ma per lo stesso motivo la lavorazione richiede molto calore {{c:lefteri:116}}."
+ ],
+ "famiglia": "Polimeri amorfi {{c:delcurto:273}}."
+}

@@ -1,0 +1,246 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto nomina il pino solo come esempio di legno dolce (p. 227) e per la resina degli archi mongoli (p. 328): nessun valore, quindi la sua colonna è n.d."
+ ],
+ "slug": "pino",
+ "nome": "Pino silvestre",
+ "sigla": "",
+ "nomeOriginale": "Pine (Pinus sylvestris)",
+ "sintesi": "Più che un legno, una famiglia: stabile, facile da lavorare e da finire, è il legno da lavoro della falegnameria e della cucina “di campagna” {{c:lefteri:16}}.",
+ "inBreve": [
+  "Il nome evoca foreste profumate, ma non indica un legno preciso: è una famiglia che comprende il pino zuccherino, il pino della Table Mountain e il più noto pino silvestre. Va da un legno gommoso e resinoso a un biondo caldo e tostato, con alburno bianco e durame dal giallo-bruno chiaro al bruno-rossiccio, spesso con un lieve odore di resina {{c:lefteri:16}}.",
+  "È tra i legnami più conosciuti e usati, scelto per le sue proprietà strutturali: resistenza, rigidità, lavorabilità, ottima stabilità e poco ritiro. Poiché cresce dai climi caldi a quelli freddi, il suo peso varia molto {{c:lefteri:16}}.",
+  "L’altra associazione, oltre alle foreste, è l’estetica della cucina “di campagna”, che ha dominato le cucine europee per buona parte del tardo Novecento. All’opposto, la poltrona Favela di Fernando e Humberto Campana, costruita con pezzi accostati in modo improvvisato, si addice a un legno dagli usi così vari {{c:lefteri:16}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Pesa da 390 a 690 kg/m³, ha grana diritta e regolare, si ritira poco ed è poco resistente {{c:lefteri:17}}.",
+   "In genere si lavora bene, ma la resina appiccicosa di alcuni pini dà problemi e i nodi morti possono staccarsi. Si incolla bene, se il pezzo non è troppo resinoso, e accetta bene mordenti, vernici, oli e lacche {{c:lefteri:16}}.",
+   "Con l’abete è un tipico legno dolce, prodotto dalle gimnosperme {{c:delcurto:227}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre conifere",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei cinque legni di conifera; per il pino la fonte dà un intervallo e la barra arriva al valore più alto {{c:lefteri:15}} {{c:lefteri:17}} {{c:lefteri:19}} {{c:lefteri:21}} {{c:lefteri:23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     }
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     }
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     }
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690,
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "390–690",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 17
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigido",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 16
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "bassa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 17
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "ottima stabilità, poco ritiro; i nodi morti possono staccarsi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "16-17"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "dal biondo al bruno-rossiccio; alburno bianco",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 16
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "in genere prezzo moderato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 17
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente {{c:lefteri:16}}.",
+  "È dimensionalmente stabile {{c:lefteri:16}}.",
+  "Accetta bene le finiture {{c:lefteri:16}}.",
+  "È sostenibile {{c:lefteri:16}}."
+ ],
+ "contro": [
+  "Non è particolarmente resistente {{c:lefteri:16}}.",
+  "I nodi morti possono staccarsi {{c:lefteri:16}}."
+ ],
+ "applicazioni": [
+  "La stabilità lo rende adatto ai modelli per fonderia, alle porte e ai tavoli da disegno. Si usa per costruzioni leggere e medie, barche, serramenti, mobili e pali del telegrafo. Come l’acero è apprezzato anche per i sottoprodotti: dalla sua resina si ricavano resine, catrame e trementina {{c:lefteri:17}}.",
+  "I Mongoli costruivano archi potentissimi incollando tendini, {{l:bambu|bambù}}, corno e {{l:seta|seta}} con resina di pino {{c:delcurto:328}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione meccanica",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "incollaggio",
+    "gemello": "giunzioni-legno"
+   },
+   {
+    "nome": "verniciatura e finitura",
+    "gemello": "verniciatura-spruzzo"
+   }
+  ],
+  "fonte": "{{c:lefteri:16}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Soprattutto Canada, Stati Uniti, Regno Unito, Europa continentale e Scandinavia, ma cresce dal Portogallo fino alla Siberia. Più il clima è freddo, più la crescita è lenta e migliore la qualità {{c:lefteri:17}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: la maggior parte dei pini ha un prezzo moderato {{c:lefteri:17}}.",
+  "**Sostenibilità.** Cresce in fretta, quindi con una corretta gestione forestale si può considerare rinnovabile. Spesso si pianta accanto a querce “nutrici”, che riparano dal vento i giovani pini lasciando passare la luce {{c:lefteri:16}}."
+ ],
+ "famiglia": "Legni di conifera, detti legni dolci: vengono dalle gimnosperme e sono il 40% della produzione mondiale di legno {{c:delcurto:227}}."
+}

@@ -1,0 +1,299 @@
+{
+ "tipo": "scheda",
+ "slug": "acciaio",
+ "nome": "Acciaio",
+ "sigla": "",
+ "nomeOriginale": "Steel",
+ "sintesi": "Forse il materiale più importante al mondo: un buon compromesso tra resistenza, facilità di formatura e prezzo molto basso {{c:lefteri:200}}.",
+ "inBreve": [
+  "L’acciaio si ottiene legando il ferro con piccole quantità di carbonio. Più che un materiale unico conviene pensarlo come una materia prima da cui nasce una lunga serie di varianti, ciascuna con le sue sfumature {{c:lefteri:200}}.",
+  "Si divide in due grandi gruppi, gli acciai al carbonio e gli acciai legati. Meno carbonio c’è, più l’acciaio è dolce e tenace; più carbonio c’è, più è duro {{c:lefteri:200}}.",
+  "Se ne producono circa 700 milioni di tonnellate l’anno e si usa in tutti i campi, dalle costruzioni civili alla meccanica, dall’industria chimica a quella alimentare: per questo esiste un grandissimo numero di tipi diversi {{c:delcurto:122}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Gli acciai sono leghe di ferro e carbonio. Il limite con le ghise non è lo stesso nelle due fonti: sotto il 2,06% di carbonio la lega è un acciaio {{cv:delcurto:121}}, mentre secondo l’altra fonte il metallo diventa ghisa intorno al 4% di carbonio {{cv:lefteri:200}}. Nella pratica il carbonio non supera quasi mai l’1,2% e di solito sta tra lo 0,06 e lo 0,4% {{c:delcurto:122}}.",
+   "Oltre al carbonio un acciaio contiene sempre altri elementi: alcuni aggiunti per il processo produttivo, come manganese e silicio; altri presenti come impurezze, come zolfo e fosforo; altri aggiunti per migliorare proprietà precise, come {{l:cromo|cromo}}, {{l:nichel|nichel}} e {{l:molibdeno|molibdeno}} {{c:delcurto:122}}. Il nichel aumenta la tenacità, il cobalto la durezza alle alte temperature, il piombo la lavorabilità alle macchine utensili {{c:lefteri:200}} {{c:delcurto:124}}.",
+   "Gli acciai si identificano con un codice di quattro cifre {{c:lefteri:200}}. Nel sistema SAE-AISI le prime due cifre indicano i principali elementi di lega, le ultime due il contenuto di carbonio in centesimi di punto percentuale {{c:delcurto:122}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Limite elastico tipico di alcune classi di acciaio",
+   "unita": "MPa",
+   "didascalia": "In evidenza gli acciai da costruzione di uso generale, circa l’80% dell’acciaio prodotto {{c:delcurto:123-124}}; per confronto alcuni acciai inossidabili {{c:delcurto:127}}. Dove la fonte dà un intervallo o un valore massimo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Acciai di base",
+     "valore": {
+      "v": "300",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 123
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciai di qualità",
+     "valore": {
+      "v": "450",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 124
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Inox austenitici",
+     "valore": {
+      "v": "circa 200",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     }
+    },
+    {
+     "nome": "Austenitici incruditi",
+     "valore": {
+      "v": "fino a 800–1000",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "numero": 1000
+    },
+    {
+     "nome": "Inox ferritico AISI 430",
+     "valore": {
+      "v": "300",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     }
+    },
+    {
+     "nome": "Inox martensitico AISI 410",
+     "valore": {
+      "v": "fino a 1000",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "numero": 1000
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "elevata: è un materiale pesante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 201
+    }
+   },
+   "delcurto": {
+    "v": "7,87",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "vicina a quella del ferro"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "valore indicativo per il ferro commercialmente puro o in lega commerciale"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "molto resistente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 200
+    }
+   },
+   "delcurto": {
+    "v": "300–450",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "123-124"
+    },
+    "nota": "limite elastico tipico: 300 negli acciai di base, 450 in quelli di qualità"
+   },
+   "perIlProgetto": "Aggiungere carbonio aumenta soprattutto la resistenza {{c:delcurto:124}}; anche la deformazione a freddo la aumenta, ma riduce la duttilità {{c:lefteri:200}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "diminuisce con la lavorazione a freddo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 200
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace, tanto più quanto meno carbonio contiene",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "200-201"
+    }
+   },
+   "delcurto": {
+    "v": "migliorata dal nichel",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 124
+    }
+   },
+   "perIlProgetto": "Negli acciai speciali da costruzione, tempra e rinvenimento danno il miglior compromesso tra resistenza e tenacità {{c:delcurto:124}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "scarsa resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "200-201"
+    }
+   },
+   "delcurto": {
+    "v": "gli acciai Cor-Ten resistono alla corrosione atmosferica",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 124
+    }
+   },
+   "perIlProgetto": "Un acciaio comune va protetto: vedi la pagina {{l:corrosione|La corrosione}} {{c:lefteri:200}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "0,40–0,60",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 201
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È tra i metalli meno costosi {{c:lefteri:200-201}}."
+  }
+ ],
+ "pro": [
+  "È molto resistente e tenace {{c:lefteri:200}}.",
+  "Si lavora in molti modi {{c:lefteri:200}}.",
+  "Costa poco {{c:lefteri:200-201}}.",
+  "Si ricicla con un consumo di energia relativamente basso {{c:lefteri:200-201}}."
+ ],
+ "contro": [
+  "Resiste poco alla corrosione {{c:lefteri:200}}.",
+  "È pesante {{c:lefteri:201}}.",
+  "Per formarlo serve più energia termica che per le plastiche {{c:lefteri:200}}."
+ ],
+ "applicazioni": [
+  "L’acciaio dolce si usa negli elementi strutturali degli edifici, come le travi a doppio T, e per le armature; l’acciaio a medio carbonio nell’industria pesante, per esempio per i binari; quelli ad alto carbonio negli utensili da taglio, come scalpelli e punte da trapano, ma anche nelle corde per violino e per pianoforte {{c:lefteri:201}}.",
+  "Gli acciai da costruzione sono ottimizzati per l’uso a cui sono destinati: costruzioni meccaniche, tondino per il {{l:cemento|cemento}} armato, lamiere da imbutire e stampare {{c:delcurto:123}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "ricottura"
+   },
+   {
+    "nome": "fusione"
+   },
+   {
+    "nome": "lavorazione alle macchine utensili",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   }
+  ],
+  "fonte": "{{c:lefteri:200}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Le quantità non coincidono nelle due fonti. Secondo lo US Geological Survey, nel 2011 il consumo mondiale di acciaio era previsto in 1398 milioni di tonnellate, e la Cina produceva quasi metà del ferro del mondo {{cv:lefteri:201}}. Per l’altra fonte la produzione annua di acciaio è stimata in circa 700 milioni di tonnellate {{cv:delcurto:122}}.",
+  "**Costo.** 0,52–0,78 €/kg {{c:lefteri:201}}.",
+  "**Sostenibilità.** Per formarlo serve più energia termica che per le plastiche, ma è disponibile ovunque e si ricicla con un consumo di energia relativamente basso {{c:lefteri:200}}."
+ ],
+ "conflitti": [
+  "quantità di acciaio: consumo mondiale previsto nel 2011 1398 milioni di t (lefteri p. 201) | produzione annua circa 700 milioni di t (delcurto p. 122)",
+  "limite di carbonio tra acciaio e ghisa: 2,06% (delcurto p. 121) | circa 4% (lefteri p. 200); per la stessa fonte p. 128 le ghise hanno tra il 2,06 e il 4% di carbonio"
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli ferrosi: leghe di ferro e carbonio {{c:delcurto:121}}."
+}

@@ -1,0 +1,276 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 110) dice che nessun altro «termoplastico» offre la stessa combinazione di qualità, ma subito dopo la classifica tra i termoindurenti: qui è trattata come termoindurente."
+ ],
+ "slug": "melammina",
+ "nome": "Melammina-formaldeide",
+ "sigla": "",
+ "nomeOriginale": "Melamine Formaldehyde (aka Melamine)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una delle plastiche commerciali più antiche: un termoindurente duro, rigido e colorato che ricorda la ceramica, ancora senza rivali per le stoviglie in plastica e usato come strato protettivo dei laminati {{c:lefteri:110}} {{c:delcurto:332}}.",
+ "inBreve": [
+  "Usata dagli anni Trenta, è una delle plastiche commerciali più antiche e non ha ancora un vero sostituto nelle stoviglie in plastica: colori vivaci, il suono duro delle ciotole che si urtano, rigidità e durezza simili a quelle della ceramica {{c:lefteri:110}}.",
+  "Negli anni Trenta i composti melamminici sostituirono presto la bachelite, perché assorbono e trattengono molti colori. Gli anni Cinquanta furono l’epoca d’oro delle stoviglie stampate in melammina, vivaci e multicolori {{c:lefteri:110}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Appartiene ai {{t:termoindurenti|plastiche che, una volta formate, non si possono più fondere}}, la stessa famiglia di {{l:urea-formaldeide|urea-formaldeide}} e fenolo-formaldeide. Rispetto a queste ha una finitura migliore e prende meglio il colore, ma in genere costa di più. Non dà odore né sapore ai cibi ed è dura, densa, rigida e infrangibile: la superficie dura, lucida e non porosa spiega perché sia da tempo un’alternativa alla ceramica per piatti e ciotole {{c:lefteri:110}}.",
+   "Si trova come compound e come resina, quindi si stampa a iniezione, a compressione e si estrude; a differenza di molti termoplastici si può stampare con spessori variabili {{c:lefteri:110}}.",
+   "Nei laminati per pavimenti è lo strato di finitura superiore, trasparente e protettivo, perché resiste all’abrasione. Altri laminati si ottengono impregnando strati di carta kraft con adesivi fenolici o melamminici, poi assemblati a caldo; il primo fu la “formica”, nata all’inizio del Novecento per sostituire la mica nelle parti elettriche e poi usata per pannelli da interni {{c:delcurto:332-333}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Un laminato per pavimenti, strato per strato",
+   "didascalia": "I quattro strati di un laminato per pavimenti, dal basso verso l’alto; la melammina è lo strato superiore {{c:delcurto:332}}.",
+   "evidenzia": 3,
+   "passi": [
+    {
+     "titolo": "Supporto inferiore",
+     "testo": "contro umidità e rumore da calpestio"
+    },
+    {
+     "titolo": "Anima",
+     "testo": "truciolare o materiale espanso"
+    },
+    {
+     "titolo": "Carta stampata",
+     "testo": "il disegno a vista"
+    },
+    {
+     "titolo": "Finitura in melammina",
+     "testo": "trasparente, resiste all’abrasione"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "densa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 110
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigidità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 110
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza eccellente; resiste ai graffi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "110-111"
+    }
+   },
+   "delcurto": {
+    "v": "resistente all’abrasione",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 332
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "alta resistenza all’urto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 110
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "buona resistenza al calore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "110-111"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente stabilità dimensionale; non si macchia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "110-111"
+    }
+   },
+   "delcurto": {
+    "v": "elevata, nei laminati",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 333
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "superficie dura, lucida e non porosa; si colora facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 110
+    }
+   },
+   "delcurto": {
+    "v": "trasparente come strato di finitura",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 332
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,20",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 111
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "110-111"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Resiste bene agli agenti chimici, agli urti e al calore {{c:lefteri:110}}.",
+  "Non è tossica ed è adatta al contatto con gli alimenti {{c:lefteri:110}}.",
+  "Ha una finitura superficiale eccellente {{c:lefteri:110}}.",
+  "Si colora bene {{c:lefteri:110}}."
+ ],
+ "contro": [
+  "Costa relativamente tanto {{c:lefteri:110}}.",
+  "Non si ricicla {{c:lefteri:110}}."
+ ],
+ "applicazioni": [
+  "La resistenza al calore la rende perfetta per posaceneri, manici di pentole, carcasse di ventilatori, interruttori automatici, bottoni di cappotti, stoviglie e laminati plastici. Durezza e resistenza agli agenti chimici la rendono antigraffio e antimacchia, ideale per piani di lavoro e utensili da cucina stampati {{c:lefteri:111}}.",
+  "Come strato superiore dei laminati per pavimenti, un tipo inventato in Svezia nel 1977 e venduto come Pergo, si usa in tutto il mondo. I laminati di carta impregnata si producono a pressioni elevate, di solito tra 70 e 100 bar, e per questo si chiamano HPL (High Pressure Laminates); quelli a circa 30 bar, prodotti in continuo per calandratura, si chiamano LPL o CPL {{c:delcurto:332-333}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "laminati ad alta pressione"
+   }
+  ],
+  "fonte": "{{c:lefteri:110}} {{c:delcurto:333}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori {{c:lefteri:111}}.",
+  "**Costo.** Cara rispetto agli altri termoindurenti: 1,57 €/kg {{c:lefteri:111}}.",
+  "**Sostenibilità.** Come tutti i termoindurenti non si può rifondere né riformare {{c:lefteri:110}}."
+ ],
+ "famiglia": "Polimeri termoindurenti, la stessa famiglia di urea-formaldeide e fenolo-formaldeide {{c:lefteri:110}}."
+}

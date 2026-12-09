@@ -1,0 +1,54 @@
+{
+ "tipo": "sezione",
+ "slug": "grown",
+ "titolo": "Materiali coltivati",
+ "originale": "Grown",
+ "descrizione": "Legni, fibre e materiali di origine animale e vegetale: i materiali che crescono.",
+ "sintesi": "Dal legno e dalle fibre vegetali fino alla pelle di pesce, ai tessuti ottenuti da batteri e al crine di cavallo: i materiali che si coltivano o si allevano {{c:lefteri:13}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Una famiglia in crescita",
+   "paragrafi": [
+    "È una delle famiglie di materiali più in evoluzione. Ci lavorano sia le grandi industrie chimiche, che cercano di ricavare nuove plastiche dalle proteine dell’amido, sia singoli ricercatori, come chi studia nuovi usi della {{l:seta|seta}} {{c:lefteri:13}}.",
+    "Molti progetti partono dagli scarti naturali, scomposti per ottenere nuovi materiali: un composito fatto di {{l:squame|squame di pesce}}, oppure il {{t:micelio|l’apparato che fa da radice ai funghi}}, che cresce in pochi giorni, è biodegradabile e viene usato al posto del {{l:eps|polistirene espanso}} {{c:lefteri:13}}.",
+    "Se uno dei motori dell’innovazione è la ricerca di materiali più sostenibili, gran parte delle novità si trova qui: dopo un secolo dominato dalle plastiche da petrolio, il prossimo potrebbe vedere oggetti che non escono dalle macchine ma vengono fatti crescere {{c:lefteri:13}}."
+   ]
+  },
+  {
+   "tipo": "collegamenti",
+   "titolo": "Le cinque sottocategorie",
+   "voci": [
+    {
+     "slug": "softwood",
+     "testo": "Cedro, pino, douglas, {{l:pioppo|pioppo}} e {{l:tasso|tasso}}: legni da densità bassa a media, in genere a prezzo moderato {{c:lefteri:14-23}}."
+    },
+    {
+     "slug": "hardwood",
+     "testo": "Dalla {{l:balsa|balsa}}, leggerissima, al {{l:bosso|bosso}}, pesante e adatto all’intaglio: tredici legni con usi molto diversi {{c:lefteri:24-49}}."
+    },
+    {
+     "slug": "fibre",
+     "testo": "{{l:fibra-cocco|Fibra di cocco}}, {{l:corteccia|corteccia}}, {{l:crine|crine}}, {{l:cellulosa|cellulosa}}, seta e {{l:cellulosa-batterica|cellulosa batterica}} {{c:lefteri:50-61}}."
+    },
+    {
+     "slug": "animal",
+     "testo": "Cuoio, {{l:pelle-pesce|pelle di pesce}}, squame e proteine: dagli usi tradizionali ai materiali ancora sperimentali {{c:lefteri:62-67}} {{c:lefteri:70-71}}."
+    },
+    {
+     "slug": "plant",
+     "testo": "{{l:sughero|Sughero}}, {{l:bambu|bambù}}, {{l:canapa|canapa}}, {{l:micelio|micelio}}, {{l:pla|PLA}}, {{l:lattice|lattice}} e altri materiali di origine vegetale {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Il legno in breve",
+   "paragrafi": [
+    "Il legno si divide in legni dolci, che vengono dalle conifere, e legni duri, che vengono dalle latifoglie: i primi sono il 40% della produzione mondiale, i secondi il 60% {{c:delcurto:227}}.",
+    "È una distinzione botanica, non di durezza: alcuni legni duri, come la balsa, sono più teneri di alcuni legni dolci, come il tasso {{c:delcurto:227}}.",
+    "Il legno scambia acqua con l’ambiente. Le proprietà si riferiscono di solito a un’umidità del 12%, mentre il legno appena tagliato può contenere dal 60 al 200% di acqua rispetto al suo peso secco {{c:delcurto:228}}."
+   ]
+  }
+ ]
+}

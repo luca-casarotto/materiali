@@ -1,0 +1,93 @@
+{
+ "tipo": "home",
+ "slug": "index",
+ "titolo": "Materiali per il design",
+ "descrizione": "Un atlante di oltre cento materiali per chi progetta: che cosa sono, come si comportano, quanto costano, dove si usano.",
+ "sintesi": "Oltre cento materiali grezzi raccontati a chi progetta: per ciascuno le informazioni chiave che servono quando si sceglie un materiale per un oggetto {{c:lefteri:11}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "A che cosa serve",
+   "paragrafi": [
+    "Questo sito non è un trattato scientifico né una storia dei materiali. Serve a orientarsi tra i materiali di oggi: quelli più usati e quelli che potrebbero diventare i materiali di domani, per oggetti prodotti in un solo esemplare come per quelli fatti in milioni di pezzi l’anno {{c:lefteri:9}}.",
+    "Le famiglie tradizionali – plastiche, metalli, legni – hanno confini sempre meno netti: esistono bioplastiche fatte di fibre di cellulosa e plastiche che prendono il posto dei metalli dove servono leggerezza e resistenza alla corrosione {{c:lefteri:10}}. A cambiare il modo di guardare ai materiali sono soprattutto due spinte: le «storie» che i materiali raccontano ai consumatori e la ricerca di soluzioni sostenibili {{c:lefteri:10-11}}."
+   ]
+  },
+  {
+   "tipo": "collegamenti",
+   "titolo": "Le tre sezioni",
+   "intro": [
+    "Le sezioni non seguono le famiglie tradizionali ma la provenienza dei materiali: coltivati, estratti dalla terra o derivati dal petrolio. Più cresce l’attenzione al consumo di risorse, più conta sapere da dove viene un materiale {{c:lefteri:11}}."
+   ],
+   "voci": [
+    {
+     "slug": "grown",
+     "testo": "Legni, fibre, materiali di origine animale e vegetale: la famiglia in cui si concentrano molte delle innovazioni più sostenibili {{c:lefteri:13}}."
+    },
+    {
+     "slug": "oil-based",
+     "testo": "Le plastiche da petrolio usate nel design, dai polimeri di largo consumo a quelli tecnici {{c:lefteri:97}}."
+    },
+    {
+     "slug": "mined",
+     "testo": "Metalli, ceramici e vetri: i materiali estratti dalla terra, con usi che risalgono all’età del ferro e del bronzo {{c:lefteri:159}}."
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Come si sceglie un materiale",
+   "paragrafi": [
+    "Ogni materiale ha un suo profilo di proprietà. Scegliere significa confrontarlo con le richieste del prodotto, distinguendo i {{t:vincoli|condizioni che devono essere rispettate per forza}} dagli {{t:obiettivi|grandezze da rendere più alte o più basse possibile, come il peso o il costo}} {{c:delcurto:3-4}} {{c:delcurto:7}}.",
+    "La scelta del materiale condiziona anche quella del processo: alcune lavorazioni, come la termoformatura, sono tipiche delle plastiche, altre dei metalli {{c:delcurto:4}}. Le grandi famiglie sono quattro: metalli, polimeri (con gli elastomeri), ceramici (con i vetri) e compositi, che combinano due o più materiali {{c:delcurto:3-4}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Come leggere una scheda",
+   "paragrafi": [
+    "La raccolta non è completa: comprende i materiali più usati, più utili o semplicemente più stimolanti per chi progetta. Si parla di materiali grezzi – acciaio, quercia, polistirene, vetro sodico-calcico – e non di semilavorati di marca {{c:lefteri:11}}.",
+    "Le informazioni sono organizzate allo stesso modo per tutti i materiali, così si possono confrontare tra loro {{c:lefteri:11}}. Ogni scheda ha sette parti: i nomi, il materiale in breve, uno schema, le proprietà, pro e contro, le applicazioni e la provenienza.",
+    "I prezzi cambiano nel tempo: sono stime da usare solo per confrontare i materiali tra loro {{c:lefteri:11}}."
+   ]
+  },
+  {
+   "tipo": "collegamenti",
+   "titolo": "Approfondimenti",
+   "voci": [
+    {
+     "slug": "selezione",
+     "testo": "Profilo di proprietà, vincoli e obiettivi: il percorso per scegliere un materiale {{c:delcurto:2-8}}."
+    },
+    {
+     "slug": "struttura-legami",
+     "testo": "Legami chimici e strutture cristallina, amorfa e semicristallina: perché i materiali si comportano in modo diverso {{c:delcurto:13-18}}."
+    },
+    {
+     "slug": "proprieta",
+     "testo": "La dozzina di proprietà con cui si confrontano i materiali, dalla densità alla trasparenza {{c:delcurto:25-29}}."
+    },
+    {
+     "slug": "sollecitazioni",
+     "testo": "Forze, momenti e reazioni vincolari, a partire da un caso studio: la sedia {{c:delcurto:52-67}}."
+    },
+    {
+     "slug": "dimensionamento",
+     "testo": "Trazione, compressione e flessione: come si dimensiona un oggetto perché si fletta senza rompersi {{c:delcurto:78-89}}."
+    },
+    {
+     "slug": "corrosione",
+     "testo": "La durabilità dei materiali e la corrosione dei metalli {{c:delcurto:156}}."
+    },
+    {
+     "slug": "sostenibilita",
+     "testo": "Sviluppo sostenibile, Life Cycle Assessment e valutazione semplificata dell’impatto ambientale {{c:delcurto:388-393}}."
+    },
+    {
+     "slug": "unita-misura",
+     "testo": "Le unità di misura del Sistema Internazionale e gli ordini di grandezza {{c:delcurto:407}}."
+    }
+   ]
+  }
+ ]
+}

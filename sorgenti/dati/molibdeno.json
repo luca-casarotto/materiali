@@ -1,0 +1,320 @@
+{
+ "tipo": "scheda",
+ "slug": "molibdeno",
+ "nome": "Molibdeno",
+ "sigla": "Mo",
+ "nomeOriginale": "Molybdenum (Mo)",
+ "sintesi": "Un metallo che si usa quasi sempre in lega: ha una delle temperature di fusione più alte e rende gli acciai più duri, resistenti e protetti dalla corrosione {{c:lefteri:196}}.",
+ "inBreve": [
+  "Il molibdeno è quasi sempre parte di una lega, e interessa per la funzione più che per l’aspetto. Ha una delle temperature di fusione più alte tra i metalli e, con il carbonio, è uno degli elementi più efficaci per indurire gli acciai: come il {{l:tungsteno|tungsteno}}, che spesso sostituisce, ne aumenta la durezza, ma ne serve meno {{c:lefteri:196}}.",
+  "In piccole quantità, con il vanadio, aumenta la resistenza a trazione e la tenacità dell’{{l:acciaio|acciaio}} e la sua resistenza a fatica: per esempio nelle lame di alcuni coltelli da cucina in {{l:acciaio-inox|acciaio inossidabile}}, temprati per avere un filo duro e tagliente che non si macchia {{c:lefteri:196}}.",
+  "Negli acciai inossidabili la resistenza alla corrosione viene dal {{l:cromo|cromo}}, che forma un sottile film protettivo; il molibdeno rende questo film più forte, lo aiuta a riformarsi in fretta se si danneggia e aumenta la resistenza alla corrosione per vaiolatura e in fessura {{c:lefteri:196}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Negli acciai il molibdeno è uno degli elementi aggiunti apposta per migliorare proprietà specifiche, insieme a cromo e {{l:nichel|nichel}} {{c:delcurto:122}}. Negli acciai speciali da costruzione migliora la temprabilità e la resistenza alla fragilità da rinvenimento {{c:delcurto:124}}.",
+   "Negli inossidabili austenitici, il 2–3% di molibdeno migliora la resistenza alla corrosione localizzata, per vaiolatura o in fessura: è l’acciaio AISI 316 {{c:delcurto:126}}. Gli inossidabili duplex ne contengono fino al 4% {{c:delcurto:127}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Temperatura di fusione del molibdeno e di altri metalli",
+   "unita": "°C",
+   "didascalia": "Il molibdeno fonde a 2610 °C e il ferro a 1538 °C {{c:lefteri:195}} {{c:lefteri:197}}; per gli altri metalli i valori vengono dalla tabella dei metalli principali {{c:delcurto:121}}.",
+   "voci": [
+    {
+     "nome": "Molibdeno",
+     "valore": {
+      "v": "2610",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 197
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1538",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 195
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "1083",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Costo dei metalli ferrosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg; dove la fonte dà un intervallo la barra arriva al valore più alto. Per il ferro non c’è un prezzo numerico {{c:lefteri:195-201}}. Scala logaritmica.",
+   "voci": [
+    {
+     "nome": "Molibdeno",
+     "valore": {
+      "v": "57–76",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 197
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciaio inossidabile",
+     "valore": {
+      "v": "3,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 199
+      }
+     }
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "0,40–0,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 201
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "elevata rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 197
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "elevata resistenza a trazione, anche ad alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "196-197"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "duttile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 197
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "in piccole quantità aumenta la tenacità dell’acciaio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 196
+    }
+   },
+   "delcurto": {
+    "v": "negli acciai speciali riduce la fragilità da rinvenimento",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 124
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste a temperature molto alte",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 196
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "196-197"
+    }
+   },
+   "delcurto": {
+    "v": "il 2–3% negli inox migliora la resistenza alla corrosione localizzata",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 126
+    }
+   },
+   "perIlProgetto": "Dove si teme la corrosione localizzata si sceglie un inox al molibdeno, come l’AISI 316 {{c:delcurto:126}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "57–76",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 197
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È di gran lunga il più costoso dei metalli ferrosi {{c:lefteri:197}} {{c:lefteri:199}} {{c:lefteri:201}}."
+  }
+ ],
+ "pro": [
+  "Ha un’elevata resistenza a trazione {{c:lefteri:196}}.",
+  "Resiste a temperature molto alte {{c:lefteri:196}}.",
+  "È rigido {{c:lefteri:196}}.",
+  "È adatto al contatto con gli alimenti e resiste alla corrosione {{c:lefteri:196}}."
+ ],
+ "contro": [
+  "Non si indurisce con i trattamenti termici {{c:lefteri:196}}.",
+  "È relativamente costoso {{c:lefteri:196}}."
+ ],
+ "applicazioni": [
+  "Uno degli usi più curiosi è nelle piastre delle corazze dei carri armati; uno dei principali è sostituire il tungsteno negli acciai rapidi. In lega aumenta la durezza dell’acciaio ad alta temperatura, per esempio negli utensili da taglio. L’uso di gran lunga più importante è negli acciai strutturali, anche per i rivestimenti dei grattacieli {{c:lefteri:197}}.",
+  "Tra i derivati ci sono acciai al nichel-cromo-molibdeno e gli acciai inossidabili duplex {{c:lefteri:197}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "trafilatura in lamine e fili"
+   },
+   {
+    "nome": "piegatura",
+    "gemello": "piegatura-pressa"
+   },
+   {
+    "nome": "punzonatura",
+    "gemello": "punzonatura-tranciatura"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   },
+   {
+    "nome": "imbutitura",
+    "gemello": "imbutitura-profonda"
+   },
+   {
+    "nome": "tornitura in lastra",
+    "gemello": "tornitura-lastra"
+   },
+   {
+    "nome": "spruzzatura termica"
+   },
+   {
+    "nome": "stampaggio a iniezione di metalli",
+    "gemello": "mim"
+   },
+   {
+    "nome": "brasatura",
+    "gemello": "brasatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:196}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si produce soprattutto negli Stati Uniti; altri produttori sono Norvegia, Cina, Cile, Messico e Perù. Si estrae come minerale principale ma si recupera anche come sottoprodotto delle miniere di {{l:rame|rame}} e tungsteno {{c:lefteri:197}}.",
+  "**Costo.** 74,41–99,22 €/kg {{c:lefteri:197}}.",
+  "**Sostenibilità.** Lo US Geological Survey stimava nel 2012 riserve note di circa 20 milioni di tonnellate. Il molibdeno non si recupera dai rottami di acciaio, ma riciclando gli acciai legati una parte viene riutilizzata: fino al 30% dell’offerta. Rispetto ad altri metalli pesanti è poco tossico, per questo si usa negli impianti per alimenti {{c:lefteri:197}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli: si usa quasi sempre in lega, soprattutto negli acciai; per questo la classificazione per provenienza lo mette tra i ferrosi {{c:lefteri:196}} {{c:delcurto:122}}."
+}

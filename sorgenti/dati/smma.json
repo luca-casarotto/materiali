@@ -1,0 +1,262 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri lo dice «comparatively expensive» tra i difetti (p. 134) e «comparatively inexpensive» alla voce costo (p. 135): è riportata la seconda, coerente con il testo che lo presenta come più economico dell’acrilico.",
+  "Il Lefteri scrive che i tempi di ciclo «can be increased» di circa il 50% (p. 134), ma il contesto parla di un vantaggio: probabilmente intende cicli più rapidi. Il testo dice solo che cambiano di circa il 50%.",
+  "Il Del Curto non tratta lo SMMA: la sua colonna è n.d. Le voci «SMA» del Del Curto (pp. 374–379) sono le leghe a memoria di forma."
+ ],
+ "slug": "smma",
+ "nome": "Stirene-metilmetacrilato",
+ "sigla": "SMMA",
+ "nomeOriginale": "SMMA (Styrene Methyl Methacrylate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una plastica trasparente della famiglia degli stireni, più facile ed economica da stampare dell’acrilico: limpida, tenace e adatta a forme complesse {{c:lefteri:134}} {{c:lefteri:135}}.",
+ "inBreve": [
+  "La trasparenza seduce: chi ha visto lavorare il vetro ricorda le masse limpide e pesanti che si fondono, si piegano e si attorcigliano. Ma la trasparenza può anche essere onesta, perché dietro un materiale trasparente tutto è in vista. Apple usò un {{l:pc|policarbonato}} traslucido nei primi iMac per mostrare la tecnologia interna, con colori vivaci che attenuavano il disordine dei componenti; il contenitore trasparente dell’aspirapolvere Dyson rassicura che lo sporco è chiuso dentro {{c:lefteri:134}}.",
+  "Lo SMMA fa parte della famiglia degli stireni, con {{l:ps|polistirene}}, {{l:abs|ABS}} e SAN, ed è visto spesso come alternativa ad altre plastiche trasparenti come {{l:pmma|PMMA}}, PC, {{l:pet|PET}} e SAN. Il suo vantaggio è la facilità di lavorazione, che lo rende più economico del suo concorrente più vicino, l’acrilico ultralimpido {{c:lefteri:134}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si lavora a temperature di fusione e di stampo più basse di materiali tenaci come il PC e l’ABS trasparente. Con la bassa densità si ottengono più pezzi per chilo di resina, e il minore ritiro dopo lo stampaggio riduce le correzioni degli stampi {{c:lefteri:134}}.",
+   "Si stampa a iniezione, si estrude e si soffia come gli altri termoplastici; rispetto alle altre plastiche trasparenti costi di energia e manodopera sono più bassi e i tempi di ciclo cambiano di circa il 50%. Si salda a piastra calda, ad alta frequenza o a ultrasuoni {{c:lefteri:134}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Tra le plastiche trasparenti",
+   "didascalia": "Che cosa offre lo SMMA rispetto alle altre plastiche trasparenti di cui è un’alternativa {{c:lefteri:134}}.",
+   "gruppi": [
+    {
+     "titolo": "SMMA",
+     "evidenzia": true,
+     "voci": [
+      "fuso e stampo più freddi",
+      "più pezzi per chilo",
+      "meno ritiro dopo lo stampaggio",
+      "più economico dell’acrilico"
+     ]
+    },
+    {
+     "titolo": "Le alternative",
+     "voci": [
+      "PMMA, il concorrente più vicino",
+      "PC",
+      "PET",
+      "SAN"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "bassa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenacità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "poco ritiro dopo lo stampaggio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "limpidezza eccellente; si colora e si decora facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "economico rispetto all’acrilico, che spesso sostituisce",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 135
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 134
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È limpidissimo {{c:lefteri:134}}.",
+  "Va bene per forme complesse {{c:lefteri:134}}.",
+  "Prende bene il colore {{c:lefteri:134}}.",
+  "Resiste bene agli agenti chimici {{c:lefteri:134}}.",
+  "È approvato per il contatto con gli alimenti ed è riciclabile {{c:lefteri:134}}."
+ ],
+ "contro": [
+  "Resiste poco ai raggi UV {{c:lefteri:134}}."
+ ],
+ "applicazioni": [
+  "I mercati principali uniscono limpidezza, tenacità e forme complesse che chiedono una plastica che scorra bene: bicchieri a parete sottile, tappi di profumo dalle forme intricate, manopole di rubinetti, caraffe filtranti, grucce trasparenti e vari prodotti medici, come le cannule di aspirazione chirurgiche {{c:lefteri:135}}. L’immagine della fonte mostra una caraffa filtrante Brita {{c:lefteri:134}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "saldatura a piastra calda",
+    "gemello": "saldatura-piastra-calda"
+   },
+   {
+    "nome": "saldatura a ultrasuoni",
+    "gemello": "saldatura-ultrasuoni"
+   }
+  ],
+  "fonte": "{{c:lefteri:134}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque; tra i nomi commerciali, Acrystex® e Zylar® {{c:lefteri:135}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economico e spesso sostituisce l’acrilico perché costa meno {{c:lefteri:135}}.",
+  "**Sostenibilità.** Cicli più veloci, densità più bassa e temperatura di fusione più bassa riducono molto l’energia incorporata {{c:lefteri:134}}."
+ ],
+ "famiglia": "Polimeri tecnici della famiglia degli stireni {{c:lefteri:134}}."
+}

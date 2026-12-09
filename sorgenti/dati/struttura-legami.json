@@ -1,0 +1,199 @@
+{
+ "tipo": "approfondimento",
+ "slug": "struttura-legami",
+ "titolo": "Struttura e legami",
+ "descrizione": "Dai legami tra gli atomi alla struttura cristallina, amorfa o semicristallina: perché metalli, polimeri e ceramici si comportano in modo diverso.",
+ "sintesi": "Le proprietà di un materiale dipendono dai legami tra i suoi atomi e da come atomi e molecole sono disposti nello spazio {{c:delcurto:11-18}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Sei domande per cominciare",
+   "paragrafi": [
+    "Perché la fune di una seggiovia è d’{{l:acciaio|acciaio}} e non di plastica? Perché una lastra di vetro ben appoggiata regge un’automobile, ma si spezza al passaggio di un triciclo se un lato poggia su un gradino? Perché le pentole sono d’{{l:acciaio-inox|acciaio inossidabile}} o d’{{l:alluminio|alluminio}} e gli scolapasta di plastica? Perché alcuni sottopentola sono in ceramica? Perché il {{l:rame|rame}} conduce la corrente e il nylon no? Perché i metalli brillano e non sono trasparenti? {{c:delcurto:10}}",
+    "Per rispondere non basta sapere di che cosa è fatto un materiale: bisogna guardare come i suoi atomi o le sue molecole sono legati tra loro {{c:delcurto:10-11}}. Le risposte sono in fondo alla pagina."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Una palla d’argilla",
+   "paragrafi": [
+    "Granelli d’argilla asciutti non stanno insieme. Impastati con l’acqua si tengono grazie a legami deboli e si possono modellare. Cotti in forno, l’acqua evapora ma si formano legami forti: la palla diventa ceramica, molto più resistente. Stessi granelli, legami diversi, materiali diversi {{c:delcurto:11-12}}.",
+    "Gli atomi sono più stabili quando hanno otto elettroni nel livello più esterno, come i gas nobili. Per arrivarci si legano ad altri atomi, e il tipo di legame che formano dipende proprio da questi elettroni esterni {{c:delcurto:13}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Quattro tipi di legame",
+   "voci": [
+    {
+     "nome": "Legame ionico",
+     "paragrafi": [
+      "Un atomo cede elettroni a un altro: si formano due ioni di carica opposta che si attraggono, come nel sale da cucina. L’attrazione è uguale in tutte le direzioni, quindi anche le proprietà lo sono {{c:delcurto:14-15}}."
+     ]
+    },
+    {
+     "nome": "Legame covalente",
+     "paragrafi": [
+      "Due atomi mettono in comune uno, due o tre elettroni. Il carbonio ne forma fino a quattro e costruisce le lunghe catene dei polimeri. Il legame ha una direzione, e le proprietà possono cambiare con la direzione {{c:delcurto:15}}."
+     ]
+    },
+    {
+     "nome": "Legame metallico",
+     "paragrafi": [
+      "I metalli, circa i 3/4 degli elementi, hanno pochi elettroni esterni, debolmente legati: si muovono liberi tra gli atomi come una nuvola. Il legame è forte e uguale in tutte le direzioni {{c:delcurto:15-16}}."
+     ]
+    },
+    {
+     "nome": "Legami deboli",
+     "paragrafi": [
+      "Attrazioni tra molecole con cariche parziali: legame idrogeno, legame dipolo-dipolo, forze di Van der Waals. Da soli danno sostanze poco resistenti, come l’acqua. In una {{t:macromolecola|molecola lunghissima, fatta di moltissimi atomi uniti da legami covalenti, simile a una catena}} però sono così numerosi da dare resistenza, come nei polimeri: un piatto di riso si separa facilmente, uno di spaghetti no {{c:delcurto:16}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Tre modi di disporsi",
+   "voci": [
+    {
+     "nome": "Struttura cristallina",
+     "paragrafi": [
+      "Atomi in un ordine regolare che si ripete: gran parte dei metalli e i ceramici. I legami sono forti e la resistenza alta {{c:delcurto:17}}.",
+      "Nei metalli le {{t:dislocazioni|difetti del reticolo cristallino che permettono a una parte del cristallo di scorrere sull’altra rompendo pochi legami per volta}} rendono possibile la deformazione plastica, da cui si ottengono lamiere, barre, fili e pezzi stampati. Il reticolo dei ceramici invece non si deforma: dopo la cottura la forma non cambia più {{c:delcurto:17-18}}."
+     ]
+    },
+    {
+     "nome": "Struttura amorfa",
+     "paragrafi": [
+      "Gruppi di atomi o molecole disposti senza ordine e tenuti insieme da legami deboli, per cui le proprietà meccaniche sono più basse. È il caso dei vetri e di alcuni polimeri {{c:delcurto:18}}."
+     ]
+    },
+    {
+     "nome": "Struttura semicristallina",
+     "paragrafi": [
+      "Zone ordinate e zone disordinate convivono, come in molti polimeri. Nessun polimero è del tutto cristallino, ma la cristallinità può superare il 90% {{c:delcurto:18}}.",
+      "Le zone cristalline fondono a una temperatura più alta di quella a cui rammolliscono le amorfe: questi polimeri si usano in un campo di temperature più ampio e sono meno fragili degli amorfi {{c:delcurto:18}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le tre classi principali",
+   "voci": [
+    {
+     "nome": "Metalli",
+     "paragrafi": [
+      "Reticoli cristallini con legame metallico ed elettroni liberi di muoversi {{c:delcurto:19}}.",
+      "Ne derivano alte proprietà meccaniche, grande deformabilità plastica, rottura di solito tenace, facilità di formare leghe, alta conducibilità elettrica e termica e la tipica lucentezza {{c:delcurto:19}}."
+     ]
+    },
+    {
+     "nome": "Polimeri",
+     "paragrafi": [
+      "Lunghe catene di carbonio legate al loro interno da legami covalenti e tra loro solo da legami deboli {{c:delcurto:19-20}}.",
+      "Ne derivano inerzia chimica, leggerezza, isolamento termico ed elettrico, proprietà meccaniche modeste e rammollimento a temperature non alte; si stampano facilmente in forme complesse dopo un riscaldamento moderato {{c:delcurto:20}}."
+     ]
+    },
+    {
+     "nome": "Ceramici",
+     "paragrafi": [
+      "Elementi metallici e non metallici legati in rapporti fissi da legami ionici o covalenti, in reticoli ordinati; il vetro fa eccezione perché è amorfo {{c:delcurto:20-21}}.",
+      "Ne derivano alta resistenza a compressione ma bassa a trazione, isolamento termico ed elettrico, inerzia chimica, resistenza alle alte temperature e rottura fragile. Non si deformano plasticamente: la forma si dà prima della cottura, mentre i vetri si formano ad alta temperatura {{c:delcurto:21}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Metalli, polimeri e ceramici a confronto",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 21
+   },
+   "intro": [
+    "Il confronto è qualitativo: i valori numerici sono nella pagina {{l:proprieta|Le proprietà dei materiali}} {{c:delcurto:21}}."
+   ],
+   "colonne": [
+    "Proprietà",
+    "Metalli",
+    "Polimeri",
+    "Ceramici"
+   ],
+   "righe": [
+    [
+     "Resistenza meccanica",
+     "Alta",
+     "Bassa",
+     "Media"
+    ],
+    [
+     "Tenacità",
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    [
+     "Conducibilità termica",
+     "Media",
+     "Bassa",
+     "Bassa/media"
+    ],
+    [
+     "Conducibilità elettrica",
+     "Alta",
+     "Bassa",
+     "Bassa"
+    ],
+    [
+     "Resistenza ambientale",
+     "Bassa/media",
+     "Media",
+     "Alta"
+    ]
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le risposte",
+   "voci": [
+    {
+     "nome": "La fune della seggiovia",
+     "paragrafi": [
+      "Deve reggere forze molto alte senza rompersi: serve un metallo, che ha solo legami forti. In un polimero le catene si allineerebbero nella direzione del carico e la fune si allungherebbe molto; quella d’acciaio si allunga circa un decimo {{c:delcurto:22}}."
+     ]
+    },
+    {
+     "nome": "La lastra di vetro",
+     "paragrafi": [
+      "I ceramici resistono bene a compressione ma poco a trazione e quindi a flessione. Appoggiata su un gradino, la lastra si flette; non potendo deformarsi plasticamente, l’energia fa propagare le cricche e il vetro si rompe {{c:delcurto:22}}."
+     ]
+    },
+    {
+     "nome": "Pentole e scolapasta",
+     "paragrafi": [
+      "Un polimero non regge la fiamma, che arriva a diverse centinaia di gradi; l’acqua bollente invece non supera i 100 °C, una temperatura che la plastica di uno scolapasta sopporta, e costa meno {{c:delcurto:22-23}}."
+     ]
+    },
+    {
+     "nome": "Il sottopentola",
+     "paragrafi": [
+      "I ceramici isolano il calore perché i loro elettroni sono impegnati nei legami tra gli atomi {{c:delcurto:23}}."
+     ]
+    },
+    {
+     "nome": "Rame e nylon",
+     "paragrafi": [
+      "La corrente è un movimento di elettroni. Nei metalli gli elettroni esterni sono liberi, nei polimeri sono impegnati nei legami covalenti delle catene: salvo casi molto particolari, i polimeri sono isolanti {{c:delcurto:23}}."
+     ]
+    },
+    {
+     "nome": "Metalli lucenti",
+     "paragrafi": [
+      "I metalli assorbono la luce visibile, per questo non sono trasparenti, e la riemettono. Rame e oro assorbono di più il blu e il verde e appaiono rossi, gialli o arancio; argento e alluminio riemettono tutti i colori e appaiono bianco-argento {{c:delcurto:23}}."
+     ]
+    }
+   ]
+  }
+ ]
+}

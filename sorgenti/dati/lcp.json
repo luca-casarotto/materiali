@@ -1,0 +1,332 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il piano non prevedeva dati del Del Curto per gli LCP. Densità, modulo e resistenza vengono dalla riga «Arammide (kevlar)» della Tab. 15.2 (p. 320, controllata sull’immagine): il Kevlar è un LCP solido secondo il Lefteri (p. 108), ma il Del Curto non lo chiama così.",
+  "Le pagine del Del Curto sui cristalli liquidi termocromici (p. 381) e sui vetri PDLC (p. 383) riguardano i cristalli liquidi in genere, non solo gli LCP."
+ ],
+ "slug": "lcp",
+ "nome": "Polimeri a cristalli liquidi",
+ "sigla": "LCP",
+ "nomeOriginale": "Liquid Crystal Polymers (aka Liquid Crystals)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Materiali né solidi né liquidi: allo stato liquido fanno funzionare gli schermi, allo stato solido diventano superfibre fortissime come Vectran® e Kevlar® {{c:lefteri:108}}.",
+ "inBreve": [
+  "L’industria sportiva ha sete di materiali nuovi, che usa sia per costruire la storia di un marchio sia per migliorare le prestazioni. Nella tecnologia Nike Flywire® della scarpa Lunar Racer, l’eroe è Vectran®, una fibra con un quarto del diametro di un capello e, a parità di peso, cinque volte più resistente dell’{{l:acciaio|acciaio}}. Le fibre stanno tra due reti di poliuretano termoplastico e formano una tomaia sottile e traslucida come una seconda pelle {{c:lefteri:108}}.",
+  "Vectran® è un polimero a cristalli liquidi (LCP). Descriverli in breve è difficile, anche perché non sono né solidi né liquidi {{c:lefteri:108}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La doppia natura, fluida e solida, dipende in parte dalla struttura cristallina del solido: i cristalli hanno proprietà diverse lungo assi diversi, cioè sono {{t:anisotropo|che si comporta in modo diverso a seconda della direzione in cui viene sollecitato}}. Le due nature danno materiali molto diversi: allo stato liquido servono negli schermi, allo stato solido diventano superfibre come Vectran® e Kevlar®, note per la resistenza a trazione altissima {{c:lefteri:108}}.",
+   "Si formano con le normali tecniche dei termoplastici e si prestano a forme intricate e sottili: stampati a iniezione scorrono benissimo e riempiono anche sezioni molto sottili {{c:lefteri:108}}.",
+   "I cristalli liquidi cambiano struttura e proprietà ottiche con la temperatura: a una temperatura precisa cambiano colore, dal marrone, il più freddo, al rosso, al verde e al blu, e tornano indietro raffreddandosi. Funzionano tra −20 e +100 °C, non sono tossici, ma richiedono tecniche di produzione particolari, hanno colori poco intensi che chiedono uno sfondo nero e costano abbastanza {{c:delcurto:381}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto resiste una fibra aramidica",
+   "unita": "GPa",
+   "scalaLog": true,
+   "didascalia": "Resistenza a trazione della fibra aramidica (Kevlar®), che appartiene ai polimeri a cristalli liquidi solidi {{c:lefteri:108}}, a confronto con altre fibre di rinforzo, l’acciaio e un tipico polimero {{c:delcurto:320}}. Per i polimeri la barra arriva al valore più alto dell’intervallo. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Fibra aramidica (Kevlar®)",
+     "valore": {
+      "v": "circa 3,5",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 3.5,
+     "evidenzia": true
+    },
+    {
+     "nome": "Fibra di vetro S",
+     "valore": {
+      "v": "circa 3,5",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 3.5
+    },
+    {
+     "nome": "Carbonio (alta resistenza)",
+     "valore": {
+      "v": "circa 3,0",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 3
+    },
+    {
+     "nome": "Fibra di vetro E",
+     "valore": {
+      "v": "circa 2,0",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 2
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "0,4",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     }
+    },
+    {
+     "nome": "Polimeri",
+     "valore": {
+      "v": "0,04–0,08",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 0.08
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,45",
+    "u": "kg/dm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra aramidica (Kevlar®)"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "60–125",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra aramidica (Kevlar®)"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "altissima: a parità di peso cinque volte l’acciaio, per Vectran®",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 108
+    }
+   },
+   "delcurto": {
+    "v": "circa 3,5",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra aramidica (Kevlar®)"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "fragile in una direzione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 108
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "conserva le proprietà alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 108
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza ad abrasione e taglio; ottima stabilità dimensionale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 108
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "i cristalli liquidi cambiano colore con la temperatura",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 381
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "materia prima cara, compensata da costi di produzione più bassi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 109
+    }
+   },
+   "delcurto": {
+    "v": "i cristalli liquidi termocromici sono relativamente costosi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 381
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 108
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "Densità, modulo e resistenza della terza colonna sono quelli della fibra aramidica (Kevlar®), che appartiene ai polimeri a cristalli liquidi solidi {{c:lefteri:108}} {{c:delcurto:320}}."
+ ],
+ "pro": [
+  "È estremamente resistente e leggero {{c:lefteri:108}}.",
+  "Resiste bene agli agenti chimici {{c:lefteri:108}}.",
+  "Si stampa facilmente {{c:lefteri:108}}.",
+  "È riciclabile e adatto al contatto con gli alimenti {{c:lefteri:108}}."
+ ],
+ "contro": [
+  "Forma linee di saldatura deboli {{c:lefteri:108}}.",
+  "Costa relativamente tanto {{c:lefteri:108}}.",
+  "Si trova solo da fornitori specializzati {{c:lefteri:108}}."
+ ],
+ "applicazioni": [
+  "Oltre alle fibre, un uso importante sono gli schermi LCD, dove i cristalli liquidi stanno tra due vetri e una tensione elettrica ne cambia la disposizione; sullo stesso principio funzionano i vetri che diventano opachi a comando. Gli LCP solidi hanno sostituito l’{{l:acciaio-inox|acciaio inossidabile}} in alcuni prodotti medicali, perché reggono la sterilizzazione ad alta temperatura. Servono anche per gli effetti termocromici, superfici che cambiano colore con la temperatura {{c:lefteri:109}}.",
+  "Nei vetri “intelligenti” le particelle di cristalli liquidi sono disperse in una matrice polimerica tra due elettrodi trasparenti: senza corrente diffondono la luce e il vetro è lattiginoso, con la corrente si orientano e il vetro diventa trasparente, senza gradi intermedi. Servono a dividere uffici e case senza togliere luce, e per vetrine, sportelli bancari, uffici postali e gioiellerie {{c:delcurto:383}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione in sezioni sottili",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "filatura di fibre"
+   }
+  ],
+  "fonte": "{{c:lefteri:108}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova da fornitori specializzati; tra i nomi commerciali, Xydar® e Vectra® {{c:lefteri:109}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: la materia prima costa relativamente tanto, ma i costi di produzione sono più bassi {{c:lefteri:109}}.",
+  "**Sostenibilità.** Deriva dal petrolio, quindi a lungo termine non è sostenibile, ma si ricicla {{c:lefteri:109}}."
+ ],
+ "famiglia": "Polimeri a cristalli liquidi: né solidi né liquidi, con proprietà diverse lungo assi diversi {{c:lefteri:108}}."
+}

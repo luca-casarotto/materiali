@@ -1,0 +1,216 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "advanced-ceramics",
+ "titolo": "Ceramici avanzati",
+ "originale": "Mined — Advanced Ceramics",
+ "descrizione": "Allumina, carburi, silice, nitruro di silicio e zirconia: durezza e tenacità.",
+ "sintesi": "Sei ceramici progettati per condizioni estreme: durissimi, resistenti all’usura e alle alte temperature {{c:lefteri:220-231}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Sono materiali di durezza eccellente e resistenti all’usura; diversi resistono anche agli sbalzi di temperatura, come il carburo e il {{l:nitruro-silicio|nitruro di silicio}} {{c:lefteri:221}} {{c:lefteri:223}} {{c:lefteri:229}}. {{l:allumina|Allumina}} e {{l:zirconia|zirconia}} sono ottimi isolanti elettrici {{c:lefteri:221}} {{c:lefteri:231}}.",
+    "I ceramici avanzati sono circa il 5% di tutti i ceramici prodotti {{c:delcurto:175}}. Quelli strutturali lavorano in ambienti erosivi, corrosivi o molto caldi, e sono promettenti per motori di auto, veicoli aerospaziali e generatori {{c:delcurto:186}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le sei schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:220-231}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto resistono alle cricche",
+   "unita": "MPa·m½",
+   "scalaLog": true,
+   "didascalia": "Tenacità a frattura KIC di vetro, ceramici convenzionali, ceramici rinforzati (con particelle, fibre o whisker, oppure per trasformazione di fase) e metalli; dove la fonte dà un intervallo la barra arriva al valore più alto. I ceramici rinforzati restano molto meno tenaci dei metalli, ma migliorano molto rispetto a quelli convenzionali {{c:delcurto:186}}.",
+   "voci": [
+    {
+     "nome": "Vetro",
+     "valore": {
+      "v": "1",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     }
+    },
+    {
+     "nome": "Ceramici convenzionali",
+     "valore": {
+      "v": "3–4",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 4
+    },
+    {
+     "nome": "Compositi con particelle",
+     "valore": {
+      "v": "4–6",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 6
+    },
+    {
+     "nome": "Con trasformazione di fase",
+     "valore": {
+      "v": "6–15",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 15
+    },
+    {
+     "nome": "Compositi con fibre",
+     "valore": {
+      "v": "8–10",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 10
+    },
+    {
+     "nome": "Compositi con whisker",
+     "valore": {
+      "v": "10–25",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 25
+    },
+    {
+     "nome": "Leghe di alluminio",
+     "valore": {
+      "v": "30–45",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 45
+    },
+    {
+     "nome": "Acciai",
+     "valore": {
+      "v": "60–150",
+      "u": "MPa·m½",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 186
+      }
+     },
+     "numero": 150
+    }
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Costo",
+   "colonne": [
+    "Materiale",
+    "Costo"
+   ],
+   "intro": [
+    "La fonte dà un prezzo al kg solo per due dei sei materiali {{c:lefteri:221}} {{c:lefteri:225}}."
+   ],
+   "righe": [
+    {
+     "slug": "allumina",
+     "nome": "Allumina",
+     "celle": [
+      {
+       "v": "3,20",
+       "u": "£/kg",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 221
+       }
+      }
+     ]
+    },
+    {
+     "slug": "carburo-silicio",
+     "nome": "Carburo di silicio",
+     "celle": [
+      {
+       "v": "n.d."
+      }
+     ]
+    },
+    {
+     "slug": "carburo-boro",
+     "nome": "Carburo di boro",
+     "celle": [
+      {
+       "v": "50",
+       "u": "£/kg",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 225
+       }
+      }
+     ]
+    },
+    {
+     "slug": "silice",
+     "nome": "Silice",
+     "celle": [
+      {
+       "v": "n.d."
+      }
+     ]
+    },
+    {
+     "slug": "nitruro-silicio",
+     "nome": "Nitruro di silicio",
+     "celle": [
+      {
+       "v": "n.d."
+      }
+     ]
+    },
+    {
+     "slug": "zirconia",
+     "nome": "Zirconia",
+     "celle": [
+      {
+       "v": "n.d."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Dove si trovano",
+   "paragrafi": [
+    "I ceramici avanzati si trovano nelle valvole dei rubinetti e nelle penne a sfera; i ceramici piezoelettrici generano la scintilla degli accendini {{c:delcurto:187}}. Lo zaffiro, allumina cristallina, protegge le finestre dei lettori di codici a barre {{c:delcurto:189}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "Del Curto p. 186: la tenacità è scritta in MPa × m^−1/2; l’unità corretta è MPa·m^1/2 e si mostra così."
+ ]
+}

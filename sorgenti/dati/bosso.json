@@ -1,0 +1,329 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina il bosso: la sua colonna è n.d."
+ ],
+ "slug": "bosso",
+ "nome": "Bosso",
+ "sigla": "",
+ "nomeOriginale": "Boxwood (Buxus sempervirens)",
+ "sintesi": "Pesante, a grana fine color arancio bruciato, ottimo da intagliare e tornire: il legno del pettine, ma solo per piccoli oggetti {{c:lefteri:44}} {{c:lefteri:45}}.",
+ "inBreve": [
+  "Alcuni materiali entrano in un libro perché affascinano, altri perché sono nella tavolozza standard del designer, altri perché indicano scenari futuri, altri per un matrimonio riuscito tra materiale e prodotto. Il bosso è qui per un prodotto: il pettine {{c:lefteri:44}}.",
+  "I pettini sono stati fatti in materiali simbolici di ogni epoca: metalli preziosi come l’{{l:argento|argento}}, poi l’{{l:alluminio|alluminio}} quando arrivò sul mercato a fine Ottocento, la tartaruga e l’{{l:acetato-cellulosa|acetato di cellulosa}} che la imita, fino ai semplici pettini di bosso della cultura giapponese {{c:lefteri:44}}.",
+  "Un buon pettine chiede morbidezza e calore in mano e flessibilità, per non rompersi sciogliendo i nodi; i dettagli sono così fini che ogni errore di materiale o di produzione si vede. Il bosso, con la sua grana fine color arancio bruciato, è il legno perfetto per un pettine {{c:lefteri:44}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È relativamente pesante, 885 kg/m³, con grana chiara e regolare; è ideale da intagliare, si tornisce bene, dà una finitura fine ed è flessibile {{c:lefteri:45}}.",
+   "Non supera mai le dimensioni di un piccolo albero o di un cespuglio: le tavole sono piccole e non adatte ai mobili grandi, ma perfette per oggetti piccoli come il pettine {{c:lefteri:44}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre latifoglie",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei tredici legni di latifoglia {{c:lefteri:25-49}}. Per il teak la barra arriva al valore più alto dell’intervallo. Per la balsa le due fonti non coincidono, e compaiono entrambe {{cv:lefteri:47}} {{cv:delcurto:231}}.",
+   "voci": [
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     }
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     }
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Balsa (2015)",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     },
+     "numero": 200
+    },
+    {
+     "nome": "Balsa (2014)",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "885",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 45
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "buona flessibilità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 45
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grana fine, arancio bruciato; finitura fine",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "44-45"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "caro tra i legni, per scarsità e crescita lenta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 45
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È ideale per intaglio e tornitura {{c:lefteri:44}}.",
+  "Si rifinisce bene {{c:lefteri:44}}.",
+  "È flessibile {{c:lefteri:44}}."
+ ],
+ "contro": [
+  "Va bene solo per piccoli oggetti {{c:lefteri:44}}.",
+  "Cresce lentamente {{c:lefteri:44}}."
+ ],
+ "applicazioni": [
+  "Peso, densità della grana e facilità d’intaglio lo portano verso piccoli prodotti: righe e strumenti di misura, scatoline, pezzi degli scacchi e strumenti musicali {{c:lefteri:45}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "intaglio"
+   },
+   {
+    "nome": "tornitura"
+   }
+  ],
+  "fonte": "{{c:lefteri:44}} {{c:lefteri:45}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Ha diverse origini, che ne cambiano il nome: iraniano, persiano, turco {{c:lefteri:45}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. I pettini costano per l’intaglio delicato e la bellezza storica; il materiale costa meno di tartaruga o avorio, usati per lo stesso scopo, ma tra i legni è caro, perché è sempre più scarso e cresce lentamente {{c:lefteri:45}}.",
+  "**Sostenibilità.** Cresce lentamente, ma non compare nella lista CITES delle specie minacciate {{c:lefteri:44}}."
+ ],
+ "famiglia": "Legni di latifoglia, detti legni duri: vengono dalle angiosperme e sono il 60% della produzione mondiale di legno {{c:delcurto:227}}."
+}

@@ -1,0 +1,122 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "glass",
+ "titolo": "Vetri",
+ "originale": "Mined — Glass",
+ "descrizione": "Vetro sodico-calcico, borosilicato, al piombo, alluminosilicato e quarzo: composizione, shock termico, proprietà ottiche.",
+ "sintesi": "Quattro vetri e un cristallo: dal vetro comune delle finestre a quello sottile e antigraffio degli schermi, fino al quarzo piezoelettrico {{c:lefteri:232-241}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Il vetro è un materiale {{t:amorfo|con atomi o catene disposti senza un ordine regolare}} {{c:delcurto:192}}. È fatto soprattutto di {{l:silice|silice}}, circa il 75% nei vetri comuni, a cui si aggiungono ossidi che ne cambiano le proprietà {{c:delcurto:194}}.",
+    "Ha un modulo elastico di 60–90 GPa e una resistenza a trazione molto variabile, da 14 a 175 MPa {{c:delcurto:201}}. Nei vetri comuni l’indice di rifrazione è circa 1,51 e aumenta con gli ioni di metalli pesanti, come nei vetri al piombo {{c:delcurto:205}}.",
+    "Il {{l:quarzo-piezo|quarzo piezoelettrico}} è un cristallo naturale: genera una carica elettrica quando viene deformato e cambia forma quando è attraversato da una corrente {{c:lefteri:240-241}}. Lo stesso effetto, nei ceramici piezoelettrici, accende gli accendini {{c:delcurto:187}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le cinque schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:232-241}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto resistono agli sbalzi di temperatura",
+   "unita": "°C",
+   "didascalia": "Resistenza agli shock termici di tre tipi di vetro {{c:delcurto:203}}. Il vetro sodico-calcico resiste poco agli sbalzi; il borosilicato molto di più {{c:lefteri:233}} {{c:lefteri:235}}.",
+   "voci": [
+    {
+     "nome": "Sodico-calcico",
+     "valore": {
+      "v": "50",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Borosilicato",
+     "valore": {
+      "v": "150",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Di silice",
+     "valore": {
+      "v": "1000",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Tipi di vetro e loro usi",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 195
+   },
+   "colonne": [
+    "Vetro",
+    "Caratteristica",
+    "Applicazioni"
+   ],
+   "righe": [
+    [
+     "Sodico-calcico",
+     "basso costo, lavorabilità",
+     "finestre, contenitori, lampadine"
+    ],
+    [
+     "Di silice",
+     "dilatazione termica bassissima",
+     "vetrerie tecniche (Vycor)"
+    ],
+    [
+     "Al borosilicato",
+     "dilatazione termica bassa",
+     "Pyrex"
+    ],
+    [
+     "Al piombo",
+     "alto indice di rifrazione",
+     "cristalleria, schermi per radiazioni"
+    ],
+    [
+     "Allumino-boro-silicato",
+     "elevata resistenza chimica",
+     "contenitori per farmaci e profumi"
+    ]
+   ],
+   "note": [
+    "Il vetro sodico-calcico ammorbidisce a temperature basse e in pratica non si usa sopra i 300 °C; il vetro di silice arriva fino a 1000 °C ma è difficile e costoso da lavorare {{c:delcurto:195}}."
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Vetro sottile e vetri di sicurezza",
+   "paragrafi": [
+    "Il {{l:alluminosilicato|vetro alluminosilicato}} resiste molto ai graffi, è robusto e si può fare più sottile; si trova solo in lastre {{c:lefteri:238}}. Il {{l:vetro-piombo|vetro al piombo}} è tra i più pesanti, ha un alto indice di rifrazione ed è abbastanza tenero da incidere {{c:lefteri:237}}.",
+    "Contro la fragilità si usano i vetri di sicurezza – armati, temprati o stratificati – che resistono meglio e si rompono in modo meno pericoloso {{c:delcurto:202}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "Del Curto p. 194: i vetri comuni hanno «circa il 75%» di silice, mentre la Tab. 9.1 (p. 195) dà 65–73% per i sodico-calcici; nel sito resta il «circa 75%» del testo.",
+  "Del Curto Tab. 9.3 (p. 203): dilatazione del vetro di silice 5,5·10⁻⁶ contro 3,3 del borosilicato, mentre il testo (p. 195) dice che la silice ha il coefficiente più basso: valore non usato."
+ ]
+}

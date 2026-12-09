@@ -1,0 +1,194 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il prezzo è al metro quadrato, non al chilo, e si riferisce a un prodotto commerciale (Bark Cloth®). Il Del Curto parla della corteccia solo come parte del tronco (p. 227)."
+ ],
+ "slug": "corteccia",
+ "nome": "Corteccia",
+ "sigla": "",
+ "nomeOriginale": "Tree Bark",
+ "sintesi": "Un tessuto ricavato dalla corteccia interna di un albero dell’Uganda: cellulosa pura, senza additivi, tra carta, cuoio e lino {{c:lefteri:52}}.",
+ "inBreve": [
+  "La pelle di un albero è un punto di partenza insolito per un nuovo materiale, ma allargando la rete con cui raccogliamo gli ingredienti della natura scopriamo nuovi modi di usare materiali che esistono già. Questa alternativa ai tessuti tradizionali ha una texture croccante, a metà tra carta, cuoio e lino {{c:lefteri:52}}.",
+  "Per capirla bisogna partire dalla produzione. La corteccia viene dalla parte interna del Mutaba, raccolta in aziende agricole certificate in Uganda: è un velo di rafia senza additivi, quindi {{l:cellulosa|cellulosa}} pura. Ogni pezzo è unico e lavorato a mano, con un procedimento simile alla decorticazione della quercia da sughero {{c:lefteri:52}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È organica al 100%; resiste allo strappo contro la direzione della fibra, all’abrasione e all’acqua; ogni pezzo è unico {{c:lefteri:53}}.",
+   "Staccata dall’albero, la corteccia si ammorbidisce bollendola e si batte con mazzuoli di legno per stenderla e lisciarla; l’albero impiega circa un anno a rifarla. Si taglia, si confeziona e si lamina come gli altri tessuti {{c:lefteri:52}}.",
+   "Nel tronco la corteccia è lo strato esterno che avvolge la parte legnosa {{c:delcurto:227}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla corteccia al tessuto",
+   "didascalia": "Come si ottiene il tessuto di corteccia, dalla raccolta alla ricrescita sull’albero {{c:lefteri:52}}.",
+   "passi": [
+    {
+     "titolo": "Raccolta",
+     "testo": "si stacca la corteccia interna del Mutaba"
+    },
+    {
+     "titolo": "Bollitura",
+     "testo": "la corteccia si ammorbidisce"
+    },
+    {
+     "titolo": "Battitura",
+     "testo": "con mazzuoli di legno: si stende e liscia"
+    },
+    {
+     "titolo": "Tessuto",
+     "testo": "si lavora come gli altri tessuti"
+    },
+    {
+     "titolo": "Ricrescita",
+     "testo": "l’albero rifà la corteccia in circa un anno"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resiste allo strappo contro la fibra",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 53
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste all’abrasione e all’acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 53
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "ogni pezzo è unico; texture tra carta, cuoio e lino",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "52-53"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "21",
+    "u": "£/m²",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 53
+    },
+    "nota": "per il Bark Cloth®"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:52}}.",
+  "Resiste allo strappo {{c:lefteri:52}}.",
+  "Resiste all’acqua {{c:lefteri:52}}.",
+  "È organica al 100% e sostenibile {{c:lefteri:52}}."
+ ],
+ "contro": [
+  "Costa relativamente cara {{c:lefteri:52}}.",
+  "Si trova solo presso fornitori specializzati {{c:lefteri:52}}."
+ ],
+ "applicazioni": [
+  "Si usa nella moda per borse, scarpe e cappelli; negli interni per tende e rivestimenti murali; poi per mobili e lampade. Riveste finiture e sedili delle auto e si sperimenta come pannello frontale di prodotti elettronici {{c:lefteri:53}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "taglio e confezione come un tessuto"
+   },
+   {
+    "nome": "laminazione",
+    "gemello": "laminazione-compositi"
+   }
+  ],
+  "fonte": "{{c:lefteri:52}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Questo materiale viene da aziende certificate in Uganda ed è venduto da BarkTex® {{c:lefteri:53}}.",
+  "**Costo.** Il Bark Cloth® costa circa 27,42 €/m², con fogli di circa 2 × 3 m e spessori da 0,5 a 2 mm {{c:lefteri:53}}.",
+  "**Sostenibilità.** Si produce senza sostanze chimiche e, secondo il produttore, è organico al 100%. La decorticazione si può fare solo con le giuste condizioni di pioggia, sole e stagione {{c:lefteri:52}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

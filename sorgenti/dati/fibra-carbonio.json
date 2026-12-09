@@ -1,0 +1,330 @@
+{
+ "tipo": "scheda",
+ "slug": "fibra-carbonio",
+ "nome": "Fibra di carbonio",
+ "sigla": "",
+ "nomeOriginale": "Carbon Fibre",
+ "sintesi": "Filamenti neri e lucenti di carbonio, leggeri e resistentissimi a trazione: con le resine formano compositi più resistenti dell’acciaio, simbolo di alta tecnologia e di lusso {{c:lefteri:190}} {{c:delcurto:320}}.",
+ "inBreve": [
+  "Il carbonio esiste in forma cristallina e amorfa, e questo spiega come da una sola sostanza nascano materiali dalle proprietà opposte, dalla {{l:grafite|grafite}} alla fibra di carbonio {{c:lefteri:190}}.",
+  "Pur venendo dallo stesso elemento del diamante, la fibra di carbonio è uno dei nuovi materiali artificiali high-tech, associato al lusso e all’alta gamma. I suoi filamenti neri e lucenti contengono circa il 90% di carbonio; il fascino viene dal bel disegno della trama e dall’alta resistenza a trazione {{c:lefteri:190}}.",
+  "Le fibre di carbonio sono uno dei rinforzi dei materiali compositi a matrice polimerica: con loro si ottengono caratteristiche superiori a quelle dell’{{l:acciaio|acciaio}} {{c:delcurto:320}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "A differenza della grafite, fatta di strati sovrapposti come una rete da pollaio, la fibra di carbonio è fatta di nastri di atomi di carbonio allineati lungo l’asse della fibra: da qui la sua grande resistenza {{c:lefteri:190}}.",
+   "La resistenza a trazione non è la stessa nelle due fonti: un capello umano arriva a 380 MPa, la fibra di carbonio a 4137 MPa, una delle più alte tra i materiali d’uso comune {{cv:lefteri:190}}; per l’altra fonte le fibre ad alta resistenza arrivano a circa 3,0 GPa e quelle ad alto modulo a 1,2–2,2 GPa, contro 0,4 GPa dell’acciaio {{cv:delcurto:320}}.",
+   "Le fibre restano elastiche fino alla rottura, che è sempre di tipo fragile {{c:delcurto:321}}. Nei compositi contano soprattutto i valori di modulo e resistenza rapportati alla densità: proprietà specifiche più alte danno, a pari prestazioni, un pezzo più leggero {{c:delcurto:321}}. I compositi sono {{t:anisotropo|che si comporta in modo diverso a seconda della direzione in cui viene sollecitato}} {{c:delcurto:320}}: caricati fuori dalla direzione delle fibre perdono rigidezza, tanto più quanto più le fibre sono rigide, come nel composito di fibra di carbonio e resina epossidica; per questo in progetto bisogna prevedere la direzione dei carichi e controllare l’orientamento delle fibre {{c:delcurto:324}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Rigidità delle fibre di rinforzo",
+   "unita": "GPa",
+   "didascalia": "Modulo elastico delle fibre più usate come rinforzo dei compositi, con l’acciaio per confronto {{c:delcurto:320}}. Dove la fonte dà un intervallo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Carbonio ad alto modulo",
+     "valore": {
+      "v": "400–800",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "evidenzia": true,
+     "numero": 800
+    },
+    {
+     "nome": "Carbonio ad alta resistenza",
+     "valore": {
+      "v": "250",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "210",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     }
+    },
+    {
+     "nome": "Arammide (kevlar)",
+     "valore": {
+      "v": "60–125",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     },
+     "numero": 125
+    },
+    {
+     "nome": "Vetro S",
+     "valore": {
+      "v": "85",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     }
+    },
+    {
+     "nome": "Vetro E",
+     "valore": {
+      "v": "76",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 320
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "noteProprieta": [
+  "Nella terza colonna alcuni valori riguardano la fibra e altri il composito di fibra di carbonio e resina: la nota di ogni cella lo indica {{c:delcurto:320}} {{c:delcurto:30-46}}."
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "relativamente leggera",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 190
+    }
+   },
+   "delcurto": {
+    "v": "1,8–2,8",
+    "u": "kg/dm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra: 2,8 ad alta resistenza, 1,8 ad alto modulo"
+   },
+   "perIlProgetto": "Nel composito con resina la densità scende a 1,6 kg/dm³ {{c:delcurto:30}}."
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "buona rigidezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 191
+    }
+   },
+   "delcurto": {
+    "v": "250–800",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra: 250 ad alta resistenza, 400–800 ad alto modulo; il composito 110 GPa {{c:delcurto:36}}"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "4137",
+    "u": "MPa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 190
+    },
+    "nota": "a trazione"
+   },
+   "delcurto": {
+    "v": "1,2–3,0",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 320
+    },
+    "nota": "fibra: circa 3,0 ad alta resistenza, 1,2–2,2 ad alto modulo; il composito 800 MPa {{c:delcurto:36}}"
+   },
+   "perIlProgetto": "È quattro volte più resistente dell’acciaio ad alta resistenza {{c:lefteri:191}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,3",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "10",
+    "u": "MPa√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 191
+    }
+   },
+   "delcurto": {
+    "v": "180",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "scarso isolante",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 44
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "chimicamente inerte; resiste agli agenti chimici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 191
+    }
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "filamenti neri e lucenti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 190
+    }
+   },
+   "delcurto": {
+    "v": "opaco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    },
+    "nota": "composito"
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "22,60",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 191
+    }
+   },
+   "delcurto": {
+    "v": "60",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 32
+    },
+    "nota": "composito; 96 €/dm³"
+   },
+   "perIlProgetto": "Il composito con fibre di carbonio è il più costoso dei dodici materiali di riferimento {{c:delcurto:32}}."
+  }
+ ],
+ "pro": [
+  "È relativamente leggera {{c:lefteri:190}}.",
+  "Ha un’alta resistenza a trazione {{c:lefteri:190}}.",
+  "Resiste alle alte temperature {{c:lefteri:190}}.",
+  "È chimicamente inerte, ha basso attrito e non è tossica {{c:lefteri:191}}."
+ ],
+ "contro": [
+  "Le possibilità di riciclo sono limitate {{c:lefteri:190}}.",
+  "La rottura è fragile {{c:delcurto:321}}."
+ ],
+ "applicazioni": [
+  "Gli usi vanno dal banale, come i sedili dei WC, ai telai delle auto di Formula 1; e poi penne «esclusive», racchette da tennis, canne da pesca e applicazioni industriali per l’aviazione {{c:lefteri:191}}.",
+  "Nelle costruzioni aerospaziali si usano laminati di strati di fibre di carbonio impregnati di resina, a volte accoppiati a strati metallici, per resistere bene a fatica e ai danneggiamenti {{c:delcurto:329}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "tessitura",
+    "gemello": "tessitura"
+   },
+   {
+    "nome": "avvolgimento di filamenti",
+    "gemello": "avvolgimento-filamenti"
+   },
+   {
+    "nome": "pultrusione"
+   },
+   {
+    "nome": "stampaggio in autoclave"
+   }
+  ],
+  "fonte": "{{c:lefteri:190}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È ampiamente disponibile {{c:lefteri:191}}.",
+  "**Costo.** 29,50 €/kg {{c:lefteri:191}}. Il composito con fibre di carbonio costa 60 €/kg, cioè 96 €/dm³ {{c:delcurto:32}}.",
+  "**Sostenibilità.** L’alto rapporto tra resistenza e peso permette di alleggerire molti prodotti, soprattutto nell’aviazione e nei trasporti, con risparmi di carburante. Il problema di ogni composito è il riciclo: separarne i componenti è difficile, anche se ci sono sempre più aziende in grado di farlo, e poche riciclano le fibre di carbonio {{c:lefteri:190}}."
+ ],
+ "conflitti": [
+  "resistenza a trazione della fibra di carbonio: 4137 MPa (lefteri p. 190) | circa 3,0 GPa ad alta resistenza, 1,2–2,2 GPa ad alto modulo (delcurto p. 320)"
+ ],
+ "dubbi": [],
+ "famiglia": "Qui è tra i metalli non ferrosi; in un’altra classificazione le fibre di carbonio sono un rinforzo dei materiali compositi {{c:delcurto:320}}."
+}

@@ -1,0 +1,211 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "softwood",
+ "titolo": "Legni di conifera",
+ "originale": "Grown — Softwood",
+ "descrizione": "I legni di conifera: densità, costo, provenienza e il rapporto con l’acqua.",
+ "sintesi": "Cinque legni di densità medio-bassa, facili da trovare e in genere a prezzo moderato {{c:lefteri:14-23}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "I legni di conifera sono detti anche legni dolci e coprono circa il 40% della produzione mondiale di legno {{c:delcurto:227}}. Il nome indica l’origine botanica, non la durezza: il {{l:tasso|tasso}}, una conifera, è più duro di alcuni legni di latifoglia come la {{l:balsa|balsa}} {{c:delcurto:227}}.",
+    "Le densità vanno da circa 380 kg/m³ del {{l:cedro-rosso|cedro rosso}} ai 670 kg/m³ del tasso, che è duro ed elastico {{c:lefteri:15}} {{c:lefteri:23}}. Pino e douglas sono legni da lavoro: il primo è facile da lavorare e si ritira poco, il secondo è rigido e resiste bene a compressione e flessione {{c:lefteri:17}} {{c:lefteri:19}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le cinque schede",
+   "intro": [
+    "Ogni legno ha la sua scheda {{c:lefteri:14-23}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto pesano",
+   "unita": "kg/m³",
+   "didascalia": "Densità di ciascun legno. Per il pino la fonte dà un intervallo: la barra arriva al valore più alto {{c:lefteri:14-23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     }
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     }
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Costo e provenienza",
+   "colonne": [
+    "Legno",
+    "Costo",
+    "Provenienza"
+   ],
+   "intro": [
+    "Per i legni la fonte non dà prezzi al kg, ma indicazioni da usare per confronto {{c:lefteri:14-23}}."
+   ],
+   "righe": [
+    {
+     "slug": "cedro-rosso",
+     "nome": "Cedro rosso",
+     "celle": [
+      {
+       "v": "prezzo moderato, facile da trovare",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 15
+       }
+      },
+      {
+       "v": "soprattutto USA orientali e Canada; Uganda, Kenya, Tanzania",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 15
+       }
+      }
+     ]
+    },
+    {
+     "slug": "pino",
+     "nome": "Pino",
+     "celle": [
+      {
+       "v": "in genere prezzo moderato",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 17
+       }
+      },
+      {
+       "v": "Canada, USA, Regno Unito, Europa, Scandinavia; più il clima è freddo, più la crescita è lenta e la qualità alta",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 17
+       }
+      }
+     ]
+    },
+    {
+     "slug": "douglas",
+     "nome": "Douglas",
+     "celle": [
+      {
+       "v": "prezzo moderato rispetto ad altri legnami",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 19
+       }
+      },
+      {
+       "v": "soprattutto USA e Canada",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 19
+       }
+      }
+     ]
+    },
+    {
+     "slug": "pioppo",
+     "nome": "Pioppo",
+     "celle": [
+      {
+       "v": "relativamente economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 21
+       }
+      },
+      {
+       "v": "Europa, USA, Canada",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 21
+       }
+      }
+     ]
+    },
+    {
+     "slug": "tasso",
+     "nome": "Tasso",
+     "celle": [
+      {
+       "v": "prezzo ragionevole; i pezzi grandi sono rari e possono costare cari",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 23
+       }
+      },
+      {
+       "v": "Europa, Scandinavia, Algeria, Asia Minore, Himalaya, Birmania",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 23
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Il legno e l’acqua",
+   "paragrafi": [
+    "Il legno assorbe e cede acqua all’ambiente. Le sue proprietà si misurano di solito a un’umidità del 12%; sotto il {{t:punto di saturazione delle fibre|umidità, circa il 30%, sotto la quale l’acqua resta solo nelle pareti delle cellule}} il legno cambia dimensioni quando si asciuga o si bagna {{c:delcurto:228}}.",
+    "Il legno appena tagliato può contenere dal 60 al 200% di acqua rispetto al peso secco {{c:delcurto:228}}. Funghi e insetti lo attaccano più facilmente quando è umido: sotto il 20% di umidità il rischio di degrado biologico è basso {{c:delcurto:233}}."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "tipo": "scheda",
+ "slug": "grafite",
+ "nome": "Grafite",
+ "sigla": "",
+ "nomeOriginale": "Graphite",
+ "sintesi": "Una forma del carbonio fatta di strati sovrapposti: scivolosa, conduttrice e resistente al calore, dalla mina delle matite agli attrezzi sportivi {{c:lefteri:192}}.",
+ "inBreve": [
+  "Come può un materiale avere usi high-tech, come negli articoli sportivi, ed essere così scivoloso da fare la mina di una matita? Che la mina sia di piombo è un errore comune: è di grafite {{c:lefteri:192}}.",
+  "Grafite, {{l:fibra-carbonio|fibra di carbonio}} e diamante sono {{t:allotropi|forme diverse dello stesso elemento, con strutture atomiche diverse: grafite, fibra di carbonio e diamante sono allotropi del carbonio}} del carbonio: strutture atomiche diverse dello stesso elemento. Grafite e diamante mostrano bene quanto la struttura conti per le proprietà {{c:lefteri:192}}.",
+  "Pur essendo fatta solo di carbonio, in un’altra classificazione la grafite, come il diamante, è un materiale ceramico {{c:delcurto:172}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La durezza estrema del diamante viene dalla sua struttura tetraedrica; la grafite invece è fatta di strati, come reti da pollaio sovrapposte. È questa struttura a strati a renderla scivolosa: tre milioni di strati fanno un millimetro {{c:lefteri:192}}.",
+   "È un allotropo nero argenteo, scivoloso, con riflessi metallici, e ha tre forme principali: la grafite in scaglie, cristallina; quella amorfa, tenera e non cristallina; quella sintetica, la più usata commercialmente {{c:lefteri:192}}.",
+   "Conduce molto bene l’elettricità: basta tracciare una linea a matita tra due contatti per chiudere un circuito, l’idea di una lampada del designer Paul Cocksedge {{c:lefteri:192}}. Come il diamante, conduce il calore quanto i metalli o più {{c:delcurto:44}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costa la grafite rispetto agli altri metalli non ferrosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei metalli non ferrosi meno costosi, esclusi oro, argento e platino {{c:lefteri:167-193}}. Dove la fonte dà un intervallo la barra arriva al valore più alto; i prezzi di peltro e nichel sono da verificare. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Neodimio",
+     "valore": {
+      "v": "51",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 185
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Fibra di carbonio",
+     "valore": {
+      "v": "22,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 191
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "22",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 187
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "13,80",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "4,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 169
+      }
+     }
+    },
+    {
+     "nome": "Grafite",
+     "valore": {
+      "v": "0,32–2,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 193
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Leghe di magnesio",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Ottone e bronzo",
+     "valore": {
+      "v": "2,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 167
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "1,15",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 189
+      }
+     }
+    },
+    {
+     "nome": "Cromo",
+     "valore": {
+      "v": "0,36",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 171
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "buona rigidezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alto rapporto resistenza/peso; resiste a compressione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "si sfalda e si rompe; assorbe bene l’energia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "3000",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    },
+    "nota": "resistenza alla temperatura"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "paragonabile o superiore a quella dei metalli",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 44
+    },
+    "nota": "detto di grafite e diamante"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "chimicamente inerte; alta resistenza agli agenti chimici e agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "nero argenteo, con riflessi metallici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 192
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "0,32–2,60",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 193
+    },
+    "nota": "varia con il tipo"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Conduce bene l’elettricità {{c:lefteri:192}}.",
+  "Ha un alto rapporto tra resistenza e peso {{c:lefteri:192}}.",
+  "Resiste bene agli agenti chimici {{c:lefteri:192}}.",
+  "Resiste bene agli shock termici {{c:lefteri:192}}.",
+  "Ha basso attrito ed è autolubrificante {{c:lefteri:192}}."
+ ],
+ "contro": [
+  "La sua produzione pone problemi ambientali {{c:lefteri:192}}.",
+  "Tende a sfaldarsi e a rompersi {{c:lefteri:192}}."
+ ],
+ "applicazioni": [
+  "Al livello più semplice è la mina delle matite, dove morbidezza e scivolosità lasciano una traccia sulla carta; la struttura a lamelle ne fa anche un buon lubrificante, soprattutto ad alte temperature. Al livello più avanzato si usa negli attrezzi sportivi, come mazze da golf e racchette, per l’ottimo rapporto resistenza/peso e il forte assorbimento di energia, e nelle batterie agli ioni di litio, sempre più importanti per i veicoli elettrici {{c:lefteri:193}}.",
+  "Ne derivano il grafene, un singolo strato di grafite, che ha valso il premio Nobel per la fisica del 2010 ad Andre Geim e Konstantin Novoselov dell’Università di Manchester, e la grafite pirolitica, che levita sopra magneti potenti {{c:lefteri:193}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio"
+   },
+   {
+    "nome": "sinterizzazione"
+   },
+   {
+    "nome": "uso in polvere come lubrificante o come additivo di metalli e plastiche"
+   }
+  ],
+  "fonte": "{{c:lefteri:192}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La Cina è di gran lunga il primo produttore; altri paesi produttori sono Ucraina, Brasile, Russia, Canada, India, Zimbabwe, Norvegia, Mozambico, Sri Lanka, Germania e Madagascar {{c:lefteri:193}}.",
+  "**Costo.** Varia con il tipo, ma in genere va da 0,42–3,39 €/kg {{c:lefteri:193}}.",
+  "**Sostenibilità.** Se non sono gestiti bene, gli impianti di lavorazione della grafite possono inquinare l’aria e, con le polveri disperse, contaminare il suolo di metalli pesanti. La grafite si può riciclare ed è tra i materiali studiati per le energie alternative {{c:lefteri:192}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Qui è tra i metalli non ferrosi; in un’altra classificazione grafite e diamante sono ceramici, pur essendo fatti solo di carbonio {{c:delcurto:172}}."
+}

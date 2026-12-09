@@ -1,0 +1,41 @@
+{
+ "tipo": "sezione",
+ "slug": "oil-based",
+ "titolo": "Materiali da petrolio",
+ "originale": "Oil-based",
+ "descrizione": "Le plastiche da petrolio usate nel design: polimeri di largo consumo e polimeri tecnici.",
+ "sintesi": "Nell’ultimo secolo le plastiche hanno cambiato il mondo più di ogni altro materiale: si possono produrre in miliardi di pezzi identici, quasi sempre iniettando un fuso caldo in stampi di acciaio {{c:lefteri:97}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa sono",
+   "paragrafi": [
+    "Le plastiche hanno funzioni pratiche ed essenziali: organi artificiali in medicina, parti leggere per i trasporti, l’ammortizzazione sotto una scarpa da corsa, la trasparenza di una sedia {{c:lefteri:97}}.",
+    "Sono anche associate a discariche piene di rifiuti e a impianti inquinanti; man mano che si conoscono meglio, però, nascono nuove versioni e nuovi modi di riciclarle {{c:lefteri:97}}.",
+    "Di solito le plastiche si definiscono come derivate dal petrolio, ma la definizione è sempre meno precisa: esistono plastiche da fonti nuove, come l’{{l:olio-ricino|olio di ricino}}, che si trova tra i {{l:plant|materiali di origine vegetale}} {{c:lefteri:97}}. Questa sezione raccoglie le plastiche da petrolio usate oggi nel design {{c:lefteri:97}}."
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Termoplastici e termoindurenti",
+   "paragrafi": [
+    "I {{t:termoplastici|plastiche che si possono fondere di nuovo}} si possono rifondere; i {{t:termoindurenti|plastiche che, una volta formate, non si possono più fondere}} no, e per questo non si possono riciclare {{c:lefteri:97}}.",
+    "La differenza sta nella struttura. Nei polimeri termoplastici ogni catena è separabile dalle altre; nei polimeri reticolati le catene sono unite da legami chimici forti, che fanno da ponte tra l’una e l’altra {{c:delcurto:247}}."
+   ]
+  },
+  {
+   "tipo": "collegamenti",
+   "titolo": "Le due sottocategorie",
+   "voci": [
+    {
+     "slug": "commodity-polymers",
+     "testo": "Le plastiche più diffuse negli oggetti di tutti i giorni, insieme alle schiume da imballaggio {{c:lefteri:140-157}}."
+    },
+    {
+     "slug": "engineering-polymers",
+     "testo": "Ventuno polimeri, dall’{{l:abs|ABS}} al {{l:peek|PEEK}}, apprezzati per qualità come tenacità, resistenza al calore, trasparenza o basso attrito {{c:lefteri:98-139}}."
+    }
+   ]
+  }
+ ]
+}

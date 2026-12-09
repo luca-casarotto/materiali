@@ -1,0 +1,292 @@
+{
+ "tipo": "scheda",
+ "slug": "acciaio-inox",
+ "nome": "Acciaio inossidabile",
+ "sigla": "inox",
+ "nomeOriginale": "Stainless Steel",
+ "sintesi": "Un acciaio al cromo, spesso con nichel, che non arrugginisce: tenace, lucidabile a specchio e resistente al calore, ma più costoso e difficile da lavorare a freddo {{c:lefteri:198-199}}.",
+ "inBreve": [
+  "Usare l’acciaio inossidabile per il retro di un lettore musicale fu una scelta audace: è bello, ma si ammacca e si graffia facilmente. Quel materiale «vero» al posto della plastica ha cambiato le attese sui materiali dell’elettronica di consumo {{c:lefteri:198}}.",
+  "Brevettato nel 1914, ha aperto un nuovo linguaggio per i prodotti. Deve il suo nome al {{l:cromo|cromo}}, che forma sulla superficie un film di ossido invisibile, tenace e capace di riformarsi, rafforzato dal {{l:molibdeno|molibdeno}} {{c:lefteri:198}}.",
+  "Pur essendo solo il 2% della produzione di {{l:acciaio|acciaio}}, gli inossidabili sono una delle classi di maggiore interesse: con almeno il 12% di cromo il materiale si passiva, cioè si copre di un film di ossido sottilissimo che lo protegge dalla corrosione {{c:delcurto:124-125}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si indica spesso con le percentuali di cromo e {{l:nichel|nichel}}: 18/10 vuol dire 18% di cromo e 10% di nichel, l’elemento che dà la lucentezza argentea. Il 18/0 costa molto meno ed è il materiale della maggior parte delle posate; il 18/10 protegge meglio dalla corrosione e ha una lucentezza più morbida. Entrambi vanno in lavastoviglie {{c:lefteri:198}}.",
+   "Si distinguono quattro famiglie. Gli {{t:austenitici|acciai inossidabili con struttura cristallina cubica a facce centrate, in genere al cromo e nichel: i più resistenti alla corrosione}} sono oltre il 60% della produzione; il più tipico è l’AISI 304, cioè il 18/8 o 18/10, e con il 2–3% di molibdeno si ha l’AISI 316 {{c:delcurto:125-126}}. Non si temprano: diventano più resistenti solo se deformati a freddo {{c:delcurto:126-127}}.",
+   "I ferritici, come l’AISI 430 con il 17% di cromo, non contengono nichel e costano meno, ma resistono meno alla corrosione. I martensitici, con l’11,5–13% di cromo, sono i più resistenti meccanicamente. I duplex sono per metà austenitici e per metà ferritici {{c:delcurto:127}}. In generale gli austenitici resistono meglio alla corrosione e costano di più; i martensitici hanno le caratteristiche meccaniche migliori {{c:delcurto:126}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Limite elastico degli acciai inossidabili",
+   "unita": "MPa",
+   "didascalia": "Limite elastico tipico delle famiglie di acciaio inossidabile {{c:delcurto:127}}, confrontato con gli acciai da costruzione {{c:delcurto:123-124}}. Dove la fonte dà un intervallo o un valore massimo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Inox austenitici",
+     "valore": {
+      "v": "circa 200",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Austenitici incruditi",
+     "valore": {
+      "v": "fino a 800–1000",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "numero": 1000,
+     "evidenzia": true
+    },
+    {
+     "nome": "Inox ferritico AISI 430",
+     "valore": {
+      "v": "300",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Inox martensitico AISI 410",
+     "valore": {
+      "v": "fino a 1000",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 127
+      }
+     },
+     "numero": 1000,
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciai di base",
+     "valore": {
+      "v": "300",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 123
+      }
+     }
+    },
+    {
+     "nome": "Acciai di qualità",
+     "valore": {
+      "v": "450",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 124
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "elevata: è pesante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 199
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "molto resistente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 198
+    }
+   },
+   "delcurto": {
+    "v": "200–1000",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 127
+    },
+    "nota": "limite elastico: circa 200 negli austenitici, fino a 1000 nei martensitici"
+   },
+   "perIlProgetto": "Negli austenitici la resistenza si alza solo deformandoli a freddo: fino a 800–1000 MPa in barre e lamiere {{c:delcurto:127}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "gli austenitici sono i più deformabili",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 126
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "198-199"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste alle alte temperature",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "198-199"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "non si corrode",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 199
+    }
+   },
+   "delcurto": {
+    "v": "ottima resistenza alla corrosione, con almeno il 12% di cromo",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 124
+    }
+   },
+   "perIlProgetto": "Per ambienti aggressivi meglio un austenitico; il 316 al molibdeno resiste anche alla corrosione localizzata {{c:delcurto:126}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida a specchio; lucentezza argentea",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "198-199"
+    }
+   },
+   "delcurto": {
+    "v": "scelto anche per particolari qualità estetiche",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 124
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "3,20",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 199
+    }
+   },
+   "delcurto": {
+    "v": "gli austenitici sono i più costosi, per il nichel",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 126
+    }
+   }
+  }
+ ],
+ "pro": [
+  "Non si corrode {{c:lefteri:199}} {{c:delcurto:124}}.",
+  "È tenacissimo {{c:lefteri:198-199}}.",
+  "Si lucida a specchio e si finisce bene {{c:lefteri:198-199}}.",
+  "Resiste alle alte temperature {{c:lefteri:198-199}}.",
+  "Si lavora in molti modi ed è riciclabile {{c:lefteri:198-199}}."
+ ],
+ "contro": [
+  "Costa più degli altri acciai {{c:lefteri:198-199}}.",
+  "È difficile da lavorare a freddo perché è duro {{c:lefteri:198-199}}.",
+  "È pesante {{c:lefteri:199}}.",
+  "Si ammacca e si graffia {{c:lefteri:198}}."
+ ],
+ "applicazioni": [
+  "Si usa dove c’è rischio di corrosione e serve resistenza al calore: attrezzature da cucina, stoviglie, architettura, componenti di motori, elementi di fissaggio, utensili e stampi. Uno degli usi più scenografici sono i pannelli scintillanti in cima al Chrysler Building a Manhattan; ha anche la proprietà di togliere gli odori dalla pelle, per cui se ne fanno «saponette» per pulire le mani {{c:lefteri:199}}.",
+  "Le applicazioni principali sono nell’industria chimica, alimentare e farmaceutica, nell’arredamento e nei casalinghi {{c:delcurto:124}}. I martensitici servono per coltelli ad alta capacità di taglio, palette di turbine, parti di valvole e cuscinetti {{c:delcurto:127}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "piegatura",
+    "gemello": "piegatura-pressa"
+   },
+   {
+    "nome": "forgiatura",
+    "gemello": "forgiatura"
+   },
+   {
+    "nome": "imbutitura profonda",
+    "gemello": "imbutitura-profonda"
+   },
+   {
+    "nome": "laminazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:199}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Secondo lo US Geological Survey, nel 2011 il consumo mondiale di acciaio era previsto in 1398 milioni di tonnellate {{c:lefteri:199}}. Gli inossidabili sono il 2% della produzione di acciaio {{c:delcurto:124}}.",
+  "**Costo.** 4,18 €/kg {{c:lefteri:199}}.",
+  "**Sostenibilità.** È riciclabile {{c:lefteri:198}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli ferrosi: acciai inossidabili, leghe di ferro, carbonio e cromo, spesso con nichel {{c:delcurto:124}}."
+}

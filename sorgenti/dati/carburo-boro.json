@@ -1,0 +1,250 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non tratta il carburo di boro: la sua colonna è n.d.",
+  "Il Lefteri dice che il carburo di boro è «the third hardest material known to man» (p. 224) e che il nitruro di silicio è il terzo più duro «within the family of nitrides and carbides» (p. 228): i due ambiti sono diversi, quindi non è stato trattato come conflitto."
+ ],
+ "slug": "carburo-boro",
+ "nome": "Carburo di boro",
+ "sigla": "",
+ "nomeOriginale": "Boron Carbide",
+ "sintesi": "Il terzo materiale più duro conosciuto: nero, lucidabile a specchio, oltre i 1100 °C senz’aria più duro del diamante; serve per corazze e reattori nucleari {{c:lefteri:224}} {{c:lefteri:225}}.",
+ "inBreve": [
+  "A compressione i ceramici sono forse i materiali più resistenti della Terra, ed è per questo che costruiamo ancora con i mattoni. Oltre agli usi tradizionali, i ceramici avanzati entrano sempre più nei prodotti di consumo, quasi sempre nascosti sotto la superficie; {{l:allumina|allumina}} e {{l:zirconia|zirconia}} negli oggetti di casa mostrano che stanno trovando nuovi spazi {{c:lefteri:224}}.",
+  "Il loro vantaggio è la durezza estrema e la resistenza all’usura, oltre al valore di tecnologia avanzata che portano a chi li compra {{c:lefteri:224}}.",
+  "Anche tra i ceramici duri il carburo di boro è speciale: è il terzo materiale più duro conosciuto. Grigio scuro o nero, si lucida fino a diventare uno specchio, come l’avrebbero immaginato gli scrittori di fantascienza degli anni Cinquanta per i dischi volanti. Sopra i 1100 °C, senza aria, è più duro perfino del diamante, che costa molto di più ed è molto meno versatile {{c:lefteri:224}}."
+ ],
+ "struttura": {
+  "titolo": "Duro e leggero",
+  "paragrafi": [
+   "Resiste moltissimo all’usura e a compressione, ha una durezza eccellente ed è leggero rispetto agli altri ceramici. È chimicamente inerte e resiste agli acidi, ma all’ossidazione resiste meno del {{l:carburo-silicio|carburo di silicio}} e sopporta male gli shock termici {{c:lefteri:225}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costa il carburo di boro rispetto ad alcuni metalli",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei due ceramici avanzati per cui la fonte lo indica {{c:lefteri:221}} {{c:lefteri:225}} e di tre metalli {{c:lefteri:175}} {{c:lefteri:179}} {{c:lefteri:183}}. Per il titanio la barra arriva al valore più alto. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Carburo di boro",
+     "valore": {
+      "v": "50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 225
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Allumina",
+     "valore": {
+      "v": "3,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 221
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "bassa rispetto agli altri ceramici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 225
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente a compressione; terzo materiale più duro conosciuto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "224-225"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "oltre 1100 °C, senza aria, più duro del diamante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 224
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "bassa resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 225
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resistenza all’usura estrema; inerte e resistente agli acidi; meno resistente all’ossidazione del carburo di silicio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 225
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grigio scuro o nero; lucidabile a specchio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 224
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "50",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 225
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È durissimo e resistente {{c:lefteri:224}}.",
+  "Si lavora in molti modi {{c:lefteri:224}}.",
+  "Resiste bene all’usura {{c:lefteri:224}}.",
+  "Si lucida a specchio {{c:lefteri:224}}."
+ ],
+ "contro": [
+  "Costa molto, e per questo resta limitato a usi specialistici {{c:lefteri:224}}."
+ ],
+ "applicazioni": [
+  "Molti usi riguardano corpi macinanti e ambienti con usura estrema, nell’industria pesante: tenute, cuscinetti e componenti di turbine. Uno dei più singolari sono le corazze. È comune nell’industria nucleare, perché è uno dei pochi materiali che contengono in sicurezza le barre di controllo e impediscono le fughe di radiazioni {{c:lefteri:225}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "pressatura a secco e isostatica",
+    "gemello": "pressatura-ceramica"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "rettifica con mole diamantate",
+    "gemello": "rettifica-levigatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:224}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Turchia e Stati Uniti sono i maggiori produttori di boro; il materiale si trova presso fornitori specializzati in tutto il mondo {{c:lefteri:225}}. Un derivato è il carburo di tungsteno {{c:lefteri:224}}.",
+  "**Costo.** 65,28 €/kg {{c:lefteri:225}}.",
+  "**Sostenibilità.** Non è tossico ed è chimicamente inerte {{c:lefteri:224}}."
+ ],
+ "famiglia": "Ceramici avanzati: carburi {{c:lefteri:224}}."
+}

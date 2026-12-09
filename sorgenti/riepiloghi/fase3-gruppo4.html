@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 4 · aggiornato il 7 dicembre 2026</p>
+<h1>Gruppo 4 pronto: i metalli non ferrosi sono completi (62 di 139)</h1>
+<p>Ho scritto le <strong>17 schede</strong> dei metalli non ferrosi, dall’oro alla grafite. Con questo gruppo sono complete quattro sottocategorie: polimeri di largo consumo, metalli ferrosi, metalli non ferrosi e vetri.</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; in nessuna pagina compaiono il simbolo £ o i nomi dei libri fuori dalle citazioni dei conflitti.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 62 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 62 costruite.</p>
+<div class="figs">
+<div><b>1701</b><small>valori, ciascuno con libro e pagina (erano 1218)</small></div>
+<div><b>430</b><small>valori «n.d.» (erano 246): per sei metalli il Del Curto non ha dati</small></div>
+<div><b>26</b><small>conflitti, 8 nuovi</small></div>
+<div><b>51</b><small>dubbi sulle fonti, 22 nuovi</small></div>
+<div><b>63</b><small>termini spiegati, 15 nuovi</small></div>
+<div><b>19</b><small>grafici di confronto, con la tabella delle fonti</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 17 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella delle proprietà: 10 righe, due colonne per riga, più le celle con due valori.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Grafico</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Oro</strong> <span class="mute">Au</span></td><td data-l="Schema">densità dell’oro e di altri metalli</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">solo corrosione, p. 163; densità, p. 30</td></tr>
+<tr><td data-l="Scheda"><strong>Argento</strong> <span class="mute">Ag</span></td><td data-l="Schema">costo dei metalli preziosi</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">solo corrosione, p. 163</td></tr>
+<tr><td data-l="Scheda"><strong>Platino</strong> <span class="mute">Pt</span></td><td data-l="Schema">costo dei metalli preziosi</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">solo corrosione, p. 163</td></tr>
+<tr><td data-l="Scheda"><strong>Ottone e bronzo</strong> <span class="mute">–</span></td><td data-l="Schema">limite elastico del rame e delle leghe</td><td data-l="n.d.">10/20</td><td data-l="Del Curto">§§6.9.2–6.9.5, pp. 131–133</td></tr>
+<tr><td data-l="Scheda"><strong>Rame</strong> <span class="mute">Cu</span></td><td data-l="Schema">conducibilità termica dei metalli</td><td data-l="n.d.">4/22</td><td data-l="Del Curto">§6.9, pp. 130–131; Tabb. 3.x, 6.1</td></tr>
+<tr><td data-l="Scheda"><strong>Cromo</strong> <span class="mute">Cr</span></td><td data-l="Schema">costo dei non ferrosi</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">solo negli inossidabili, pp. 124–127</td></tr>
+<tr><td data-l="Scheda"><strong>Peltro</strong> <span class="mute">–</span></td><td data-l="Schema">temperatura di fusione</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Alluminio</strong> <span class="mute">Al</span></td><td data-l="Schema">metalli leggeri; duralluminio</td><td data-l="n.d.">5/20</td><td data-l="Del Curto">§6.10, pp. 133–136; Tabb. 3.x, 6.1</td></tr>
+<tr><td data-l="Scheda"><strong>Leghe di magnesio</strong> <span class="mute">Mg</span></td><td data-l="Schema">metalli leggeri</td><td data-l="n.d.">10/20</td><td data-l="Del Curto">§6.12, pp. 139–140; Tab. 6.1</td></tr>
+<tr><td data-l="Scheda"><strong>Tungsteno</strong> <span class="mute">W</span></td><td data-l="Schema">temperatura di fusione</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Stagno</strong> <span class="mute">Sn</span></td><td data-l="Schema">temperatura di fusione</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">nei bronzi, p. 132</td></tr>
+<tr><td data-l="Scheda"><strong>Titanio</strong> <span class="mute">Ti</span></td><td data-l="Schema">rottura massima delle leghe; metalli leggeri</td><td data-l="n.d.">4/21</td><td data-l="Del Curto">§6.11, pp. 136–139; Tab. 6.1</td></tr>
+<tr><td data-l="Scheda"><strong>Neodimio</strong> <span class="mute">Nd</span></td><td data-l="Schema">costo dei non ferrosi</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Nichel</strong> <span class="mute">Ni</span></td><td data-l="Schema">temperatura di fusione</td><td data-l="n.d.">11/20</td><td data-l="Del Curto">metalli bianchi p. 133; Nitinol p. 375</td></tr>
+<tr><td data-l="Scheda"><strong>Zinco</strong> <span class="mute">Zn</span></td><td data-l="Schema">durata della zincatura</td><td data-l="n.d.">11/20</td><td data-l="Del Curto">§6.13, p. 140; corrosione, pp. 164–165</td></tr>
+<tr><td data-l="Scheda"><strong>Fibra di carbonio</strong> <span class="mute">–</span></td><td data-l="Schema">rigidità delle fibre di rinforzo</td><td data-l="n.d.">3/20</td><td data-l="Del Curto">§15.2, pp. 320–324; Tabb. 3.x</td></tr>
+<tr><td data-l="Scheda"><strong>Grafite</strong> <span class="mute">–</span></td><td data-l="Schema">costo dei non ferrosi</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">solo come ceramico, pp. 44, 172</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Nessun nuovo tipo di schema.</strong> Tutte le schede usano il grafico «confronto», con il materiale evidenziato e la tabella delle fonti sotto. Quattro grafici sono condivisi tra più schede: il costo dei non ferrosi, la temperatura di fusione, i metalli leggeri e il costo dei metalli preziosi.</li>
+<li><strong>Riquadri «Production».</strong> Il loro contenuto è finito solo nella riga «Si lavora con…», collegata alle pagine del sito dei processi quando esistono.</li>
+<li><strong>Esclusioni rispettate.</strong> Non ho usato il §6.18 del Del Curto (p. 151, rivestimenti di cromo e metalli preziosi), anche se il piano lo citava per oro, argento, platino e cromo. Per questi metalli resta solo il cap. 7 sulla corrosione.</li>
+<li><strong>Fibra di carbonio.</strong> Il Del Curto dà dati in parte sulla fibra e in parte sul composito con resina: lo dice la nota di ogni cella, e la scheda ricorda che in un’altra classificazione è un rinforzo dei compositi. Lo stesso per la grafite, che il Del Curto mette tra i ceramici.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Ho controllato sull’immagine della pagina la Tab. 6.1 (p. 121), la p. 120, la p. 133 e la Tab. 15.2 (p. 320). Per il bronzo incrudito l’OCR leggeva «1 600 MPa»: la pagina dice <strong>600 MPa</strong>.</li>
+<li>Il controllo sul Lefteri trova 200 numeri su 200. Quello sul Del Curto ne trova 203 su 221: i 18 segnalati sono falsi allarmi (numeri dell’altro libro nello stesso paragrafo, prezzi convertiti, note che citano un’altra pagina).</li>
+<li>Le citazioni visibili compaiono solo nei conflitti: definizione di bronzo, quantità e costo del rame, densità del titanio rispetto all’acciaio, resistenza della fibra di carbonio.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Conflitti nuovi, mostrati con entrambe le fonti</h2>
+<ul>
+<li><strong>Ottone e bronzo</strong>, definizione: per il Lefteri (p. 166) il bronzo è una lega di rame con stagno o zinco; per il Del Curto (pp. 131–132) il bronzo è rame-stagno e il rame-zinco è ottone.</li>
+<li><strong>Rame</strong>, rigidità: 125 GPa nelle tabelle (pp. 121, 36) contro 30 GPa nel testo (p. 120). Controllato sull’immagine: il libro scrive proprio così.</li>
+<li><strong>Rame</strong>, resistenza: 235 MPa di rottura (p. 130) contro 50 MPa nella tabella dei dodici materiali (p. 36).</li>
+<li><strong>Rame</strong>, quantità: circa 16 milioni di tonnellate l’anno (Lefteri, p. 168) contro circa 10 milioni di rame e leghe (Del Curto, p. 130).</li>
+<li><strong>Rame</strong>, costo: 4,50 £/kg, cioè 5,87 €/kg (Lefteri, p. 169), contro 2,50 €/kg (Del Curto, p. 32).</li>
+<li><strong>Titanio</strong>, rigidità: 110 GPa (p. 137) contro 105 GPa (Tab. 6.1, p. 121).</li>
+<li><strong>Titanio</strong>, peso rispetto all’acciaio: meno della metà (Lefteri, p. 182) contro circa il 60% (Del Curto, p. 136).</li>
+<li><strong>Fibra di carbonio</strong>, resistenza a trazione: 4137 MPa (Lefteri, p. 190) contro circa 3,0 GPa per le fibre ad alta resistenza e 1,2–2,2 GPa per quelle ad alto modulo (Del Curto, p. 320).</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Prezzi incoerenti del Lefteri:</strong> per il peltro «£30 ($20)», per il nichel «£22 ($14)». Altrove nel libro la sterlina vale di più del dollaro. Li ho segnati «da verificare» nelle schede e nel grafico dei costi.</li>
+<li><strong>Cifre evidentemente sbagliate, non riportate:</strong> la temperatura delle superleghe di nichel nei motori d’aereo («16000 ºC»); la produzione di zinco di «12,000 tons» l’anno (pp. 166 e 188); le libbre delle riserve di platino; i due spessori diversi del cromo decorativo (0,0006 cm e 0,3 micron).</li>
+<li><strong>Titanio:</strong> il Lefteri indica il «MOMA building» di Gehry a Bilbao. Ho scritto «il museo di Frank Gehry a Bilbao»; il Del Curto lo chiama Museo Guggenheim (fig. 6.41). Per la temperatura il Lefteri dà «1660 ºC» come resistenza alle alte temperature e il Del Curto 1668 °C come fusione: grandezze dichiarate diverse, che non ho trattato come conflitto.</li>
+<li><strong>Magnesio:</strong> la Tab. 6.1 gli dà una conducibilità termica di 7,8 W/m K, molto sotto l’alluminio. Il valore è proprio quello stampato, e l’ho riportato così.</li>
+<li><strong>Molte celle n.d.:</strong> per peltro, tungsteno e neodimio il Del Curto non dice nulla; per oro, argento, platino, cromo e grafite parla solo di corrosione o di classificazione. Ho lasciato le celle vuote invece di prendere valori di altri materiali.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Per il <strong>gruppo 5</strong> propongo i <strong>15 ceramici</strong>: i 9 tradizionali (Lefteri, pp. 202–219; Del Curto, §8.4 senza il §8.4.2 escluso, e cap. 10 per il cemento) e i 6 avanzati (Lefteri, pp. 220–231; Del Curto, §8.5 senza il §8.5.1 escluso). Così si chiude la sezione «Materiali estratti».</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<62)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

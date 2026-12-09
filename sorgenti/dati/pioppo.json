@@ -1,0 +1,249 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri mette il pioppo tra i legni di conifera (Softwood, p. 20); qui si rispetta la sua classificazione. Il Del Curto lo nomina solo nella Tab. 19.1 (p. 394), per la polpa della carta: la sua colonna è n.d."
+ ],
+ "slug": "pioppo",
+ "nome": "Pioppo",
+ "sigla": "",
+ "nomeOriginale": "Poplar (Populus spp.)",
+ "sintesi": "Il legno dei fiammiferi: chiaro, leggero, tenace per il suo peso, brucia senza produrre sostanze tossiche e cresce in fretta anche su terreni poveri {{c:lefteri:20}} {{c:lefteri:21}}.",
+ "inBreve": [
+  "Il legno non si pensa come materiale da produzione di massa: entra in prodotti di grande serie, ma non come la plastica o il metallo stampati, che escono a milioni tutti uguali. Anche i mobili di legno di Ikea si montano a mano. Il fiammifero, invece, è prodotto in serie come una lampadina e abbonda come una penna a sfera {{c:lefteri:20}}.",
+  "Sfrutta la capacità del pioppo di bruciare facilmente senza produrre sostanze tossiche. Il legno si sfoglia in fogli, tagliati in bastoncini quadrati e infilati in piastre metalliche forate, a circa 40.000 al minuto, senza contatto umano: il bordo arrotondato alla base di ogni fiammifero ne è il segno. Un bagno chimico evita che la brace resti accesa e un passaggio nella paraffina lo fa bruciare meglio; una macchina ne produce circa 55 milioni al giorno {{c:lefteri:20}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Pesa 448 kg/m³, è chiaro, tenace per il suo peso, con grana diritta ma lanosa. Resiste bene alle schegge, poco agli urti, ha poca rigidità ed è soggetto agli insetti {{c:lefteri:21}}.",
+   "La grana diritta lo rende facile da lavorare, ma si curva male a vapore e i mordenti danno risultati a chiazze {{c:lefteri:20}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre conifere",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei cinque legni di conifera; per il pino la fonte dà un intervallo e la barra arriva al valore più alto {{c:lefteri:15}} {{c:lefteri:17}} {{c:lefteri:19}} {{c:lefteri:21}} {{c:lefteri:23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     }
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     }
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "448",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 21
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "bassa rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 21
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "tenace per il suo peso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 21
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "resiste alle schegge, poco agli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 21
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "deperibile; soggetto agli insetti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "20-21"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "chiaro; i mordenti fanno chiazze",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "20-21"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 21
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È tenace {{c:lefteri:20}}.",
+  "Resiste bene alle schegge {{c:lefteri:20}}.",
+  "Si lavora facilmente {{c:lefteri:20}}.",
+  "È sostenibile {{c:lefteri:20}}."
+ ],
+ "contro": [
+  "Si curva male a vapore {{c:lefteri:20}}.",
+  "È deperibile {{c:lefteri:20}}.",
+  "Resiste poco agli urti {{c:lefteri:20}}.",
+  "Si rifinisce male {{c:lefteri:20}}."
+ ],
+ "applicazioni": [
+  "Non bisogna sottovalutarlo per via dei fiammiferi: è stato usato per usi molto più gravosi, come i ceppi dei freni dei vagoni ferroviari, e poi per scatole e casse, serramenti interni e oggetti torniti come i giocattoli. È un’impiallacciatura comune nel compensato {{c:lefteri:21}}.",
+  "Il pioppo è il legno della polpa per la carta: il suo tempo di rinnovo è di 10–20 anni, contro i 20–30 di un legno duro da arredo come il ciliegio e gli oltre 100 delle essenze pregiate {{c:delcurto:394}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "sfogliatura in fogli",
+    "gemello": "laminazione-legno"
+   },
+   {
+    "nome": "tornitura"
+   },
+   {
+    "nome": "polpa per la carta",
+    "gemello": "polpa-carta"
+   }
+  ],
+  "fonte": "{{c:lefteri:20}} {{c:lefteri:21}} {{c:delcurto:394}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Europa, Stati Uniti e Canada {{c:lefteri:21}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economico {{c:lefteri:21}}.",
+  "**Sostenibilità.** Cresce in fretta, quindi con una corretta gestione forestale si può considerare rinnovabile; cresce anche su terreni poveri e, da adulto, assorbe molta anidride carbonica {{c:lefteri:20}}. Come legno per la carta si rinnova in 10–20 anni {{c:delcurto:394}}."
+ ],
+ "famiglia": "Qui sta tra i legni di conifera, come nella classificazione per provenienza {{c:lefteri:20}}."
+}

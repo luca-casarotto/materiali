@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 9</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 9 · aggiornato il 9 dicembre 2026</p>
+<h1>Gruppo 9 pronto: gli ultimi polimeri tecnici. Il sito è completo (139 di 139)</h1>
+<p>Ho scritto le <strong>14 schede</strong> dei polimeri tecnici rimasti (Lefteri pp. 112–139). Con queste la Fase 3 è finita: tutte le 139 pagine previste sono costruite. Dal Del Curto vengono i capitoli su PS, PC, PA, POM, PBT e PTFE (pp. 271–297, con le Tabb. 13.2 e 13.6), la tabella degli elastomeri per il silicone (p. 278), la gomma termoplastica SBS per i TPE (p. 302), la Tab. 15.3 per PEEK e resine fenoliche (p. 321), la storia dei polimeri (p. 241), i laminati (pp. 332–333) e il costo energetico dei tecnopolimeri (p. 397).</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; nei testi non compaiono £, marcatori non risolti o nomi dei libri.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste, tutte costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista: ora sono tutte in teal.</p>
+<div class="figs">
+<div><b>3781</b><small>valori, ciascuno con libro e pagina (erano 3339)</small></div>
+<div><b>1573</b><small>valori «n.d.» (erano 1334)</small></div>
+<div><b>36</b><small>conflitti: 7 nuovi</small></div>
+<div><b>163</b><small>dubbi sulle fonti, 25 nuovi</small></div>
+<div><b>88</b><small>termini spiegati: reticolazione fisica è nuovo</small></div>
+<div><b>19</b><small>schemi nuovi: 8 scale di temperatura, 5 sequenze di fasi, 3 riquadri a due colonne, 3 grafici</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 14 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella: 15 righe, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Schema</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>PA</strong></td><td data-l="Schema">acqua assorbita; scala delle temperature</td><td data-l="n.d.">10/30</td><td data-l="Del Curto">§13.5.3, pp. 290–291; Tab. 13.6; storia, p. 241</td></tr>
+<tr><td data-l="Scheda"><strong>PBT</strong></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">14/30</td><td data-l="Del Curto">§13.5.5, p. 294; Tab. 13.6</td></tr>
+<tr><td data-l="Scheda"><strong>PC</strong></td><td data-l="Schema">settori d’impiego; scala delle temperature</td><td data-l="n.d.">11/30</td><td data-l="Del Curto">§13.2.4, pp. 273–275; Tab. 13.2; Tabb. 3.2–3.6</td></tr>
+<tr><td data-l="Scheda"><strong>PEEK</strong></td><td data-l="Schema">temperatura massima delle matrici</td><td data-l="n.d.">22/30</td><td data-l="Del Curto">Tab. 15.3, p. 321</td></tr>
+<tr><td data-l="Scheda"><strong>Resina fenolica</strong></td><td data-l="Schema">un laminato ad alta pressione</td><td data-l="n.d.">19/30</td><td data-l="Del Curto">Bakelite, p. 241; Tab. 15.3; termoindurenti, p. 322; laminati, pp. 332–333</td></tr>
+<tr><td data-l="Scheda"><strong>PCL</strong></td><td data-l="Schema">una plastica che si modella a mano</td><td data-l="n.d.">24/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>POM</strong></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">11/30</td><td data-l="Del Curto">§13.5.4, pp. 292–293; Tab. 13.6</td></tr>
+<tr><td data-l="Scheda"><strong>PPSU</strong></td><td data-l="Schema">la piramide delle plastiche</td><td data-l="n.d.">21/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>PS</strong></td><td data-l="Schema">la famiglia degli stireni; scala delle temperature</td><td data-l="n.d.">13/30</td><td data-l="Del Curto">§13.2.2, pp. 271–272; Tab. 13.2</td></tr>
+<tr><td data-l="Scheda"><strong>PTFE</strong></td><td data-l="Schema">estrusione a pistone; scala delle temperature</td><td data-l="n.d.">15/30</td><td data-l="Del Curto">§13.5.6, pp. 295–296; Tab. 13.6</td></tr>
+<tr><td data-l="Scheda"><strong>Silicone</strong></td><td data-l="Schema">scala delle temperature</td><td data-l="n.d.">14/30</td><td data-l="Del Curto">Tab. 13.3 degli elastomeri, p. 278</td></tr>
+<tr><td data-l="Scheda"><strong>SMMA</strong></td><td data-l="Schema">tra le plastiche trasparenti</td><td data-l="n.d.">23/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>TPE</strong></td><td data-l="Schema">le due fasi della gomma SBS; scala delle temperature</td><td data-l="n.d.">20/30</td><td data-l="Del Curto">gomma termoplastica SBS, p. 302</td></tr>
+<tr><td data-l="Scheda"><strong>Urea-formaldeide</strong></td><td data-l="Schema">dall’urea alla resina</td><td data-l="n.d.">22/30</td><td data-l="Del Curto">assente</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Tabelle lette sull’immagine.</strong> Le Tabb. 13.2 (p. 275), 13.5 (p. 290), 13.6 (p. 297) e 15.2–15.3 (pp. 320–321) hanno colonne che l’OCR mescola: le ho lette tutte sull’immagine della pagina, come le figure con densità e temperature di PBT, PA e gomma SBS.</li>
+<li><strong>Un grado di riferimento per la PA.</strong> Il Lefteri dà il prezzo della PA 6, quindi la tabella usa la PA 6 (1,13 g/cm³, fusione 220 °C, 200 °C di impiego) e mette la PA 6,6 nelle note, come la pagina dei polimeri tecnici.</li>
+<li><strong>Prezzi.</strong> Convertiti in automatico nelle tabelle; nei testi li ho scritti in euro: PA 3,33, PBT 4,18, PC 3,79, PEEK 83,55, resina fenolica 1,70, PCL 5,22–6,53, POM 3,07, PS 1,70, PTFE 13,38, silicone 6,53–15,67, TPE 16,97, urea-formaldeide 0,84 €/kg. PPSU e SMMA non hanno un prezzo al kg.</li>
+<li><strong>Coerenza con la pagina di famiglia.</strong> Densità, prezzi e temperature di PS, PC, PA, POM, PBT e PTFE sono gli stessi già usati nella pagina dei polimeri tecnici.</li>
+<li><strong>Processi.</strong> «Si lavora con…» collega il sito gemello dove la pagina tratta lo stesso processo. Estrusione, calandratura, espansione, filatura, estrusione a pistone e sinterizzazione dei polimeri non hanno una pagina corrispondente.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Il controllo sul Lefteri trova tutti i numeri delle schede nuove.</li>
+<li>Quello sul Del Curto ne trova 150 su 157. I 7 mancanti sono falsi allarmi: sono prezzi convertiti dalle sterline o i 250 °C del silicone, citati al Lefteri in paragrafi che citano anche il Del Curto.</li>
+<li>Controllate sull’immagine anche le date di p. 241: PS 1930, PA e PTFE 1941.</li>
+<li>Il test nel browser ha segnalato la legenda del grafico delle temperature nella pagina dei polimeri tecnici. È un falso allarme del test, che non conta lo spostamento del gruppo: il grafico è dentro i bordi.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Due tabelle diverse nello stesso libro.</strong> Per il PC il Del Curto dà modulo 2,3 e 2,2 GPa, temperatura massima 135 e 120 °C, prezzo 3,50 e 4,20 €/kg. Per il PS dà una trasmittanza del 92% nel testo e dell’88% in tabella. Li mostro tutti come conflitti, come per il lattice e il PE.</li>
+<li><strong>Valori calcolati.</strong> La temperatura massima della gomma SBS (80 °C) è ricavata con la regola del libro, «Tg del PS − 20 °C», come per ABS e PMMA. Al contrario, il 135 °C del PC è il numero stampato anche se la stessa regola darebbe 130 °C: l’ho segnalato tra i dubbi.</li>
+<li><strong>Esempi al posto della famiglia.</strong> Per i TPE la colonna del Del Curto ha i valori della gomma SBS, per il silicone quelli della gomma siliconica della tabella degli elastomeri, con una nota. Dimmi se preferisci lasciarle n.d.</li>
+<li><strong>Disaccordi tra i libri.</strong>
+<ul>
+<li>Resistenza chimica della PA: «limitata» contro «buona».</li>
+<li>Temperatura massima del silicone: 250 °C contro 300 °C.</li>
+<li>Scoperta del PTFE: «anni Trenta» contro 1941.</li>
+</ul>
+Tutti mostrati con la fonte.</li>
+<li><strong>Una tabella non usata.</strong> La Tab. 15.3 dà 100–180 °C per il gruppo «PA, PP, PBT, PET, PC, POM», più basso dei valori dei singoli polimeri. Nelle celle uso i singoli valori; la tabella compare solo nel grafico del PEEK.</li>
+<li><strong>Errori nel Lefteri non riportati.</strong>
+<ul>
+<li>PA: la frase sui pezzi sottili «dimensionalmente stabili», a cui probabilmente manca una negazione.</li>
+<li>Silicone: la conversione −100 °C = 212 °F.</li>
+<li>SMMA: è detto sia «caro» sia «economico», e i cicli «aumentati» del 50%.</li>
+<li>Urea-formaldeide: tra le doti ci sono «flessibilità» e «allungamento».</li>
+<li>TPE: la conducibilità di 0,18 W/mK è solo un esempio.</li>
+</ul></li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. La Fase 3 è completa: le 139 pagine esistono e passano tutti i controlli. Come passo successivo propongo una revisione d’insieme, con questi controlli su tutte le pagine insieme:</p>
+<ul>
+<li>collegamenti tra le schede;</li>
+<li>uniformità dei termini nel glossario;</li>
+<li>le pagine di famiglia rilette con le schede finite;</li>
+<li>un ultimo test nel browser.</li>
+</ul>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

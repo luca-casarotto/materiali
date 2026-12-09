@@ -1,0 +1,304 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "plant",
+ "titolo": "Di origine vegetale",
+ "originale": "Grown — Plant",
+ "descrizione": "Tredici materiali di origine vegetale, dal sughero al PLA.",
+ "sintesi": "Tredici materiali ricavati dalle piante: alcuni tradizionali come sughero, bambù e rattan, altri nati da scarti agricoli o da nuove ricerche {{c:lefteri:68-69}} {{c:lefteri:72-95}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Quasi tutti si rinnovano in fretta: {{l:bambu|bambù}}, {{l:rattan|rattan}}, {{l:paglia|paglia di grano}}, {{l:micelio|micelio}}, {{l:canna-zucchero|canna da zucchero}} e {{l:lattice|lattice}} sono indicati come rapidamente rinnovabili, il {{l:pla|PLA}} come rinnovabile ogni anno {{c:lefteri:75}} {{c:lefteri:77}} {{c:lefteri:81}} {{c:lefteri:85}} {{c:lefteri:87}} {{c:lefteri:91}} {{c:lefteri:95}}.",
+    "Alcuni nascono per sostituire materiali da petrolio: il micelio prende il posto delle schiume di {{l:ps|polistirene}}, il PLA e l’{{l:olio-ricino|olio di ricino}} diventano plastiche {{c:lefteri:85}} {{c:lefteri:91}} {{c:lefteri:93}}. Per le plastiche da {{l:alghe|alghe}} la ricerca è ancora esplorativa e mancano dati sulle proprietà {{c:lefteri:69}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le tredici schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Caratteri e costo",
+   "colonne": [
+    "Materiale",
+    "Caratteri principali",
+    "Costo"
+   ],
+   "righe": [
+    {
+     "slug": "alghe",
+     "nome": "Alghe",
+     "celle": [
+      {
+       "v": "ricerca in fase esplorativa, nessun dato sulle proprietà",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 69
+       }
+      },
+      {
+       "v": "n.d."
+      }
+     ]
+    },
+    {
+     "slug": "sughero",
+     "nome": "Sughero",
+     "celle": [
+      {
+       "v": "elastico, impermeabile a liquidi e gas, buon isolante termico, biodegradabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 73
+       }
+      },
+      {
+       "v": "relativamente economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 73
+       }
+      }
+     ]
+    },
+    {
+     "slug": "bambu",
+     "nome": "Bambù",
+     "celle": [
+      {
+       "v": "300–400 kg/m³, ottimo rapporto resistenza/peso",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 75
+       }
+      },
+      {
+       "v": "relativamente economico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 75
+       }
+      }
+     ]
+    },
+    {
+     "slug": "rattan",
+     "nome": "Rattan",
+     "celle": [
+      {
+       "v": "leggero, molto tenace, resiste allo spacco",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 77
+       }
+      },
+      {
+       "v": "il prezzo oscilla con i raccolti",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 77
+       }
+      }
+     ]
+    },
+    {
+     "slug": "canapa",
+     "nome": "Canapa",
+     "celle": [
+      {
+       "v": "leggera, più resistente e durevole del cotone, biodegradabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 79
+       }
+      },
+      {
+       "v": "relativamente economica, varia con il settore",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 79
+       }
+      }
+     ]
+    },
+    {
+     "slug": "paglia",
+     "nome": "Paglia di grano",
+     "celle": [
+      {
+       "v": "leggera, buona durezza superficiale, resine senza emissioni",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 81
+       }
+      },
+      {
+       "v": "venduta in pannelli: prezzo non confrontabile al kg",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 81
+       }
+      }
+     ]
+    },
+    {
+     "slug": "fibre-carota",
+     "nome": "Fibre di carota",
+     "celle": [
+      {
+       "v": "tenacità e rigidità eccellenti",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 83
+       }
+      },
+      {
+       "v": "fibre molto più economiche di quelle di carbonio o di vetro; il costo sta nel processo",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 83
+       }
+      }
+     ]
+    },
+    {
+     "slug": "micelio",
+     "nome": "Micelio",
+     "celle": [
+      {
+       "v": "leggero, naturalmente ignifugo, ammortizza, biodegradabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 85
+       }
+      },
+      {
+       "v": "pari o inferiore alle schiume di polistirene",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 85
+       }
+      }
+     ]
+    },
+    {
+     "slug": "canna-zucchero",
+     "nome": "Canna da zucchero",
+     "celle": [
+      {
+       "v": "abbondante, compostabile, vita breve",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 87
+       }
+      },
+      {
+       "v": "relativamente economica",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 87
+       }
+      }
+     ]
+    },
+    {
+     "slug": "buccia-arancia",
+     "nome": "Buccia d’arancia",
+     "celle": [
+      {
+       "v": "resistente, assorbe il suono, compostabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 89
+       }
+      },
+      {
+       "v": "può costare meno dei materiali tipo cartone, simile all’MDF",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 89
+       }
+      }
+     ]
+    },
+    {
+     "slug": "pla",
+     "nome": "PLA",
+     "celle": [
+      {
+       "v": "compostabile, trasparente, rigido, poco durevole",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 91
+       }
+      },
+      {
+       "v": "non ancora competitivo con le plastiche da petrolio",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 91
+       }
+      }
+     ]
+    },
+    {
+     "slug": "olio-ricino",
+     "nome": "Olio di ricino",
+     "celle": [
+      {
+       "v": "tenace, resistente, basso attrito",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 93
+       }
+      },
+      {
+       "v": "più caro di altri oli di semi come girasole e colza",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 93
+       }
+      }
+     ]
+    },
+    {
+     "slug": "lattice",
+     "nome": "Lattice",
+     "celle": [
+      {
+       "v": "ottima resilienza e resistenza a trazione, poco resistente a sostanze chimiche e raggi UV",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 95
+       }
+      },
+      {
+       "v": "prezzo molto variabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 95
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Sughero e gomma naturale",
+   "paragrafi": [
+    "Il {{l:sughero|sughero}} è leggerissimo: la sua densità è di 0,10–0,22 g/cm³ {{c:delcurto:237}}. Il Portogallo ne produce circa il 60% del totale mondiale, oltre 300.000 tonnellate l’anno {{c:lefteri:73}}.",
+    "Il lattice è la materia prima della gomma naturale, che diventa elastica e stabile con la {{t:vulcanizzazione|reazione con lo zolfo che lega tra loro le catene della gomma}} {{c:delcurto:277}} {{c:lefteri:95}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "Rattan (p. 77) e lattice (p. 95): Lefteri dà prezzi degli anni ’90 e del 2009/2011, non del 2014/15: non riportati in tabella. Nella scheda del lattice ci sono i prezzi in € di Del Curto (pp. 32 e 278).",
+  "Paglia di grano (p. 81): prezzo per pannello, non al kg: non riportato."
+ ]
+}

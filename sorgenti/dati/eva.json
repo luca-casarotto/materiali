@@ -1,0 +1,273 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri chiama l’EVA «copoliestere» (p. 104), ma il nome stesso dice che è un copolimero di etilene e vinilacetato: il termine non è riportato.",
+  "Il piano indicava una citazione dell’EVA nel Del Curto a p. 270; sull’immagine della pagina non c’è. La colonna del Del Curto è n.d."
+ ],
+ "slug": "eva",
+ "nome": "Etilene-vinilacetato",
+ "sigla": "EVA",
+ "nomeOriginale": "EVA (Ethylene Vinyl Acetate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Un polimero morbido e gommoso che assorbe gli urti, resta flessibile al freddo e si colora facilmente: è il materiale delle suole delle scarpe da corsa {{c:lefteri:104}} {{c:lefteri:105}}.",
+ "inBreve": [
+  "Guardare dove si usa un materiale aiuta a capirne le proprietà. L’EVA si usa molto nelle scarpe da corsa perché ammortizza bene e regge un’usura enorme. Visto che si corre spesso al freddo, deve anche resistere alle basse temperature restando flessibile; e poiché incontra ogni tanto olio e grasso, deve resistere a molti agenti chimici {{c:lefteri:104}}.",
+  "È un materiale versatile, morbido e gommoso, che si lavora in molte forme, dalle gomme dense agli espansi che ammortizzano le scarpe da corsa {{c:lefteri:104}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Esistono gradi trasparenti, ma allo stato naturale l’EVA è di un traslucido pallido che accetta molto bene il colore. È più morbido, più limpido e più gommoso dell’LDPE, quindi si crepa meno. Il contenuto di vinilacetato va dal 4 al 30%: aumentandolo crescono trasparenza e flessibilità {{c:lefteri:104}}.",
+   "Si stampa a iniezione, si estrude, si soffia e si termoforma; i pezzi si saldano a ultrasuoni, a piastra calda o a radiofrequenza. Assorbe bene le cariche e, per gli imballaggi, diventa film estruso, soffiato o colato e si miscela facilmente con altri materiali {{c:lefteri:104}}.",
+   "Per altri materiali gommosi si possono considerare il {{l:silicone|silicone}}, che regge temperature più alte, e i {{l:tpe|TPE}} o TPV {{c:lefteri:104}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Più vinilacetato, più morbido",
+   "didascalia": "Come cambia l’EVA al crescere del contenuto di vinilacetato, tra il 4 e il 30% {{c:lefteri:104}}.",
+   "passi": [
+    {
+     "titolo": "4% di vinilacetato",
+     "testo": "meno trasparente e meno flessibile"
+    },
+    {
+     "titolo": "Più vinilacetato",
+     "testo": "crescono trasparenza e flessibilità"
+    },
+    {
+     "titolo": "30% di vinilacetato",
+     "testo": "più trasparente e più flessibile"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "morbido e flessibile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "104-105"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "regge un’usura enorme",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 104
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "buona flessibilità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 105
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "eccellente; ottimo assorbimento di energia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 105
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È adatto a pezzi che devono ammortizzare, come suole e paracolpi {{c:lefteri:104}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste meno alle alte temperature che al freddo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 104
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "biologicamente inerte",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 105
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "traslucido pallido; esistono gradi trasparenti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 104
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,50",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 105
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "65",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 105
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "resiste a molti agenti chimici, come olio e grasso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 104
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È tenace e assorbe gli urti {{c:lefteri:104}}.",
+  "È morbido e flessibile {{c:lefteri:104}}.",
+  "Si colora bene {{c:lefteri:104}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:104}}."
+ ],
+ "contro": [
+  "Resiste meno alle alte temperature che al freddo {{c:lefteri:104}}."
+ ],
+ "applicazioni": [
+  "Uno degli usi più comuni è la colla delle pistole a caldo, che sfrutta la sua bassa resistenza al calore. Poi suole di scarpe da corsa, tappetini per auto, impugnature, basi di alcune cucitrici, tubi flessibili, selle di bicicletta, tappetini per giradischi, tubi di aspirapolvere, paracolpi, vaschette per il ghiaccio e le Crocs. Sostituisce spesso il {{l:pvc|PVC}}, anche nei dispositivi medici; non contenendo plastificanti per renderlo flessibile, va bene anche per le tettarelle dei biberon {{c:lefteri:104}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione e film"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   },
+   {
+    "nome": "saldatura a ultrasuoni",
+    "gemello": "saldatura-ultrasuoni"
+   },
+   {
+    "nome": "saldatura a piastra calda",
+    "gemello": "saldatura-piastra-calda"
+   }
+  ],
+  "fonte": "{{c:lefteri:104}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori {{c:lefteri:105}}.",
+  "**Costo.** Basso: 1,96 €/kg {{c:lefteri:105}}.",
+  "**Sostenibilità.** Fonde a bassa temperatura, quindi non richiede molta energia; è riciclabile {{c:lefteri:104}}."
+ ],
+ "famiglia": "Polimeri tecnici termoplastici, morbidi e gommosi {{c:lefteri:104}}."
+}

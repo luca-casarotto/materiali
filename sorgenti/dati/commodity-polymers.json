@@ -1,0 +1,432 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "commodity-polymers",
+ "titolo": "Polimeri di largo consumo",
+ "originale": "Oil-based — Commodity Polymers",
+ "descrizione": "Le nove plastiche di largo consumo: struttura, temperature, densità, costo e riciclo.",
+ "sintesi": "Nove materiali: le due schiume da imballaggio, le plastiche più diffuse negli oggetti di tutti i giorni e alcune famiglie più particolari come i poliuretani e il PVA {{c:lefteri:140-157}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa le accomuna",
+   "paragrafi": [
+    "Il prezzo basso e la diffusione enorme sono il tratto comune: il {{l:pp|polipropilene}} costa quanto il {{l:pe|polietilene}} e il {{l:ps|polistirene}}, il polietilene è la famiglia di plastiche più usata al mondo e il {{l:pvc|PVC}} una delle più diffuse {{c:lefteri:144}} {{c:lefteri:150}} {{c:lefteri:156}}.",
+    "Si parla anche di «polimeri di massa», prodotti in grandi quantità e usati in moltissimi settori. In Europa circa il 70% delle materie plastiche è fatto di soli cinque polimeri: PE, PP, PS, PVC e {{l:pet|PET}} {{cv:delcurto:248}}. In altri punti della stessa fonte i polimeri di massa sono quattro, senza il PET {{cv:delcurto:269}} {{cv:delcurto:285}}.",
+    "Le due etichette non coincidono del tutto. Tra le plastiche di largo consumo rientrano anche il {{l:pmma|PMMA}}, i {{l:pur|poliuretani}}, il {{l:pva|PVA}} e le schiume {{l:epp|EPP}} ed {{l:eps|EPS}} {{c:lefteri:140-157}}; il PMMA, per struttura, è un polimero amorfo {{c:delcurto:272}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le nove schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:140-157}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto costano",
+   "unita": "€/kg",
+   "didascalia": "Prezzo al kg di ciascun materiale {{c:lefteri:140-157}}. Per i poliuretani il prezzo è quello del TPU, la versione termoplastica {{c:lefteri:153}}. Per EPP e PE manca un prezzo numerico: l'EPP ha un costo relativamente basso {{c:lefteri:140}}, mentre l'HDPE per stampaggio rotazionale costa poco più del PET per bottiglie {{c:lefteri:145}}.",
+   "voci": [
+    {
+     "nome": "EPP",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "EPS",
+     "valore": {
+      "v": "1,30",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 143
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PE",
+     "valore": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "PET",
+     "valore": {
+      "v": "1,30",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 147
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PMMA",
+     "valore": {
+      "v": "2,55",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 149
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PP",
+     "valore": {
+      "v": "1,55",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 151
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PUR (TPU)",
+     "valore": {
+      "v": "2,55",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 153
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PVA",
+     "valore": {
+      "v": "0,75",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 155
+      },
+      "u": "£/kg"
+     }
+    },
+    {
+     "nome": "PVC",
+     "valore": {
+      "v": "0,65",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 157
+      },
+      "u": "£/kg"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Amorfi e semicristallini",
+   "paragrafi": [
+    "Per capire come si comporta una plastica si parte dalla struttura. In un polimero {{t:amorfo|con atomi o catene disposti senza un ordine regolare}} c'è una sola temperatura caratteristica, la transizione vetrosa Tg: sotto la Tg il materiale è rigido e vetroso, sopra diventa gommoso e la sua rigidità crolla di circa tre ordini di grandezza, da valori dell'ordine del GPa a valori dell'ordine del MPa {{c:delcurto:262}}.",
+    "Un polimero semicristallino ha invece due fasi: quella amorfa, con la sua Tg, e quella cristallina, che fonde alla temperatura di fusione Tm. Tra Tg e Tm i cristalli tengono insieme il materiale mentre la parte amorfa è gommosa, e la rigidità dipende da quanta parte del polimero è cristallina {{c:delcurto:279-280}}.",
+    "La struttura si vede anche a occhio: un polimero amorfo e omogeneo, come il {{l:pc|policarbonato}}, è trasparente; un semicristallino, come il polietilene, è in genere opaco o traslucido {{c:delcurto:48}}. Per il progetto: se serve trasparenza si guarda agli amorfi, come il PMMA, molto trasparente e resistente ai raggi UV, quindi adatto all'esterno {{c:delcurto:272}}."
+   ]
+  },
+  {
+   "tipo": "finestre",
+   "titolo": "Le temperature caratteristiche",
+   "didascalia": "Tg e Tm dei polimeri di questa famiglia per cui sono disponibili {{c:delcurto:269}} {{c:delcurto:272}} {{c:delcurto:285}} {{c:delcurto:287}} {{c:delcurto:294}}. Per il PE la barra arriva al limite superiore dell'intervallo di Tm. Lettura progettuale: per PE e PP la Tg è sotto la temperatura ambiente, per cui il loro modulo a temperatura ambiente dipende dal grado di cristallinità {{c:delcurto:280}}; il PVC non plastificato e il PMMA hanno la Tg sopra la temperatura ambiente e a temperatura ambiente sono vetrosi {{c:delcurto:269}} {{c:delcurto:272}}.",
+   "voci": [
+    {
+     "nome": "PE",
+     "tg": {
+      "v": "circa −100",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 285
+      }
+     },
+     "tm": {
+      "v": "110–135",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 285
+      }
+     },
+     "tmNumero": 135
+    },
+    {
+     "nome": "PP",
+     "tg": {
+      "v": "circa −10",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 287
+      }
+     },
+     "tm": {
+      "v": "circa 165",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 287
+      }
+     }
+    },
+    {
+     "nome": "PET",
+     "tg": {
+      "v": "circa 80",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 294
+      }
+     },
+     "tm": {
+      "v": "circa 265",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 294
+      }
+     }
+    },
+    {
+     "nome": "PVC rigido",
+     "tg": {
+      "v": "80",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 269
+      }
+     },
+     "tm": {
+      "v": "n.d."
+     }
+    },
+    {
+     "nome": "PMMA",
+     "tg": {
+      "v": "105",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 272
+      }
+     },
+     "tm": {
+      "v": "n.d."
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Struttura, densità e costo",
+   "intro": [
+    "Solo i polimeri per cui sono disponibili dati propri {{c:delcurto:269-297}}."
+   ],
+   "colonne": [
+    "Polimero",
+    "Struttura",
+    "Densità",
+    "Costo"
+   ],
+   "righe": [
+    {
+     "nome": "PE",
+     "slug": "pe",
+     "celle": [
+      {
+       "v": "semicristallino",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 285
+       }
+      },
+      [
+       {
+        "v": "0,915–0,960",
+        "u": "g/cm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 285
+        }
+       },
+       {
+        "v": "0,9",
+        "u": "kg/dm³",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 30
+        }
+       }
+      ],
+      [
+       {
+        "v": "1,30",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": "285,297"
+        }
+       },
+       {
+        "v": "1,10",
+        "u": "€/kg",
+        "fonte": {
+         "libro": "delcurto",
+         "pagina": 32
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "nome": "PP",
+     "slug": "pp",
+     "celle": [
+      {
+       "v": "semicristallino",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 287
+       }
+      },
+      {
+       "v": "0,90–0,91",
+       "u": "g/cm³",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 288
+       }
+      },
+      {
+       "v": "1,30",
+       "u": "€/kg",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": "287,297"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "PET",
+     "slug": "pet",
+     "celle": [
+      {
+       "v": "semicristallino",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 297
+       }
+      },
+      {
+       "v": "1,38",
+       "u": "g/cm³",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 294
+       }
+      },
+      {
+       "v": "1,60",
+       "u": "€/kg",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": "294,297"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "PVC",
+     "slug": "pvc",
+     "celle": [
+      {
+       "v": "amorfo",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 269
+       },
+       "nota": "con una piccola quota cristallina (5–10%)"
+      },
+      {
+       "v": "1,4",
+       "u": "g/cm³",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 269
+       }
+      },
+      {
+       "v": "1",
+       "u": "€/kg",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 269
+       },
+       "nota": "valore indicativo"
+      }
+     ]
+    },
+    {
+     "nome": "PMMA",
+     "slug": "pmma",
+     "celle": [
+      {
+       "v": "amorfo",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 272
+       }
+      },
+      {
+       "v": "1,18",
+       "u": "g/cm³",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 272
+       }
+      },
+      {
+       "v": "circa 2,00",
+       "u": "€/kg",
+       "fonte": {
+        "libro": "delcurto",
+        "pagina": 272
+       }
+      }
+     ]
+    }
+   ],
+   "note": [
+    "Per il PE si trovano due densità, un intervallo e un valore unico, e due costi, 1,30 e 1,10 €/kg: compaiono entrambi, ciascuno con la sua pagina, senza farne la media {{c:delcurto:30}} {{c:delcurto:32}} {{c:delcurto:285}}.",
+    "EPP, EPS, poliuretani e PVA non hanno qui una riga: espansi ed elastomeri saranno trattati nelle schede dei singoli materiali {{c:delcurto:305}} {{c:delcurto:275}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Il PVC rigido e il PVC plastificato",
+   "paragrafi": [
+    "Lo stesso polimero può dare materiali molto diversi. Il PVC senza additivi è amorfo e vetroso a temperatura ambiente, perché la sua Tg è di 80 °C {{c:delcurto:269}}. Aggiungendo un {{t:plastificante|sostanza a bassa massa molecolare che, mescolata al polimero, ne abbassa la temperatura di transizione vetrosa}} la Tg scende: con circa il 50% di plastificante il modulo passa da circa 1 GPa a circa 1 MPa e il PVC diventa gommoso {{c:delcurto:269-270}}.",
+    "Questa versatilità si sente al tatto: si va da un PVC asciutto e quasi polveroso fino a quello appiccicoso e gommoso dei gonfiabili per bambini {{c:lefteri:156}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Riciclo e sostenibilità",
+   "paragrafi": [
+    "Nel simbolo di riciclo il PET porta il numero 1, l'HDPE il 2, il PVC il 3, l'LDPE il 4 e il PP il 5 {{c:lefteri:144}} {{c:lefteri:146}} {{c:lefteri:150}} {{c:lefteri:156}}. I poliuretani in genere non si riciclano; l'uso più comune degli scarti è macinarli e legarli di nuovo a bassa temperatura {{c:lefteri:152-153}}.",
+    "Le schiume pongono un problema particolare: l'EPS è circa per il 98% aria e usa poca materia prima, ma come l'EPP finisce spesso in imballaggi voluminosi di breve durata, difficili da smaltire {{c:lefteri:140}} {{c:lefteri:142}}. Il PVA, all'opposto, è solubile in acqua e biodegradabile {{c:lefteri:154}}. Per il PVC restano le preoccupazioni legate alle diossine prodotte durante produzione, riciclo e incenerimento, e agli additivi stabilizzanti e plastificanti {{c:lefteri:156}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "Lefteri p. 140 (voce EPP): la frase che dice l'EPS molto meno fragile e più flessibile sembra riferita all'EPP, visto che a p. 142 l'EPS è descritto come meno prestazionale dell'EPP. Non riportata nel sito.",
+  "Lefteri p. 146: il sottotitolo della voce PET riporta un nome alternativo ('aka Polythene') che nel resto del libro non è associato al PET. Non riportato nel sito.",
+  "Del Curto p. 248 contro pp. 269 e 285: i polimeri di massa sono cinque (con il PET) a p. 248 e quattro alle pp. 269 e 285. Riportate entrambe le versioni."
+ ]
+}

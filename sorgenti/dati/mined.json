@@ -1,0 +1,54 @@
+{
+ "tipo": "sezione",
+ "slug": "mined",
+ "titolo": "Materiali estratti",
+ "originale": "Mined",
+ "descrizione": "Metalli, ceramici e vetri: i materiali estratti dalla terra.",
+ "sintesi": "Dalle leghe a memoria di forma al marmo, fino ai vetri sottili e flessibili e ai ceramici avanzati: la sezione più varia, divisa in metalli, ceramici e vetri {{c:lefteri:159}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Se c’è un tratto comune, sono le associazioni che questi materiali portano con sé, legate a usi antichissimi che risalgono all’età del ferro e del bronzo {{c:lefteri:159}}.",
+    "I ceramici vanno dai mattoni alle tazze da tè, dai giubbotti antiproiettile ai coltelli da cucina: si plasmano con facilità e diventano materiali durissimi, usati anche in ambienti estremi come le piastrelle dello Space Shuttle {{c:lefteri:159}}.",
+    "Circa tre quarti degli elementi della tavola periodica sono metalli, e circa la metà di questi ha un’importanza commerciale; da loro si ricavano almeno 10.000 leghe diverse, come l’{{l:acciaio-inox|acciaio inossidabile}}, in cui ferro, {{l:cromo|cromo}} e {{l:nichel|nichel}} portano ciascuno le proprie qualità {{c:lefteri:159}}."
+   ]
+  },
+  {
+   "tipo": "collegamenti",
+   "titolo": "Le cinque sottocategorie",
+   "voci": [
+    {
+     "slug": "metal-non-ferrous",
+     "testo": "Metalli preziosi, {{l:rame|rame}} e sue leghe, metalli leggeri come {{l:alluminio|alluminio}}, {{l:magnesio|magnesio}} e {{l:titanio|titanio}}; qui stanno anche {{l:fibra-carbonio|fibra di carbonio}} e {{l:grafite|grafite}} {{c:lefteri:160-193}}."
+    },
+    {
+     "slug": "metal-ferrous",
+     "testo": "Ferro, {{l:molibdeno|molibdeno}}, {{l:acciaio|acciaio}} e acciaio inossidabile {{c:lefteri:194-201}}."
+    },
+    {
+     "slug": "traditional-ceramics",
+     "testo": "{{l:porcellana|Porcellana}}, {{l:bone-china|bone china}}, {{l:terraglia|terraglia}}, {{l:gres|gres}}, {{l:terracotta|terracotta}}, ma anche {{l:cemento|cemento}}, {{l:granito|granito}}, {{l:marmo|marmo}} e {{l:vetroceramica|vetroceramica}} {{c:lefteri:202-219}}."
+    },
+    {
+     "slug": "advanced-ceramics",
+     "testo": "{{l:allumina|Allumina}}, carburi, {{l:nitruro-silicio|nitruro di silicio}}, {{l:silice|silice}} e {{l:zirconia|zirconia}}: durezza estrema e resistenza all’usura {{c:lefteri:220-231}}."
+    },
+    {
+     "slug": "glass",
+     "testo": "{{l:vetro-sodocalcico|Vetro sodico-calcico}}, {{l:borosilicato|borosilicato}}, {{l:vetro-piombo|vetro al piombo}}, {{l:alluminosilicato|vetro alluminosilicato}} e {{l:quarzo-piezo|quarzo piezoelettrico}} {{c:lefteri:232-241}}."
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Tre famiglie a confronto",
+   "paragrafi": [
+    "I ceramici sono duri, resistono alle alte temperature e sono fragili; nella stessa famiglia rientrano anche il diamante e la grafite {{c:delcurto:172}}.",
+    "Il vetro è un ceramico {{t:amorfo|con atomi o catene disposti senza un ordine regolare}}: la sua struttura non ha l’ordine dei cristalli {{c:delcurto:192}}.",
+    "Nei metalli le proprietà fisiche delle leghe sono spesso simili a quelle dei metalli puri, mentre quelle meccaniche sono sempre più alte, anche di molto {{c:delcurto:121}}."
+   ]
+  }
+ ]
+}

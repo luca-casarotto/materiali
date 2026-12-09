@@ -1,0 +1,265 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri non dà la densità del sughero, il Del Curto sì (0,10–0,22 g/cm³, p. 237, controllato sull’immagine della pagina). Le due fonti descrivono le stesse proprietà, senza conflitti."
+ ],
+ "slug": "sughero",
+ "nome": "Sughero",
+ "sigla": "",
+ "nomeOriginale": "Cork",
+ "sintesi": "La corteccia della quercia da sughero: leggerissima, elastica, impermeabile a liquidi e gas, ottimo isolante; non si assottiglia quando si allunga {{c:lefteri:72}} {{c:delcurto:237}}.",
+ "inBreve": [
+  "Gli scrittori di fantascienza degli anni Sessanta non avrebbero puntato sul sughero, usato da millenni, che all’inizio del XXI secolo resta un materiale ad alta tecnologia. Questa “buccia d’albero” ha protetto i serbatoi dello space shuttle al rientro nell’atmosfera grazie all’isolamento termico: 1 cm di sughero contiene 40 milioni di celle d’aria {{c:lefteri:72}}.",
+  "Il sughero può evocare sottopiatti, bacheche e mercatini natalizi. Guardato senza queste associazioni è un materiale rinnovabile, naturale, molto leggero e impermeabile all’acqua, che al tatto sembra una spugna naturale densa e calda. È uno dei pochi materiali con un {{t:coefficiente di Poisson|rapporto tra l’accorciamento trasversale e l’allungamento di un materiale tirato; se vale zero, il materiale tirato non si assottiglia}} pari a zero: tirato, non si assottiglia come la maggior parte dei materiali elastici {{c:lefteri:72}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È la {{l:corteccia|corteccia}} della quercia da sughero e pesa da 0,10 a 0,22 g/cm³. È impermeabile ai liquidi e ai gas e isola molto bene dal calore, dall’elettricità e dal suono. È molto elastico: si può comprimere e deformare molto e, tolto il carico, torna alle dimensioni iniziali {{c:delcurto:237}}.",
+   "È uno dei {{t:solidi cellulari|materiali fatti di celle piene di gas, delimitate da pareti e spigoli di materiale solido}} naturali, con la {{l:balsa|balsa}}, le spugne, il corallo e la pomice {{c:delcurto:306}}.",
+   "È rinnovabile, biodegradabile ed elastico; smorza vibrazioni e urti, è impermeabile a liquidi e gas e isola bene dal calore {{c:lefteri:73}}. Si lavora a macchina, si fresa, si tornisce e si taglia come il legno; si forma con un processo simile allo stampaggio a compressione della plastica. Diventa foglio, tessuto e, con scaglie di sugheri diversi, un composito decorativo {{c:lefteri:72}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto ai legni",
+   "unita": "g/cm³",
+   "didascalia": "Densità del sughero, del legno più leggero e di quello più pesante, e di due pannelli derivati dal legno {{c:delcurto:231}} {{c:delcurto:236}} {{c:delcurto:237}}. Per gli intervalli la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Guaiaco",
+     "valore": {
+      "v": "1,3",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     }
+    },
+    {
+     "nome": "MDF",
+     "valore": {
+      "v": "0,5–0,9",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 236
+      }
+     },
+     "numero": 0.9
+    },
+    {
+     "nome": "Truciolato",
+     "valore": {
+      "v": "0,5–0,8",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 236
+      }
+     },
+     "numero": 0.8
+    },
+    {
+     "nome": "Sughero",
+     "valore": {
+      "v": "0,10–0,22",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 237
+      }
+     },
+     "numero": 0.22,
+     "evidenzia": true
+    },
+    {
+     "nome": "Balsa",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,10–0,22",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 237
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buon rapporto resistenza-peso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 72
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "elastico; coefficiente di Poisson pari a zero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "72-73"
+    }
+   },
+   "delcurto": {
+    "v": "molto elastico: compresso, torna alle dimensioni iniziali",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 237
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "smorza vibrazioni e urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 73
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buon isolante termico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 73
+    }
+   },
+   "delcurto": {
+    "v": "ottimo isolante di calore, elettricità e suono",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 237
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "impermeabile a liquidi e gas; biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 73
+    }
+   },
+   "delcurto": {
+    "v": "impermeabile a liquidi e gas",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 237
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 73
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:72}}.",
+  "Ha un buon rapporto resistenza-peso {{c:lefteri:72}}.",
+  "Resiste all’acqua {{c:lefteri:72}}.",
+  "È biodegradabile {{c:lefteri:72}}."
+ ],
+ "contro": [
+  "Può soffrire di associazioni datate e da prodotto economico {{c:lefteri:72}}."
+ ],
+ "applicazioni": [
+  "L’industria portoghese del sughero soffre la sostituzione dei tappi con quelli a vite e cerca altri sbocchi: oltre a sottopiatti e oggetti da mercatino, il sughero serve per bersagli delle freccette, solette, supporti antivibranti, impugnature di articoli sportivi come le canne da pesca, galleggianti e mobili contemporanei. Uno dei campi più grandi sono i tessuti di sughero, in moltissimi colori, effetti e finiture, per borse e perfino imbottiti; in Portogallo è diventato persino un francobollo {{c:lefteri:73}}.",
+  "Si usa per turaccioli, galleggianti da rete e salvagenti, isolanti e agglomerati come la suberina, per rivestimenti, guarnizioni e linoleum {{c:delcurto:237}}; nei rivestimenti fa da isolante {{c:delcurto:235}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione meccanica e fresatura",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "tornitura"
+   },
+   {
+    "nome": "formatura simile allo stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "tessitura in tessuto di sughero",
+    "gemello": "tessitura"
+   }
+  ],
+  "fonte": "{{c:lefteri:72}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il Portogallo è tra i maggiori esportatori: copre il 60% della produzione mondiale, con oltre 300.000 tonnellate l’anno. Grandi produttori sono anche Spagna, Algeria e Marocco {{c:lefteri:73}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economico {{c:lefteri:73}}.",
+  "**Sostenibilità.** Le querce da sughero assorbono fino a cinque volte più CO₂ degli altri alberi e danno un nuovo raccolto di corteccia ogni nove anni: una pianta adulta ne dà abbastanza per 4000 tappi. La raccolta si fa d’estate, quando la corteccia si dilata e si stacca da sola dallo strato interno {{c:lefteri:72}}. Le querce da sughero resistono anche agli incendi, e per questo si piantano come barriere tagliafuoco {{c:lefteri:73}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

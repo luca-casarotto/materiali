@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 1 come primo lotto di campioni; barra con 18 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 15 pagine
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 1 · aggiornato il 7 dicembre 2026</p>
+<h1>Gruppo 1 pronto: home, sezioni e sottocategorie (18 di 139)</h1>
+<p>Ho scritto le <strong>15 pagine</strong> del primo gruppo: la home, le tre sezioni (coltivati, da petrolio, estratti) e le undici sottocategorie che mancavano. Con le tre pilota, il sito ha ora <strong>18 pagine</strong> e tutta la navigazione dall'alto fino all'elenco delle schede.</p>
+<p><code>node build.js</code> supera tutti i controlli: fonti, pagine citate, collegamenti, piede, prezzi in euro, media vietati, unità SI. Nel browser non c'è nessuno sbordamento orizzontale, né a 375 px né a 1280 px, e nessuna etichetta dei grafici esce dal disegno.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 18 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 18 costruite.</p>
+<div class="figs">
+<div><b>580</b><small>valori, ciascuno con libro e pagina (erano 256)</small></div>
+<div><b>24</b><small>valori «n.d.», assenti nelle fonti</small></div>
+<div><b>9</b><small>conflitti, mostrati entrambi con la fonte</small></div>
+<div><b>17</b><small>dubbi sulle fonti</small></div>
+<div><b>23</b><small>termini tecnici spiegati nel testo</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 15 pagine nuove</h2>
+<table class="stack">
+<thead><tr><th>Pagina</th><th>Che cosa contiene</th><th>Grafico o tabella</th></tr></thead>
+<tbody>
+<tr><td data-l="Pagina"><strong>Home</strong></td><td data-l="Contenuto">a che cosa serve il sito, le tre sezioni, come si sceglie un materiale, come leggere una scheda, gli 8 approfondimenti</td><td data-l="Grafico">schede-collegamento</td></tr>
+<tr><td data-l="Pagina"><strong>Coltivati</strong></td><td data-l="Contenuto">una famiglia in crescita; il legno in breve (dolci e duri, acqua)</td><td data-l="Grafico">5 sottocategorie</td></tr>
+<tr><td data-l="Pagina"><strong>Da petrolio</strong></td><td data-l="Contenuto">che cosa sono le plastiche; termoplastici e termoindurenti</td><td data-l="Grafico">2 sottocategorie</td></tr>
+<tr><td data-l="Pagina"><strong>Estratti</strong></td><td data-l="Contenuto">metalli, ceramici e vetri a confronto</td><td data-l="Grafico">5 sottocategorie</td></tr>
+<tr><td data-l="Pagina">Legni di conifera</td><td data-l="Contenuto">dolci e duri, il legno e l'acqua</td><td data-l="Grafico">densità (kg/m³); costo e provenienza</td></tr>
+<tr><td data-l="Pagina">Legni di latifoglia</td><td data-l="Contenuto">curvatura a vapore, densità e resistenza, derivati del legno</td><td data-l="Grafico">densità di 13 legni; conflitto balsa; costo relativo</td></tr>
+<tr><td data-l="Pagina">Fibre</td><td data-l="Contenuto">fibre rinnovabili e compostabili</td><td data-l="Grafico">caratteri, costo, disponibilità</td></tr>
+<tr><td data-l="Pagina">Di origine animale</td><td data-l="Contenuto">cuoio, pelle di pesce, materiali sperimentali</td><td data-l="Grafico">costo e disponibilità</td></tr>
+<tr><td data-l="Pagina">Di origine vegetale</td><td data-l="Contenuto">rinnovabilità, sostituti delle plastiche, sughero e gomma</td><td data-l="Grafico">caratteri e costo di 13 materiali</td></tr>
+<tr><td data-l="Pagina">Polimeri tecnici</td><td data-l="Contenuto">prestazioni, termoplastici e termoindurenti, PA e acqua</td><td data-l="Grafico">costo (scala log.); Tg e Tm di 6 polimeri; densità e costo</td></tr>
+<tr><td data-l="Pagina">Metalli non ferrosi</td><td data-l="Contenuto">rame, alluminio, titanio, magnesio, zinco</td><td data-l="Grafico">costo di 17 metalli (scala log.); Tab. 6.1</td></tr>
+<tr><td data-l="Pagina">Metalli ferrosi</td><td data-l="Contenuto">acciai, inossidabili, ghise</td><td data-l="Grafico">costo; Tab. 6.1</td></tr>
+<tr><td data-l="Pagina">Ceramici tradizionali</td><td data-l="Contenuto">proprietà dei ceramici, mattoni, smalti</td><td data-l="Grafico">costo relativo di 9 materiali</td></tr>
+<tr><td data-l="Pagina">Ceramici avanzati</td><td data-l="Contenuto">usi estremi, dove si trovano</td><td data-l="Grafico">tenacità KIC (scala log.); costo</td></tr>
+<tr><td data-l="Pagina">Vetri</td><td data-l="Contenuto">struttura, ottica, vetri di sicurezza, quarzo piezoelettrico</td><td data-l="Grafico">shock termico; tipi di vetro e usi</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Che cosa è cambiato nel codice</h2>
+<ul>
+<li>Modelli <strong>home</strong> e <strong>sezione</strong>: la home non ha briciole, le sezioni hanno l'etichetta «Sezione».</li>
+<li>Nuovo blocco <code>collegamenti</code>: schede-collegamento con il colore della famiglia, il numero di schede e un testo citato.</li>
+<li><strong>Conversione dei prezzi estesa</strong> agli intervalli («2–3 £/kg» → «2,61–3,92 €/kg») e a £/m². Sopra i 100 € si mostrano numeri interi con il punto delle migliaia (oro: 43.401 €/kg). Nei grafici la barra arriva al valore più alto dell'intervallo.</li>
+<li>Nei grafici a barre un valore «da verificare» lo dice anche nell'etichetta della barra; la build si ferma se il nome di una barra è troppo lungo per l'asse.</li>
+<li>Nella home il titolo della scheda del browser non si ripete più.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Tutti i numeri del Del Curto usati nel gruppo li ho controllati sull'immagine della pagina, non solo sull'OCR: pp. 121 (Tab. 6.1), 123, 124, 126, 130, 134, 136, 139, 140, 175, 180, 182, 186, 194, 195, 203, 205, 227, 228, 231, 233, 235, 236, 271, 273, 290, 292, 294, 295.</li>
+<li>I 75 valori numerici del Lefteri usati nelle 18 pagine li ha confrontati uno script con il testo della pagina citata: compaiono tutti, alla pagina giusta.</li>
+<li>Ho tolto un paragrafo su smalti e cottura (p. 180) perché sta nel §8.4.2, tra i processi che hai escluso.</li>
+<li>Le frasi più tecniche le ho confrontate con il testo della fonte, e diverse le ho corrette: per esempio i derivati del legno (pp. 234–236) e i vetri di sicurezza, che sono armati, temprati o stratificati (p. 202).</li>
+<li>Le densità dei legni vengono dalle Key features di ciascuna voce. Quella del faggio (720 kg/m³, p. 29) nell'estratto automatico era tagliata e l'ho ripresa dal testo completo.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Conflitti mostrati nelle pagine</h2>
+<ul>
+<li><strong>Balsa:</strong> 40 kg/m³ (Lefteri p. 47) contro circa 0,2 g/cm³ (Del Curto p. 231). Sono riportati entrambi in un riquadro della pagina dei legni di latifoglia.</li>
+<li><strong>Costo di sei polimeri tecnici</strong> (PS, PC, PA, POM, PBT, PTFE): il prezzo in sterline convertito e il prezzo in euro dell'altro libro sono diversi. Nella tabella compaiono entrambi, ciascuno con la sua fonte visibile.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Dubbi nuovi, da vedere insieme</h2>
+<ol>
+<li><span class="tag">da verificare</span> <strong>Peltro (p. 173) e nichel (p. 187):</strong> il prezzo in dollari (20 e 14 $) è più basso di quello in sterline (30 e 22 £), cosa incoerente. Nel grafico tengo il valore in sterline, segnato «da verificare».</li>
+<li><strong>Tenacità KIC (p. 186):</strong> il libro scrive l'unità come MPa × m<sup>−1/2</sup>. L'unità corretta è MPa·m<sup>1/2</sup> e nel sito la mostro così.</li>
+<li><strong>Dilatazione del vetro di silice</strong> (Tab. 9.3, p. 203): la tabella dà 5,5, più del borosilicato (3,3), ma il testo di p. 195 dice che è la più bassa. Non uso quel valore.</li>
+<li><strong>Titanio:</strong> E = 105 GPa nella Tab. 6.1, 110 GPa a p. 137. <strong>Rame e magnesio a p. 120:</strong> 30 GPa e 1,8 g/cm³ contro 125 GPa e 1,7 g/cm³ in tabella. Uso la tabella.</li>
+<li><strong>PBT:</strong> costo 2,50–4,20 €/kg a p. 294 e 2,50–4 €/kg a p. 297. Uso il valore del testo.</li>
+<li><strong>Silice nel vetro:</strong> «circa il 75%» nei vetri comuni (p. 194), ma 65–73% per i sodico-calcici nella Tab. 9.1 (p. 195). Nel sito resta il «circa 75%» del testo.</li>
+<li><strong>Prezzi esclusi:</strong> rattan (anni '90), lattice (2009 e 2011) e paglia di grano (prezzo al pannello). Non sono del 2014/15 o non si possono confrontare al kg. Il prezzo della corteccia invece è al m² e lo riporto, convertito in €/m².</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Come <strong>gruppo 2</strong> propongo le pagine che oggi compaiono nel menu come «in preparazione»: i 7 approfondimenti rimanenti e le 3 pagine di servizio (Indice A–Z, Glossario, Bibliografia), 10 pagine in tutto. Dal gruppo 3 si passa alle 112 schede, a gruppi di circa 15.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<18)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

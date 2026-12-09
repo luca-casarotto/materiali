@@ -1,0 +1,6 @@
+.DS_Store
+# testo trascritto dei libri (protetto da diritto d'autore): resta solo sul computer
+sorgenti/fonti/**/*.txt
+sorgenti/fonti/**/*.tsv
+# prodotto da node build.js
+sorgenti/rapporto-build.json

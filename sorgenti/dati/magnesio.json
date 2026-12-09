@@ -1,0 +1,266 @@
+{
+ "tipo": "scheda",
+ "slug": "magnesio",
+ "nome": "Leghe di magnesio",
+ "sigla": "Mg",
+ "nomeOriginale": "Magnesium Alloys (Mg)",
+ "sintesi": "Il metallo d’uso comune più leggero, rigido rispetto al peso e facile da colare, ma poco resistente alla corrosione e infiammabile {{c:lefteri:176}}.",
+ "inBreve": [
+  "Dai primi utensili ai primi tentativi di volare abbiamo cercato materiali leggeri e resistenti. Con città sempre più popolose, spostamenti continui e prodotti in cui conta ridurre il peso, la leggerezza ha un valore: e il magnesio, il metallo d’uso comune più leggero, pesa un quarto dell’{{l:acciaio|acciaio}} e due terzi dell’{{l:alluminio|alluminio}} {{c:lefteri:176}}.",
+  "Pesa poco più di un polimero, ma ha un modulo elastico molto più alto, 45 GPa contro 2–4 GPa, e buone caratteristiche meccaniche: è la soluzione ideale quando servono peso minimo e grande rigidezza, come nei computer portatili, nei telefoni e nei cerchioni delle auto sportive {{c:delcurto:139}}.",
+  "È anche infiammabile e prende fuoco facilmente se ridotto in polvere o in strisce sottili: per questo è un ottimo accendifuoco nei kit da campeggio e di sopravvivenza, dove bastano le scintille di una pietra focaia, ed era usato nei primi flash fotografici {{c:lefteri:176}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il magnesio ha densità 1,74 g/cm³, fonde a 650 °C e a temperatura ambiente ha reticolo esagonale compatto {{c:delcurto:139}}. Fu prodotto per la prima volta dal chimico inglese Humphry Davy nel 1808 {{c:lefteri:176}}. In genere si lega con l’alluminio {{c:lefteri:177}}.",
+   "Le sue leghe, dette ultraleggere, sono le più leggere tra i metalli, hanno un alto rapporto tra rigidezza e peso e tra resistenza e peso, si colano facilmente, smorzano le vibrazioni, resistono agli urti e alle ammaccature e si saldano {{c:delcurto:139-140}}.",
+   "Uno dei pregi principali è che si lavorano molto bene alle macchine utensili: tempi più brevi, meno energia e quindi costi di produzione più bassi {{c:delcurto:140}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Il magnesio tra i metalli leggeri",
+   "unita": "g/cm³",
+   "didascalia": "Densità dei tre metalli leggeri, con l’acciaio per confronto {{c:delcurto:121}} {{c:delcurto:133-134}} {{c:delcurto:136}} {{c:delcurto:139}}.",
+   "voci": [
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "1,74",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 139
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "2,71",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 133
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "4,51",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "7,87",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "leggerissimo: un quarto dell’acciaio, due terzi dell’alluminio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 176
+    }
+   },
+   "delcurto": {
+    "v": "1,74",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 139
+    },
+    "nota": "arrotondata a 1,7 o 1,8 in altre pagine"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "45",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 139
+    },
+    "nota": "contro 2–4 GPa dei polimeri"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "100–270",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 139
+    },
+    "nota": "limite elastico; fino a 379 MPa di rottura nelle leghe migliori {{c:delcurto:121}}"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "resiste agli urti e alle ammaccature",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 140
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "7,8",
+    "u": "W/m K",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "scarsa resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "176-177"
+    }
+   },
+   "delcurto": {
+    "v": "non particolarmente alta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 140
+    }
+   },
+   "perIlProgetto": "Lo macchiano perfino i succhi di frutta e l’acqua gassata {{c:lefteri:176}}. A contatto con un metallo più resistente si degrada più in fretta: vedi {{l:corrosione|La corrosione}} {{c:delcurto:140}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "all’aria si opacizza e diventa grigio; finitura scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "176-177"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,55",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 177
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È leggerissimo {{c:lefteri:176}} {{c:delcurto:139}}.",
+  "È molto disponibile {{c:lefteri:176}}.",
+  "Si cola facilmente e smorza le vibrazioni {{c:delcurto:139-140}}.",
+  "Si lavora alle macchine utensili in modo economico {{c:delcurto:140}}.",
+  "È riciclabile {{c:lefteri:176}}."
+ ],
+ "contro": [
+  "Si corrode facilmente {{c:lefteri:176}}.",
+  "Ha una finitura superficiale scarsa {{c:lefteri:176}}.",
+  "È difficile da lavorare a freddo {{c:lefteri:176}}.",
+  "È molto infiammabile {{c:lefteri:176}}."
+ ],
+ "applicazioni": [
+  "Un tempo si facevano in magnesio alcuni temperamatite; oggi si usa per i telai dell’elettronica di consumo, che ne sfruttano la leggerezza, per i telai delle valigie e per parti come i pedali delle biciclette {{c:lefteri:177}}.",
+  "Le sue leghe sono la scelta giusta per computer portatili, telefoni e cerchioni delle auto sportive {{c:delcurto:139}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "microfusione",
+    "gemello": "microfusione"
+   },
+   {
+    "nome": "pressofusione",
+    "gemello": "pressofusione"
+   },
+   {
+    "nome": "saldatura"
+   },
+   {
+    "nome": "anodizzazione",
+    "gemello": "anodizzazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:176}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È uno dei metalli più abbondanti della Terra: ce n’è abbastanza da fare un pianeta della massa di Marte, con degli avanzi. Dopo il sodio è l’elemento più abbondante nel mare {{c:lefteri:177}}.",
+  "**Costo.** 3,33 €/kg {{c:lefteri:177}}.",
+  "**Sostenibilità.** Usare materiali leggeri come le leghe di magnesio riduce molto i consumi di energia e i costi di trasporto {{c:lefteri:176}}."
+ ],
+ "dubbi": [
+  "La tab. 6.1 del Del Curto (p. 121) dà per il magnesio una conducibilità termica di 7,8 W/m K e una resistività di 160 µΩ·cm; la cifra è stata controllata sull’immagine della pagina e riportata com’è."
+ ],
+ "famiglia": "Metalli leggeri; le sue leghe sono dette ultraleggere {{c:delcurto:139}}."
+}

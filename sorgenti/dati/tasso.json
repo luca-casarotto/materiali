@@ -1,0 +1,245 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto nomina il tasso solo come esempio di legno dolce più duro della balsa (p. 227): è l’unico dato della sua colonna."
+ ],
+ "slug": "tasso",
+ "nome": "Tasso",
+ "sigla": "",
+ "nomeOriginale": "Yew (Taxus baccata)",
+ "sintesi": "La conifera dura: pesante, elastica e decorativa, il legno dell’arco lungo e delle sedie Windsor {{c:lefteri:22}} {{c:lefteri:23}}.",
+ "inBreve": [
+  "Un libro sui materiali dovrebbe mostrare i prodotti che li sfruttano meglio. Per un legno resistente a trazione, pochi esempi battono l’arco, che riunisce in un solo pezzo proprietà meccaniche opposte {{c:lefteri:22}}.",
+  "Nell’arco il dorso, all’esterno, lavora a trazione e il ventre, all’interno, a compressione. Il legno tradizionale per l’arco lungo è il tasso europeo: una laminazione naturale accosta il durame, interno al tronco, che resiste bene a compressione, e l’alburno, verso l’esterno, elastico a trazione. Con altri legni si usano composizioni, come {{l:hickory|hickory}} sul dorso e carpino sul ventre; oggi nelle gare si usano compositi di carbonio e vetro {{c:lefteri:22}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Pesa 670 kg/m³, relativamente molto; è durissimo, molto elastico e stabile, si colora discretamente, si rifinisce bene e si curva bene a vapore. È moderatamente difficile da lavorare per la crescita e la forma irregolari {{c:lefteri:23}}.",
+   "Se {{l:balsa|balsa}} e {{l:tiglio|tiglio}} sono i legni duri teneri, il tasso è il legno dolce duro {{c:lefteri:22}}. Il nome “legno dolce” indica la botanica e non la durezza: alcuni legni duri, come la balsa, sono più teneri di alcuni legni dolci, come il tasso {{c:delcurto:227}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre conifere",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei cinque legni di conifera; per il pino la fonte dà un intervallo e la barra arriva al valore più alto {{c:lefteri:15}} {{c:lefteri:17}} {{c:lefteri:19}} {{c:lefteri:21}} {{c:lefteri:23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     }
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     }
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "670",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 23
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente; durissimo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "22-23"
+    }
+   },
+   "delcurto": {
+    "v": "più duro di alcuni legni duri, come la balsa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 227
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "eccellente elasticità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 23
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona stabilità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 23
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "molto decorativo; si rifinisce bene",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "22-23"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo ragionevole; i pezzi grandi sono rari e cari",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 23
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È molto resistente ed elastico {{c:lefteri:22}}.",
+  "È stabile {{c:lefteri:22}}.",
+  "Si curva molto bene a vapore {{c:lefteri:22}}.",
+  "È molto decorativo {{c:lefteri:22}}."
+ ],
+ "contro": [
+  "È difficile da lavorare {{c:lefteri:22}}."
+ ],
+ "applicazioni": [
+  "Dagli antichi Egizi è simbolo di vita eterna, ed è per questo che si trova spesso nei cimiteri e nei sagrati; compare in letteratura, dagli archi di Tolkien alle bacchette di Harry Potter. È ottimo per la tornitura e i mobili, dà un’impiallacciatura molto decorativa ed è il legno tradizionale delle sedie Windsor {{c:lefteri:23}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "curvatura a vapore",
+    "gemello": "curvatura-vapore"
+   },
+   {
+    "nome": "tornitura"
+   },
+   {
+    "nome": "impiallacciatura",
+    "gemello": "laminazione-legno"
+   }
+  ],
+  "fonte": "{{c:lefteri:22}} {{c:lefteri:23}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Europa, Scandinavia, Algeria, Asia Minore, Iran settentrionale, Himalaya e Birmania {{c:lefteri:23}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è abbastanza comune e ha un prezzo ragionevole, ma gli alberi sono piccoli e irregolari, quindi i pezzi grandi sono rari e possono costare cari {{c:lefteri:23}}.",
+  "**Sostenibilità.** Gli alberi di tasso sono meno di un tempo e molti usi per cui era perfetto sono passati al ferro. La specie è minacciata anche dagli abbattimenti, in parte per la domanda delle aziende farmaceutiche che estraggono un antitumorale, il taxolo, dalle foglie delle specie coltivate {{c:lefteri:22}}."
+ ],
+ "famiglia": "Legni di conifera, detti legni dolci: vengono dalle gimnosperme e sono il 40% della produzione mondiale di legno {{c:delcurto:227}}."
+}

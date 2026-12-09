@@ -1,0 +1,183 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dà strisce di «1.75cm (1/2 in)» (p. 64): 1,75 cm corrispondono a circa 0,7 pollici. Si riporta solo il valore in centimetri. Il Del Curto non nomina la pelle di pesce: la sua colonna è n.d."
+ ],
+ "slug": "pelle-pesce",
+ "nome": "Pelle di pesce",
+ "sigla": "",
+ "nomeOriginale": "Fish Leather",
+ "sintesi": "Un cuoio dalle fibre incrociate, più resistente degli altri a parità di spessore, ricavato da uno scarto della pesca; e non sa di pesce {{c:lefteri:64}}.",
+ "inBreve": [
+  "Prima cosa da chiarire: la pelle di pesce non sa di pesce. L’innovazione dei materiali è spinta anche dalla ricerca di alternative sostenibili a materiali che si esauriscono. I materiali ecologici non sono più solo sacchetti degradabili o cancelleria in carta riciclata: il nuovo “eco chic” chiede che anche i prodotti di fascia alta, dai mobili alle auto, usino materiali di provenienza etica e rapidamente rinnovabili {{c:lefteri:64}}.",
+  "Si distingue per la resistenza, dovuta alle fibre incrociate: nel {{l:cuoio|cuoio bovino}} le fibre corrono in una sola direzione. A parità di spessore è quindi più resistente degli altri cuoi; secondo un fornitore, tre strisce di 1,75 cm intrecciate possono trainare un’automobile {{c:lefteri:64}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Ha resistenza a trazione e allo strappo relativamente alte; è idrorepellente, traspirante, dà una buona presa e le sue qualità migliorano con l’età {{c:lefteri:65}}.",
+   "Rispetto alla semplice pelle, il cuoio di pesce è conciato con tannini, che lo conservano e lo fanno resistere al degrado. La concia ha più fasi: la prima toglie gli oli di pesce, quindi l’odore, e rinforza la pelle. Per il resto si produce e si lavora come il cuoio bovino: scuoiatura e preparazione, concia e rifinitura {{c:lefteri:64}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla pelle di pesce al cuoio",
+   "didascalia": "Le fasi della produzione: come per il cuoio bovino, con in più l’eliminazione degli oli di pesce {{c:lefteri:64}}.",
+   "passi": [
+    {
+     "titolo": "Scuoiatura e preparazione"
+    },
+    {
+     "titolo": "Via gli oli di pesce",
+     "testo": "sparisce l’odore, la pelle si rinforza"
+    },
+    {
+     "titolo": "Concia con tannini",
+     "testo": "si conserva e resiste al degrado"
+    },
+    {
+     "titolo": "Rifinitura"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "a trazione relativamente alta; più dei cuoi di pari spessore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "64-65"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "resistenza allo strappo relativamente alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 65
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "idrorepellente; resiste al degrado grazie alla concia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "64-65"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo moderato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 64
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È idrorepellente {{c:lefteri:64}}.",
+  "È resistente, anche allo strappo {{c:lefteri:64}}.",
+  "Si lavora facilmente {{c:lefteri:64}}.",
+  "Sfrutta un sottoprodotto della pesca {{c:lefteri:64}}."
+ ],
+ "contro": [
+  "Come per il cuoio bovino, la concia può usare sostanze nocive {{c:lefteri:64}}."
+ ],
+ "applicazioni": [
+  "Gli usi sono simili a quelli del cuoio bovino, dalle scarpe ai mobili {{c:lefteri:65}}; l’immagine della fonte mostra una cover per telefono {{c:lefteri:64}}. Ne deriva anche una plastica di pesce {{c:lefteri:65}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "concia"
+   },
+   {
+    "nome": "lavorazioni del cuoio bovino"
+   }
+  ],
+  "fonte": "{{c:lefteri:64}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Pesci di mare e d’acqua dolce da ogni parte del pianeta {{c:lefteri:65}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: ha un prezzo moderato {{c:lefteri:64}}.",
+  "**Sostenibilità.** La CITES regola anche questi cuoi. Il pesce deve venire da fonti certificate e non da specie minacciate: secondo i fornitori, nessuna specie usata è nella lista e si tratta di prodotti della pesca commerciale {{c:lefteri:64}}."
+ ],
+ "famiglia": "Materiali di origine animale: il cuoio, tradizionale, e materiali nati da scarti o da ricerche recenti {{c:lefteri:62-67}} {{c:lefteri:70-71}}."
+}

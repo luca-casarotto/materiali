@@ -1,0 +1,373 @@
+{
+ "tipo": "scheda",
+ "slug": "titanio",
+ "nome": "Titanio",
+ "sigla": "Ti",
+ "nomeOriginale": "Titanium (Ti)",
+ "sintesi": "Il metallo con il miglior rapporto tra resistenza e peso: leggero, resistentissimo alla corrosione e biocompatibile, ma costoso da produrre {{c:lefteri:182}}.",
+ "inBreve": [
+  "Come molti materiali dalle prestazioni elevate, quando arriva sui prodotti di consumo il titanio alimenta la nostra passione per i «materiali avanzati», a volte con qualche eccesso. Questa immagine è cresciuta dagli anni Cinquanta, quando entrò in commercio per applicazioni high-tech che ne sfruttano lo straordinario rapporto tra resistenza e peso {{c:lefteri:182}}.",
+  "Le due fonti non danno lo stesso confronto con l’{{l:acciaio|acciaio}}: per una il titanio è resistente come la maggior parte degli acciai e pesa meno della metà {{cv:lefteri:182}}; per l’altra la sua densità è circa il 60% di quella dell’acciaio, con proprietà meccaniche paragonabili a quelle dell’inossidabile {{cv:delcurto:136}}.",
+  "Le sue qualità tipiche sono leggerezza, resistenza alla corrosione, bassa dilatazione termica, alte proprietà meccaniche, assenza di magnetismo e {{t:biocompatibilità|capacità di un materiale di stare a contatto con i tessuti del corpo senza danneggiarli né provocare reazioni}} {{c:delcurto:136}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Fu scoperto nel 1791 dal reverendo inglese William Gregor e prende il nome dal titano della mitologia greca, incarnazione della forza naturale {{c:lefteri:182}}. È il quarto metallo strutturale per abbondanza nella crosta terrestre, dopo {{l:alluminio|alluminio}}, ferro e {{l:magnesio|magnesio}}, più disponibile di {{l:rame|rame}}, {{l:zinco|zinco}} e {{l:cromo|cromo}} {{c:delcurto:136}}.",
+   "A temperatura ambiente ha reticolo esagonale compatto, la fase alfa, stabile fino a 882,5 °C; sopra diventa cubico a corpo centrato, la fase beta, fino alla fusione a 1668 °C {{c:delcurto:136}}. Gli elementi di lega stabilizzano l’una o l’altra fase: le leghe alfa sono duttili e saldabili, quelle alfa-beta, come la Ti-6Al-4V, più resistenti, quelle beta arrivano a quasi 1500 MPa di snervamento ma sono difficili da lavorare e non si saldano {{c:delcurto:138-139}}.",
+   "Ha un’alta {{t:resistenza specifica|rapporto tra resistenza meccanica e densità: a parità di prestazioni, un materiale con resistenza specifica più alta dà un pezzo più leggero}}, un modulo elastico di 110 GPa, più basso dei circa 200 dell’acciaio, e una buona tenacità a frattura, circa 75 MPa√m, che conserva anche alle basse temperature. Si dilata poco, quanto pietre, ceramiche e compositi, ai quali si può accoppiare senza problemi {{c:delcurto:136-137}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Sforzo di rottura massimo delle leghe dei metalli principali",
+   "unita": "MPa",
+   "didascalia": "Valore massimo dello sforzo di rottura raggiunto dalle leghe di ciascun metallo {{c:delcurto:121}}. Le leghe di titanio sono seconde solo a quelle di ferro, che però pesano quasi il doppio {{c:delcurto:136}}.",
+   "voci": [
+    {
+     "nome": "Leghe di ferro",
+     "valore": {
+      "v": "1800",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Leghe di titanio",
+     "valore": {
+      "v": "1500",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Leghe di rame",
+     "valore": {
+      "v": "550",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Leghe di alluminio",
+     "valore": {
+      "v": "550",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Leghe di magnesio",
+     "valore": {
+      "v": "379",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Leghe di zinco",
+     "valore": {
+      "v": "330",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Il titanio tra i metalli leggeri",
+   "unita": "g/cm³",
+   "didascalia": "Densità dei tre metalli leggeri, con l’acciaio per confronto {{c:delcurto:121}} {{c:delcurto:133-134}} {{c:delcurto:136}} {{c:delcurto:139}}.",
+   "voci": [
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "1,74",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 139
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "2,71",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 133
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "4,51",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "7,87",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "meno della metà di quella degli acciai",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 182
+    }
+   },
+   "delcurto": {
+    "v": "4,51",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 136
+    },
+    "nota": "circa il 60% di quella dell’acciaio"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": [
+    {
+     "v": "110",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 137
+     },
+     "nota": "a 25 °C"
+    },
+    {
+     "v": "105",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 121
+     },
+     "nota": "tabella dei metalli"
+    }
+   ]
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resistente come la maggior parte degli acciai",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 182
+    }
+   },
+   "delcurto": {
+    "v": "275",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "sforzo di rottura indicativo; fino a 1500 MPa nelle leghe migliori"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "duttile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 75",
+    "u": "MPa√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 137
+    },
+    "nota": "buona anche alle basse temperature"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "1660",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    },
+    "nota": "resistenza alle alte temperature"
+   },
+   "delcurto": {
+    "v": "adatto a temperature particolarmente elevate",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 137
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    }
+   },
+   "delcurto": {
+    "v": "21,6",
+    "u": "W/m K",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "alta resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    }
+   },
+   "delcurto": {
+    "v": "eccellente: si ricopre di un film di ossido che si rigenera",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 137
+    }
+   },
+   "perIlProgetto": "Resiste ad acidi ossidanti, acqua di mare, cloro umido, soluzioni basiche e all’atmosfera anche a caldo; il film protettivo, spesso pochi nanometri, è trasparente e incolore: vedi {{l:corrosione|La corrosione}} {{c:delcurto:137}} {{c:delcurto:163}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grigio scuro; dorato con il rivestimento di nitruro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    }
+   },
+   "delcurto": {
+    "v": "color argento",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 136
+    }
+   },
+   "perIlProgetto": "Anodizzato, il titanio si colora a scopo decorativo {{c:delcurto:161}}."
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "13,40–17,90",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 183
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È un elemento abbondante, ma trasformarlo in metallo costa molto {{c:lefteri:183}}."
+  }
+ ],
+ "pro": [
+  "Ha il miglior rapporto tra resistenza e peso tra i metalli {{c:lefteri:182}}.",
+  "Resiste alla corrosione {{c:lefteri:182}} {{c:delcurto:137}}.",
+  "È biocompatibile: non è tossico e non provoca allergie {{c:lefteri:182}} {{c:delcurto:137}}.",
+  "Si dilata poco con il calore {{c:delcurto:137}}.",
+  "È riciclabile {{c:lefteri:182}}."
+ ],
+ "contro": [
+  "Ha costi di produzione alti {{c:lefteri:182}}.",
+  "È difficile da lavorare a freddo {{c:lefteri:182}}.",
+  "Produrlo richiede molta energia {{c:lefteri:182}}."
+ ],
+ "applicazioni": [
+  "Circa il 95% del titanio estratto diventa biossido di titanio, il pigmento bianco usato dalla carta al dentifricio; meno del 5% si usa come metallo: protesi articolari, aerei, turbine, involucri dell’elettronica di consumo ed edifici, come il museo di Frank Gehry a Bilbao. I rivestimenti di nitruro di titanio, color oro, proteggono lame, punte e lamette e ne conservano il filo {{c:lefteri:182-183}}.",
+  "Si usa per articoli sportivi, scambiatori di calore, impianti dentali e da poco anche per rivestimenti architettonici {{c:delcurto:137}}; la lega Ti-6Al-4V per palette di turbina, raccorderia aeronautica e protesi ortopediche, le leghe beta per fissaggi molto resistenti e montature di occhiali {{c:delcurto:139}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "formatura a caldo e a freddo"
+   },
+   {
+    "nome": "saldatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:182}}"
+ },
+ "provenienza": [
+  "**Provenienza.** I due maggiori produttori sono Sudafrica e Australia {{c:lefteri:183}}. Secondo lo US Geological Survey la produzione mondiale nel 2011 era di 6.700.000 tonnellate, con riserve di 690.000.000 tonnellate {{c:lefteri:182}}.",
+  "**Costo.** 17,49–23,37 €/kg {{c:lefteri:183}}.",
+  "**Sostenibilità.** Come per la maggior parte dei metalli, estrarlo richiede molta energia, e questo ne alza il costo. Non esiste una vera filiera del riciclo, ma si può riciclare {{c:lefteri:182}}."
+ ],
+ "conflitti": [
+  "densità del titanio rispetto all’acciaio: meno della metà (lefteri p. 182) | circa il 60% (delcurto p. 136)"
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 183) indica come esempio di edificio rivestito di titanio «the Frank Gehry-designed MOMA building in Bilbao»: l’edificio di Gehry a Bilbao rivestito di titanio è il Museo Guggenheim, come nella didascalia di fig. 6.41 del Del Curto (p. 136). Nella scheda si scrive «il museo di Frank Gehry a Bilbao».",
+  "Il Lefteri (p. 183) dà «High temperature resistance, 1660ºC», il Del Curto (p. 136) una temperatura di fusione di 1668 °C. Non sono la stessa grandezza dichiarata, quindi non sono state trattate come conflitto."
+ ],
+ "famiglia": "Metalli leggeri, con alluminio e magnesio {{c:delcurto:134}}."
+}

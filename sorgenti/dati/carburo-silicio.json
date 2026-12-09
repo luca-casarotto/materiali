@@ -1,0 +1,210 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto nomina il carburo di silicio solo tra gli abrasivi sintetici (p. 184); la citazione di p. 148 è nei §§6.14–6.18, esclusi. Per questo la sua colonna è n.d. e il riferimento compare solo nel riquadro e nello schema."
+ ],
+ "slug": "carburo-silicio",
+ "nome": "Carburo di silicio",
+ "sigla": "",
+ "nomeOriginale": "Silicon Carbide (aka Carborundum or Moissanite)",
+ "sintesi": "Sabbia e carbonio trasformati in un ceramico durissimo, che regge oltre 1000 °C e gli sbalzi termici: è l’abrasivo delle mole e dei freni ad alte prestazioni {{c:lefteri:222}}.",
+ "inBreve": [
+  "Fu sintetizzato per caso alla fine dell’Ottocento, mentre si cercava di riprodurre il diamante: un’impresa allora frequente, che portò a scoprire diversi carburi e nitruri, le alternative più dure al diamante. Sembra lo abbiano scoperto insieme l’inventore americano Edward G. Acheson e il chimico Henri Moissan {{c:lefteri:222}}.",
+  "Miscela di sabbia ({{l:silice|silice}}) e carbonio, come il diamante si distingue per l’incredibile resistenza all’usura. Mantiene la forma oltre i 1000 °C e sopporta molto bene gli shock termici, passando da un estremo di temperatura all’altro senza danni {{c:lefteri:222}}.",
+  "Da oltre cento anni, in polvere, forma una pietra grezza e dura, verde scuro o grigia, usata come abrasivo nella rettifica e nella levigatura. Dalla scoperta di Moissan è nata la moissanite, un’altra forma di carburo di silicio venduta come gemma: dura quasi come il diamante ma più limpida {{c:lefteri:222}}."
+ ],
+ "struttura": {
+  "titolo": "Un abrasivo sintetico",
+  "paragrafi": [
+   "Gli abrasivi sono materiali duri a spigoli vivi che asportano e spianano le superfici più tenere; sono l’unico modo per ottenere pezzi molto precisi o superfici lisce e riflettenti. Quasi tutti sono particelle ceramiche {{c:delcurto:183}}.",
+   "Quelli naturali, come diamante, corindone e smeriglio, sono stati sostituiti da quelli sintetici, tra cui il carburo di silicio, perché l’industria vuole proprietà costanti e, tranne il diamante naturale, gli abrasivi naturali variano troppo {{c:delcurto:183}} {{c:delcurto:184}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Abrasivi naturali e sintetici",
+   "didascalia": "Gli abrasivi ceramici naturali, estratti e lavorati poco, e quelli sintetici, che li hanno sostituiti quasi ovunque {{c:delcurto:183}} {{c:delcurto:184}}.",
+   "evidenzia": "carburo di silicio",
+   "gruppi": [
+    {
+     "titolo": "Naturali",
+     "voci": [
+      "diamante",
+      "corindone",
+      "smeriglio"
+     ]
+    },
+    {
+     "titolo": "Sintetici",
+     "evidenzia": true,
+     "voci": [
+      "carburo di silicio",
+      "diamante sintetico",
+      "allumina (corindone sintetico)"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente a compressione; durezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 223
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "mantiene la forma oltre i 1000 °C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 222
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "alta; bassa dilatazione termica; alta resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 223
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resistenza all’usura molto alta; chimicamente molto inerte",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 223
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "verde scuro o grigio come abrasivo; limpido come gemma (moissanite)",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 222
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "varia con il tipo, in genere conveniente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 223
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora in molti modi {{c:lefteri:222}}.",
+  "È durissimo e resistente {{c:lefteri:222}}.",
+  "Conduce molto il calore {{c:lefteri:222}}."
+ ],
+ "contro": [
+  "Si trova solo presso fornitori specializzati {{c:lefteri:222}}."
+ ],
+ "applicazioni": [
+  "Serve soprattutto come abrasivo e corpo macinante dove la temperatura cambia di colpo e l’usura è forte: nell’industria pesante per tenute, cuscinetti e componenti di turbine. Oltre alla moissanite in gioielleria, un uso di consumo sono le pastiglie dei freni, per esempio della Porsche Carrera. Le sue fibre, aggiunte alle plastiche stampate, ne aumentano durezza, rigidità e resistenza all’usura {{c:lefteri:222}} {{c:lefteri:223}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "pressatura a secco e isostatica",
+    "gemello": "pressatura-ceramica"
+   },
+   {
+    "nome": "sinterizzazione"
+   },
+   {
+    "nome": "stampaggio a iniezione di polveri ceramiche"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "rettifica con mole diamantate",
+    "gemello": "rettifica-levigatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:222}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova presso fornitori specializzati in tutto il mondo {{c:lefteri:223}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: varia molto perché i tipi sono tanti, ma in genere è un’opzione conveniente {{c:lefteri:223}}.",
+  "**Sostenibilità.** Allo stato cristallino è considerato pericoloso: irrita occhi, pelle e polmoni e danneggia l’ambiente {{c:lefteri:222}}."
+ ],
+ "famiglia": "Ceramici avanzati: carburi e nitruri, le alternative più dure al diamante {{c:lefteri:222}}."
+}

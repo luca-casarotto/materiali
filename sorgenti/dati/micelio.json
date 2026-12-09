@@ -1,0 +1,201 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri chiama l’azienda sia «Evocative» sia «Ecovative» (p. 84): il nome corretto, usato anche a p. 85, è Ecovative.",
+  "Il Del Curto non parla di micelio: la sua colonna è n.d."
+ ],
+ "slug": "micelio",
+ "nome": "Micelio",
+ "sigla": "",
+ "nomeOriginale": "Mycelium",
+ "sintesi": "La rete di filamenti che fa da radice ai funghi, fatta crescere in uno stampo in pochi giorni: leggera, ammortizzante, ignifuga e biodegradabile, al posto delle schiume plastiche {{c:lefteri:84}} {{c:lefteri:85}}.",
+ "inBreve": [
+  "Cresce in fretta, consuma poca acqua, si composta e non toglie al pianeta nulla che non si possa restituire: sembra un materiale miracoloso, capace di rendere inutili le schiume plastiche da imballaggio {{c:lefteri:84}}.",
+  "Ecovative, un’azienda fondata da designer, usa il {{t:micelio|l’apparato che fa da radice ai funghi}}, una rete di cellule filiformi, per sostituire le schiume plastiche. Come per la {{l:cellulosa-batterica|cellulosa batterica}}, si salta un passaggio della produzione: il materiale cresce direttamente nella forma che serve {{c:lefteri:84}}.",
+  "Il prodotto, EcoCradle®, cresce al buio in cinque-sette giorni, senza acqua né derivati del petrolio. Nasce dall’idea che le schiume da imballaggio vengono dal petrolio, che impiega oltre 65 milioni di anni a formarsi, e servono per prodotti che durano pochissimo {{c:lefteri:84}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Una volta cresciuto ha proprietà simili a quelle delle schiume plastiche espanse, a un costo simile. Isola dal suono, dal calore e dagli urti ed è ignifugo di Classe 1. È morbido e resistente circa quanto le schiume di {{l:eps|polistirene espanso}} a bassa densità, ma meno durevole, salvo se unito ad altri materiali {{c:lefteri:84}}.",
+   "È leggero, naturalmente ignifugo, ammortizzante, economico, isolante e assorbe gli urti; consuma poca acqua, si rinnova in fretta, è biodegradabile e a emissioni di carbonio neutre {{c:lefteri:85}}.",
+   "Poiché cresce invece di essere fabbricato, le lavorazioni sono poche, ma quasi ogni forma si può far crescere in uno stampo in circa una settimana. È adatto a forme piene: per ora le pareti più sottili sono di circa 13 mm, ma si lavora a un materiale molto più sottile {{c:lefteri:84}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Un imballaggio che cresce",
+   "didascalia": "Come si ottiene EcoCradle®: il materiale cresce direttamente nella forma che serve {{c:lefteri:84}}.",
+   "passi": [
+    {
+     "titolo": "Stampo",
+     "testo": "quasi ogni forma, pareti da circa 13 mm"
+    },
+    {
+     "titolo": "Crescita al buio",
+     "testo": "cinque-sette giorni"
+    },
+    {
+     "titolo": "Niente acqua né petrolio"
+    },
+    {
+     "titolo": "Schiuma naturale",
+     "testo": "simile al polistirene espanso"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "leggero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 85
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "morbido",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 84
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "circa come il polistirene espanso a bassa densità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 84
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "ammortizza e assorbe gli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 85
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "ignifugo di Classe 1",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 84
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buon isolante termico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "84-85"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "meno durevole del polistirene espanso; biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "84-85"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "pari o inferiore alle schiume di polistirene espanso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 85
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Costa poco {{c:lefteri:84}}.",
+  "Assorbe bene gli urti e isola {{c:lefteri:84}}.",
+  "È un’ottima alternativa agli imballaggi in plastica {{c:lefteri:84}}.",
+  "È sostenibile al 100% {{c:lefteri:84}}."
+ ],
+ "contro": [
+  "Le possibilità di produzione sono limitate {{c:lefteri:84}}.",
+  "È poco disponibile {{c:lefteri:84}}."
+ ],
+ "applicazioni": [
+  "Ecovative propone usi che vanno ben oltre l’imballaggio: blocchi isolanti e pannelli acustici per l’edilizia, candele e vasi per erbe aromatiche e molti usi delle schiume plastiche nelle auto {{c:lefteri:85}}. Serve anche per prodotti usa e getta di grandi dimensioni e dove serve un composito leggero {{c:lefteri:84}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "crescita in stampo"
+   }
+  ],
+  "fonte": "{{c:lefteri:84}}"
+ },
+ "provenienza": [
+  "**Provenienza.** C’è un solo fornitore {{c:lefteri:85}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: costa quanto le schiume di polistirene espanso, o anche meno {{c:lefteri:85}}.",
+  "**Sostenibilità.** EcoCradle® nasce per ridurre scarti e plastica. È del tutto biodegradabile, ma per avviare la biodegradazione servono gli organismi del suolo e un’esposizione prolungata all’acqua {{c:lefteri:84}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 7</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 7 · aggiornato il 9 dicembre 2026</p>
+<h1>Gruppo 7 pronto: fibre, materiali animali e primi vegetali (110 di 139)</h1>
+<p>Ho scritto <strong>15 schede</strong>: le 6 fibre, i 4 materiali di origine animale e i primi 5 vegetali. Testi e valori vengono dal Lefteri (pp. 50–79) e, dove ne parla, dal Del Curto: soprattutto il sughero (p. 237), la cellulosa (pp. 226–227, 240–241) e qualche citazione per seta, cuoio e bambù.</p>
+<p>Ho aggiunto un nuovo tipo di schema, <strong>«passi»</strong>: una colonna di fasi numerate, adatta a questi materiali, per i quali le fonti descrivono come si producono più che dare numeri. Si legge bene anche su schermo stretto.</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; nei testi non compaiono £, marcatori non risolti o nomi dei libri (questa volta ho controllato anche «Il Lefteri» con la maiuscola).</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 110 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 110 costruite.</p>
+<div class="figs">
+<div><b>2942</b><small>valori, ciascuno con libro e pagina (erano 2632)</small></div>
+<div><b>1079</b><small>valori «n.d.» (erano 856): molti materiali sono sperimentali</small></div>
+<div><b>27</b><small>conflitti, nessuno nuovo</small></div>
+<div><b>114</b><small>dubbi sulle fonti, 19 nuovi</small></div>
+<div><b>76</b><small>termini spiegati: concia, cheratina e coefficiente di Poisson sono nuovi</small></div>
+<div><b>15</b><small>schemi nuovi: 10 sequenze di fasi, 3 riquadri a due colonne, 2 grafici</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 15 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella delle proprietà: 10 righe, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Schema</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Fibra di cocco</strong></td><td data-l="Schema">dalla fibra al foglio</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Corteccia</strong></td><td data-l="Schema">dalla corteccia al tessuto</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">solo come parte del tronco, p. 227</td></tr>
+<tr><td data-l="Scheda"><strong>Crine</strong></td><td data-l="Schema">fogli e fibre sciolte (due colonne)</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Cellulosa</strong></td><td data-l="Schema">dalla cellulosa al cellofan</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">componente del legno, pp. 226–227; celluloide e rayon, pp. 240–241; pannelli di gesso, p. 212</td></tr>
+<tr><td data-l="Scheda"><strong>Seta</strong></td><td data-l="Schema">forme e tecniche allo studio (due colonne)</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">archi mongoli, p. 328; rayon, p. 241; ragnatela, p. 12</td></tr>
+<tr><td data-l="Scheda"><strong>Cellulosa batterica</strong></td><td data-l="Schema">un tessuto che cresce</td><td data-l="n.d.">17/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Cuoio bovino</strong></td><td data-l="Schema">dalla pelle al cuoio</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">resistente e flessibile, p. 12</td></tr>
+<tr><td data-l="Scheda"><strong>Pelle di pesce</strong></td><td data-l="Schema">dalla pelle di pesce al cuoio</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Squame di pesce</strong></td><td data-l="Schema">dal pesce al bicchiere</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Plastica da proteine</strong></td><td data-l="Schema">dalle piume alla plastica</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Alghe</strong></td><td data-l="Schema">usi attuali e allo studio (due colonne)</td><td data-l="n.d.">18/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Sughero</strong></td><td data-l="Schema">densità rispetto ai legni e ai pannelli</td><td data-l="n.d.">10/20</td><td data-l="Del Curto">0,10–0,22 g/cm³ e proprietà, p. 237; solido cellulare, p. 306</td></tr>
+<tr><td data-l="Scheda"><strong>Bambù</strong></td><td data-l="Schema">densità rispetto ad alcuni legni</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">archi mongoli, p. 328</td></tr>
+<tr><td data-l="Scheda"><strong>Rattan</strong></td><td data-l="Schema">dal fusto al mobile</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Canapa</strong></td><td data-l="Schema">dal fusto alla fibra</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Uno schema per le lavorazioni.</strong> Le fonti descrivono come si ottengono questi materiali (macerazione della canapa, concia del cuoio, crescita della cellulosa batterica nel tè kombucha), non le loro proprietà in numeri. Lo schema «passi» mette in colonna queste fasi, con titoli brevi e una riga di spiegazione.</li>
+<li><strong>Grafici solo dove i numeri ci sono.</strong> Il sughero ha un confronto di densità tutto dal Del Curto, in g/cm³ (guaiaco, MDF, truciolato, balsa). Il bambù ne ha uno tutto dal Lefteri, in kg/m³, con alcuni legni. Le unità dei due libri non sono mescolate.</li>
+<li><strong>Prezzi.</strong> Due prezzi in sterline sono convertiti in automatico: la corteccia (Bark Cloth®) a circa 27,42 €/m² e il rattan, al picco di metà anni Novanta, a circa 3,26 €/kg. La build ha bloccato una frase in cui avevo scritto il prezzo in sterline, e l’ho corretta.</li>
+<li><strong>Materiali sperimentali.</strong> Cellulosa batterica, squame, proteine e alghe non sono in commercio e quasi non hanno dati: le loro tabelle sono in gran parte n.d., come nelle fonti.</li>
+<li><strong>Processi.</strong> «Si lavora con…» collega il sito gemello dove esiste una pagina: stampaggio a compressione, fustellatura, imbottitura, tessitura, termoformatura, soffiaggio, stampaggio a iniezione, laminazione dei compositi, polpa di carta. Concia, macerazione, agugliatura e intaglio non hanno una pagina nel gemello.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Il controllo sul Lefteri trova tutti i numeri delle schede nuove. Quello sul Del Curto trova 17 numeri su 17.</li>
+<li>Ho controllato sull’immagine della pagina la densità del sughero (p. 237): 0,10–0,22 g/cm³, come nell’OCR.</li>
+<li>Una frase della cellulosa batterica citava per nome l’autore del libro: l’ho riscritta senza il nome.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Bambù «il più leggero».</strong> Il Lefteri lo chiama il materiale più leggero della natura (p. 74), ma dà 300–400 kg/m³ contro i 40 kg/m³ della balsa (p. 47). Non ho riportato la frase.</li>
+<li><strong>Canapa e calore.</strong> Il Lefteri scrive che ha un’alta conducibilità termica e per questo si usa nei vestiti (p. 79). L’ho riportato com’è scritto e l’ho segnato tra i dubbi.</li>
+<li><strong>Cellulosa, frase confusa.</strong> Il Lefteri (p. 57) attribuisce a DuPont e a Innovia Films prodotti diversi tra loro (cellofan, Tencel®, Rayon®). La frase non è riportata.</li>
+<li><strong>Refusi nel Lefteri.</strong> «Cocod nucifera» per Cocos nucifera (p. 50); 1,75 cm dati come mezzo pollice (p. 64). Ho usato il nome corretto e solo i centimetri.</li>
+<li><strong>Collegamenti affini.</strong> Per il rattan ho collegato curvatura a vapore e rettifica-levigatura del sito gemello: il libro parla di canne che si lucidano, non di questi processi in senso stretto. Dimmi se preferisci toglierli.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Restano 29 pagine: 8 vegetali e 21 polimeri tecnici. Per il <strong>gruppo 8</strong> propongo <strong>15 schede</strong>: gli 8 vegetali rimasti (paglia di grano, fibre di carota, micelio, canna da zucchero, buccia d’arancia, PLA, olio di ricino, lattice; Lefteri pp. 80–95) e i primi 7 polimeri tecnici.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<110)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+{
+ "tipo": "scheda",
+ "slug": "rame",
+ "nome": "Rame",
+ "sigla": "Cu",
+ "nomeOriginale": "Copper (Cu)",
+ "sintesi": "Un metallo antichissimo dal colore ramato, eccellente conduttore di calore ed elettricità, e la base di ottoni e bronzi {{c:lefteri:168}}.",
+ "inBreve": [
+  "Si riconosce dal colore ramato, caldo e intenso, che forse stona con il linguaggio visivo di oggi, dove la tecnologia chiede metalli più chiari e brillanti. Eppure dal suo primo uso, circa 10.000 anni fa, ha avuto un ruolo in molti passaggi dell’evoluzione umana, tanto da dare il nome a un’epoca, il Calcolitico {{c:lefteri:168}}.",
+  "È una materia prima che si combina con altri metalli: con lo {{l:stagno|stagno}} dà il bronzo, con lo {{l:zinco|zinco}} l’ottone, e si lega anche con {{l:nichel|nichel}}, berillio e {{l:alluminio|alluminio}}. Le sue leghe sono più di 400, quasi una famiglia di materiali a sé {{c:lefteri:168}}.",
+  "Ha un insieme di proprietà che nessun altro materiale industriale possiede: alta conducibilità elettrica e termica, facilità di formatura a caldo e a freddo, buone caratteristiche meccaniche anche a temperature bassissime, buona resistenza alla corrosione, facilità di saldatura e brasatura, possibilità di essere colorato {{c:delcurto:130}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il rame ha densità 8,96 g/cm³, fonde a 1083 °C e a temperatura ambiente ha reticolo cubico a facce centrate {{c:delcurto:130}}.",
+   "Le sue proprietà meccaniche sono relativamente basse: lo sforzo di rottura è di 235 MPa e il limite elastico di 76 MPa. Si possono aumentare solo con l’{{t:incrudimento|aumento di resistenza e durezza di un metallo ottenuto deformandolo plasticamente a freddo}}, fino a 395 MPa di rottura e 365 MPa di limite elastico {{c:delcurto:130}}.",
+   "Con l’{{l:argento|argento}} è il materiale che conduce meglio il calore, ed è per questo che al tatto sembra freddo {{c:lefteri:168}}. La sua conducibilità termica è di 397 W/m K, contro i 238 dell’alluminio e i 78,2 del ferro {{c:delcurto:121}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Il rame conduce il calore meglio degli altri metalli",
+   "unita": "W/m K",
+   "didascalia": "Conducibilità termica dei principali metalli; per lo zinco la tabella non dà un valore {{c:delcurto:121}}.",
+   "voci": [
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "397",
+      "u": "W/m K",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "238",
+      "u": "W/m K",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "78,2",
+      "u": "W/m K",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "21,6",
+      "u": "W/m K",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "7,8",
+      "u": "W/m K",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "8,96",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 130
+    },
+    "nota": "arrotondata a 8,9 nelle tabelle"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": [
+    {
+     "v": "125",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 121
+     },
+     "nota": "tabella dei metalli e dei dodici materiali"
+    },
+    {
+     "v": "30",
+     "u": "GPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 120
+     },
+     "nota": "nel testo"
+    }
+   ]
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": [
+    {
+     "v": "235",
+     "u": "MPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 130
+     },
+     "nota": "sforzo di rottura; fino a 395 MPa incrudito"
+    },
+    {
+     "v": "50",
+     "u": "MPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36
+     },
+     "nota": "tabella dei dodici materiali"
+    }
+   ]
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "duttile e malleabile, quindi facile da lavorare",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 169
+    }
+   },
+   "delcurto": {
+    "v": "40",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 169
+    }
+   },
+   "delcurto": {
+    "v": "60",
+    "u": "MPa√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "eccellente conduttore termico ed elettrico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 169
+    }
+   },
+   "delcurto": {
+    "v": "397",
+    "u": "W/m K",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 169
+    }
+   },
+   "delcurto": {
+    "v": "buona, anche in atmosfera marina",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 163
+    }
+   },
+   "perIlProgetto": "Si protegge da solo con i suoi prodotti di corrosione: la patina verde dei tetti in rame ha anche un valore estetico, ma possono servire anni perché si formi {{c:delcurto:163}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "colore ramato; buona finitura superficiale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "168-169"
+    }
+   },
+   "delcurto": {
+    "v": "opaco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "4,50",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 169
+    }
+   },
+   "delcurto": {
+    "v": "2,50",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 32
+    },
+    "nota": "22 €/dm³ per unità di volume"
+   }
+  }
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:168}}.",
+  "Ha un’ottima finitura {{c:lefteri:168}}.",
+  "È tenace {{c:lefteri:168}}.",
+  "Conduce in modo eccellente il calore e l’elettricità {{c:lefteri:168}} {{c:delcurto:130}}.",
+  "Si forma facilmente a caldo e a freddo, si salda e si brasa facilmente {{c:delcurto:130}}.",
+  "È riciclabile {{c:lefteri:168}}."
+ ],
+ "contro": [
+  "Come l’ottone, può avere un’aria antiquata {{c:lefteri:168}}.",
+  "Le proprietà meccaniche sono relativamente basse {{c:delcurto:130}}.",
+  "Puro si cola male ed è troppo tenero per lavorarlo facilmente alle macchine utensili {{c:delcurto:131}}."
+ ],
+ "applicazioni": [
+  "È impossibile elencare tutti i suoi usi: coperture, fili per l’elettricità e avvolgimenti dei motori, condotte d’acqua, pentole, gioielli. È la base di {{l:ottone-bronzo|ottone e bronzo}}, e in fibre si usa perfino nei calzini, dove grazie alle proprietà antimicrobiche riduce gli odori {{c:lefteri:169}}.",
+  "Si usa in campo elettrico (conduttori, contatti, avvolgimenti, interruttori), civile (tubi per acqua e gas, tetti, grondaie, rivestimenti), chimico (serbatoi, bollitori, scambiatori di calore), meccanico (guarnizioni, chiodi, rivetti, radiatori per auto) ed elettronico {{c:delcurto:130-131}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "fusione in sabbia",
+    "gemello": "fusione-sabbia"
+   },
+   {
+    "nome": "pressofusione",
+    "gemello": "pressofusione"
+   },
+   {
+    "nome": "forgiatura",
+    "gemello": "forgiatura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "elettrodeposizione",
+    "gemello": "galvanostegia"
+   },
+   {
+    "nome": "tranciatura",
+    "gemello": "punzonatura-tranciatura"
+   },
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   },
+   {
+    "nome": "lavorazione alle macchine utensili",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:168}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova anche puro in natura, ma le fonti principali sono minerali come cuprite, malachite, azzurrite, calcopirite e bornite; circa il 90% del rame primario viene da minerali solforati. I maggiori produttori sono Cile e Cina {{c:lefteri:169}}. Le quantità non coincidono nelle due fonti: secondo lo US Geological Survey, nel 2011 la produzione mondiale di rame era di circa 16 milioni di tonnellate l’anno, con riserve sfruttabili di circa 690 milioni {{cv:lefteri:168}}; per l’altra fonte la produzione annua di rame e leghe di rame è stimata in circa 10 milioni di tonnellate, contro i 700 dell’{{l:acciaio|acciaio}} {{cv:delcurto:130}}.",
+  "**Costo.** I prezzi non coincidono nelle due fonti: 5,87 €/kg {{cv:lefteri:169}}; 2,50 €/kg, cioè 22 €/dm³ {{cv:delcurto:32}}.",
+  "**Sostenibilità.** È così diffuso perché si estrae e si separa facilmente dai suoi minerali; i suoi depositi sono sparsi ovunque nell’ambiente, perché si lega facilmente alla materia organica e ai minerali {{c:lefteri:168}}."
+ ],
+ "conflitti": [
+  "quantità di rame: produzione mondiale circa 16 milioni di t l’anno nel 2011 (lefteri p. 168) | produzione annua di rame e leghe circa 10 milioni di t (delcurto p. 130)",
+  "costo del rame: 4,50 £/kg (lefteri p. 169) | 2,50 €/kg (delcurto p. 32)"
+ ],
+ "dubbi": [
+  "Il Del Curto dà per il rame un modulo elastico di 125 GPa nelle tabelle 6.1 e 3.4 (pp. 121, 36) ma di 30 GPa nel testo di p. 120; la cifra è stata controllata sull’immagine della pagina. Nella scheda compaiono entrambi.",
+  "Per la resistenza del rame il Del Curto dà 235 MPa di rottura e 76 MPa di limite elastico (p. 130), 100 MPa di limite elastico nella tab. 6.1 (p. 121) e 50 MPa nella tab. 3.4 (p. 36). Nella tabella delle proprietà compaiono il valore di rottura e quello della tab. 3.4."
+ ],
+ "famiglia": "Rame e leghe di rame {{c:delcurto:130}}."
+}

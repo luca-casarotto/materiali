@@ -1,0 +1,10 @@
+{
+ "tipo": "servizio",
+ "slug": "glossario",
+ "titolo": "Glossario",
+ "descrizione": "I termini tecnici spiegati nelle pagine del sito, in ordine alfabetico.",
+ "sintesi": "I termini tecnici spiegati nelle pagine del sito, raccolti in ordine alfabetico.",
+ "intro": [
+  "Ogni termine rimanda alla pagina in cui è spiegato, dove si trova il contesto. Se un termine è spiegato in più pagine con parole diverse, compaiono tutte le spiegazioni."
+ ]
+}

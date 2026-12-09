@@ -1,0 +1,202 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dice che la canapa ha un’alta conducibilità termica e per questo si usa nei vestiti (p. 79): sembra in contraddizione con l’uso tessile, che di solito chiede isolamento. Si riporta come scritto.",
+  "Il Del Curto non nomina la canapa: la sua colonna è n.d."
+ ],
+ "slug": "canapa",
+ "nome": "Canapa",
+ "sigla": "",
+ "nomeOriginale": "Hemp",
+ "sintesi": "Una fibra lunga, cava e grezza, più resistente e durevole del cotone; la pianta assorbe CO₂ e cresce su molti terreni {{c:lefteri:78}} {{c:lefteri:79}}.",
+ "inBreve": [
+  "Le case automobilistiche affrontano la sostenibilità in modi diversi: in Germania BMW punta sui materiali ad alta tecnologia per alleggerire, Mercedes sulle fibre vegetali, per esempio nei pannelli interni. Quasi sempre queste fibre stanno in compositi nascosti: in una Mercedes non si vedono canapa o cocco nei pannelli delle portiere, perché il lusso è ancora fatto di superfici lucide e cuoio {{c:lefteri:78}}.",
+  "Le fibre vegetali nei compositi, come quelle di carota, sono una tendenza forte su cui l’auto continuerà a investire; resta da vedere come il lusso accoglierà il loro aspetto più grezzo. L’idea non è nuova: all’inizio del Novecento Henry Ford sperimentò compositi di canapa per i pannelli della carrozzeria e, in una foto famosa, ne colpì uno con una mazza per dimostrarne la resistenza {{c:lefteri:78}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È relativamente leggera, con un alto rapporto resistenza-peso e fibre lunghe e cave; è più resistente e durevole del cotone, grezza, resiste ai batteri, è antimicrobica e biodegradabile; ha un’alta conducibilità termica {{c:lefteri:79}}.",
+   "Le fibre si separano dal fusto interno rigido con la macerazione: le fibre sottili si mettono a bagno per ammorbidirle e si staccano dal nucleo duro. Sono più lunghe e molto più grezze di quelle del lino, e si possono lavorare in moltissimi modi {{c:lefteri:78}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dal fusto alla fibra",
+   "didascalia": "Come si ricavano le fibre di canapa con la macerazione, e che cosa diventano {{c:lefteri:78}} {{c:lefteri:79}}.",
+   "passi": [
+    {
+     "titolo": "Fusti di canapa"
+    },
+    {
+     "titolo": "Macerazione",
+     "testo": "le fibre si ammorbidiscono in acqua"
+    },
+    {
+     "titolo": "Separazione",
+     "testo": "le fibre si staccano dal nucleo rigido"
+    },
+    {
+     "titolo": "Fibre lunghe e grezze",
+     "testo": "più lunghe e grezze di quelle del lino"
+    },
+    {
+     "titolo": "Usi",
+     "testo": "tessuti, pannelli, corde, compositi"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "relativamente leggera",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 79
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alto rapporto resistenza-peso; più resistente del cotone",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 79
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 79
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "più durevole del cotone; resiste ai batteri; biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 79
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "tessitura molto grezza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "78-79"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economica; varia con il settore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 79
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha un buon rapporto resistenza-peso {{c:lefteri:78}}.",
+  "È durevole {{c:lefteri:78}}.",
+  "Ha un’alta conducibilità termica {{c:lefteri:78}}.",
+  "È sostenibile {{c:lefteri:78}}."
+ ],
+ "contro": [
+  "Da sola ha una tessitura molto grezza {{c:lefteri:78}}."
+ ],
+ "applicazioni": [
+  "Si usa per tessuti grezzi o mescolata ad altre fibre, come lino e cotone, per l’abbigliamento; per la conducibilità termica si usa nei vestiti. Lunghezza e resistenza delle fibre la portano nei pannelli di fibre, nelle corde e nei compositi. Un tempo era così strategica che negli Stati Uniti coltivarla era obbligatorio, per corde e vele. Le fibre più corte, unite alla plastica, danno i cosiddetti “legni plastici”; ne deriva anche un pannello truciolare, il Kirei Canamo {{c:lefteri:79}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "macerazione"
+   },
+   {
+    "nome": "tessitura",
+    "gemello": "tessitura"
+   },
+   {
+    "nome": "compositi a fibre vegetali",
+    "gemello": "laminazione-compositi"
+   }
+  ],
+  "fonte": "{{c:lefteri:78}} {{c:lefteri:79}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Gran parte della produzione è in Cina, ma la canapa si coltiva in molti altri paesi {{c:lefteri:79}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economica da reperire, ma il prezzo varia con l’uso e il settore {{c:lefteri:79}}.",
+  "**Sostenibilità.** Si coltiva su terreni agricoli molto diversi e assorbe CO₂ dall’atmosfera: si stima che ogni tonnellata di steli di canapa industriale contenga 0,445 tonnellate di carbonio sottratto all’aria {{c:lefteri:78}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

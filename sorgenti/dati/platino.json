@@ -1,0 +1,229 @@
+{
+ "tipo": "scheda",
+ "slug": "platino",
+ "nome": "Platino",
+ "sigla": "Pt",
+ "nomeOriginale": "Platinum (Pt)",
+ "sintesi": "Un metallo prezioso bianco, tenero e duttile, che resiste al calore e alla corrosione: dai gioielli alle marmitte catalitiche {{c:lefteri:164-165}}.",
+ "inBreve": [
+  "I materiali acquistano valore in molti modi: per associazione, per il peso, per l’età, per la produzione, per il contesto. I metalli danno valore a un prodotto più facilmente dei compositi high-tech o dei materiali intelligenti, e il platino, dai pennini delle stilografiche ai dischi dei computer, ha molti più usi della sola gioielleria {{c:lefteri:164}}.",
+  "Fa parte dei metalli preziosi: è bianco, tenero e duttile, e dà il nome a una famiglia di metalli che comprende palladio, iridio, rodio, rutenio e osmio {{c:lefteri:164}}.",
+  "Come l’oro e l’{{l:argento|argento}} mostra un’eccellente resistenza alla corrosione {{c:delcurto:163}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È più duttile di argento, {{l:rame|rame}} e {{l:oro|oro}}, ma più pesante dell’oro. Come l’oro è molto malleabile: con un solo grammo si può tirare un filo lungo un miglio. Proprio perché è duttile, spesso lo si lega con altri metalli per renderlo più duro {{c:lefteri:164}}.",
+   "In gioielleria si usa per densità, durezza, resistenza e resistenza all’ossidazione, qualità che lo rendono adatto alle montature delle pietre preziose {{c:lefteri:164}}. Fonde a 1768,3 °C {{c:lefteri:165}}.",
+   "Un esempio del valore dei metalli sono i pennini Montblanc, in oro massiccio a 18 carati: all’inizio l’oro resisteva alle sostanze chimiche dei primi inchiostri, oggi conta il prestigio e la capacità di flettersi durante la scrittura. L’oro però è tenero e si consumerebbe in fretta, perciò la punta è in iridio, un metallo durissimo del gruppo del platino {{c:lefteri:164}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costano i metalli preziosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei tre metalli preziosi {{c:lefteri:161-165}}. Il platino costa poco meno dell’oro. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Oro",
+     "valore": {
+      "v": "33245",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 161
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "30047",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Argento",
+     "valore": {
+      "v": "620",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 163
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "alta; più pesante dell’oro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "164-165"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "duttile, più di argento, rame e oro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 164
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "eccellente resistenza al calore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 164
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "non si ossida; ottima resistenza chimica e alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 165
+    }
+   },
+   "delcurto": {
+    "v": "eccellente resistenza alla corrosione",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 163
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bianco; buona finitura superficiale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "164-165"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "30047",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 165
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Costa molto, e per questo si usa solo in oggetti di valore {{c:lefteri:164}}."
+  }
+ ],
+ "pro": [
+  "È duttile {{c:lefteri:164}}.",
+  "È molto decorativo {{c:lefteri:164}}.",
+  "Resiste molto bene al calore {{c:lefteri:164}}.",
+  "È biocompatibile {{c:lefteri:164}}.",
+  "Resiste alla corrosione {{c:lefteri:164}} {{c:delcurto:163}}.",
+  "È riciclabile {{c:lefteri:164}}."
+ ],
+ "contro": [
+  "È piuttosto costoso, quindi si usa solo in oggetti di valore {{c:lefteri:164}}."
+ ],
+ "applicazioni": [
+  "È noto soprattutto per i gioielli, che però ne assorbono solo il 38% circa. Si usa nelle marmitte catalitiche, nelle stilografiche, nelle candele dei motori d’aereo, che sfruttano resistenza al calore e conducibilità, nei rivestimenti delle lamette, nei contatti elettrici e nei fili per resistenze. Rivestendo i dischi rigidi dei computer ne migliora le qualità magnetiche, così da memorizzare più dati {{c:lefteri:165}}.",
+  "Grazie alla biocompatibilità si usa in chirurgia, e in lega con oro o argento, rame e {{l:zinco|zinco}} nei restauri dentali {{c:lefteri:165}}; in medicina serve anche a frenare la crescita delle cellule tumorali {{c:lefteri:164}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione a freddo"
+   },
+   {
+    "nome": "ricottura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "fusione"
+   }
+  ],
+  "fonte": "{{c:lefteri:164}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il Sudafrica è il primo produttore e dà più di metà della produzione mondiale, che nel 2012 era di 192.000 kg. Le riserve mondiali sono stimate in 66.000.000 kg {{c:lefteri:165}}.",
+  "**Costo.** 39.226 €/kg {{c:lefteri:165}}.",
+  "**Sostenibilità.** Il platino non è dannoso e non è tossico {{c:lefteri:164}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 165) scrive «66,000,000 kg (933,190 lb)»: le due cifre non si corrispondono. Nella scheda si riporta solo il valore in kg."
+ ],
+ "famiglia": "Metalli preziosi, detti anche nobili {{c:delcurto:163}}."
+}

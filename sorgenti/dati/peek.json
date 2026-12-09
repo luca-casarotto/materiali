@@ -1,0 +1,321 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Del PEEK il Del Curto dà solo la massima temperatura di utilizzo come matrice di compositi (Tab. 15.3, p. 321): le altre righe della sua colonna sono n.d."
+ ],
+ "slug": "peek",
+ "nome": "Polietereterchetone",
+ "sigla": "PEEK",
+ "nomeOriginale": "PEEK (Polyetheretherketone)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Al vertice dei polimeri: rigido e resistente agli agenti chimici anche a 300 °C, biocompatibile, sostituisce alluminio e altri metalli; costa moltissimo {{c:lefteri:118}} {{c:lefteri:119}}.",
+ "inBreve": [
+  "Materiali e usi sono in continuo movimento: metalli al posto della plastica, plastiche al posto del legno, ceramici al posto delle plastiche. Alcuni materiali “banditi” si appropriano di proprietà tipiche di altre famiglie {{c:lefteri:118}}.",
+  "In cima all’albero genealogico dei polimeri, oltre i polimeri tecnici, c’è il gruppo degli ultra polimeri: materiali poco comuni nel design, come solfoni, poliammide-immidi e polietereterchetoni, noti come PEEK. Le loro prestazioni vanno oltre quelle di quasi tutte le plastiche e permettono di entrare in usi riservati ad altri materiali, come i metalli {{c:lefteri:118}}.",
+  "Sono pochi gli oggetti in cui lo si vede e se ne apprezzano le doti. Rigidità e resistenza chimica, che a differenza di quasi tutte le plastiche restano anche ad alta temperatura, gli permettono di sostituire l’{{l:alluminio|alluminio}} e altri metalli in vari settori {{c:lefteri:118}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Conserva le proprietà fino a 300 °C e resiste in modo eccellente a usura, fatica, agenti chimici e radiazioni {{c:lefteri:119}}. È anche la massima temperatura di utilizzo indicata per il PEEK come matrice dei materiali compositi {{c:delcurto:321}}.",
+   "Si forma con le normali macchine di stampaggio: un vantaggio rispetto alla pressofusione a bassa temperatura di {{l:zinco|zinco}}, alluminio o {{l:magnesio|magnesio}}, che ha materiali più cari e stampi che durano meno. Victrex, un produttore importante, ha introdotto rivestimenti e film di PEEK: il film, da 6 a 750 micron, va dalle membrane degli altoparlanti ai distanziali dei microfoni dei cellulari, che reggono le alte temperature di produzione; come rivestimento rende i metalli più resistenti agli agenti chimici {{c:lefteri:118}}.",
+   "Esistono gradi caricati con vetro o carbonio, e la svizzera Sefar produce tessuti di PEEK {{c:lefteri:119}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Fino a che temperatura si usa",
+   "unita": "°C",
+   "didascalia": "Massima temperatura di utilizzo dei polimeri più usati come matrice nei materiali compositi {{c:delcurto:321}}. Per il gruppo dei termoplastici comuni la barra arriva al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "PEEK",
+     "valore": {
+      "v": "300",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Poliammideimmide (PAI)",
+     "valore": {
+      "v": "260",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     }
+    },
+    {
+     "nome": "Polietersulfone (PES)",
+     "valore": {
+      "v": "200",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     }
+    },
+    {
+     "nome": "Resine fenoliche",
+     "valore": {
+      "v": "200",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     }
+    },
+    {
+     "nome": "Resine epossidiche",
+     "valore": {
+      "v": "180",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     }
+    },
+    {
+     "nome": "PA, PP, PBT, PET, PC, POM",
+     "valore": {
+      "v": "100–180",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     },
+     "numero": 180
+    },
+    {
+     "nome": "Resine poliestere",
+     "valore": {
+      "v": "120",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 321
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "alta rigidità, anche ad alta temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 118
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "robusto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 118
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "eccellente resistenza a fatica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 119
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "conserva le proprietà fino a 300 °C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 119
+    }
+   },
+   "delcurto": {
+    "v": "300",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 321
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza all’usura; resiste alle radiazioni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "118-119"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "64",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 119
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Il prezzo lo limita a componenti tecnici ad alte prestazioni {{c:lefteri:118-119}}."
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente, anche ad alta temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "118-119"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente {{c:lefteri:118}}.",
+  "È robusto e resiste all’usura {{c:lefteri:118}}.",
+  "È biocompatibile {{c:lefteri:118}}.",
+  "Resiste alle radiazioni {{c:lefteri:118}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:118}}."
+ ],
+ "contro": [
+  "Il costo alto lo limita a componenti tecnici ad alte prestazioni {{c:lefteri:118}}."
+ ],
+ "applicazioni": [
+  "Il prezzo lo limita a componenti con alte prestazioni strutturali e meccaniche: cuscinetti, boccole, rivestimenti, guaine protettive e connettori elettrici. In medicina si usa perché è biocompatibile e si sterilizza di continuo. Si studia per gli ingranaggi dei cambi delle auto, al posto del metallo, per ridurre il rumore. In film isola acusticamente gli interni degli aerei; nell’alimentare serve per gli imballaggi asettici, che devono reggere temperature capaci di uccidere i batteri. Un uso più visibile è la pentola interna dei cuoci-riso, prima in alluminio, che si corrodeva {{c:lefteri:119}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "film da 6 a 750 micron"
+   },
+   {
+    "nome": "rivestimento di metalli"
+   }
+  ],
+  "fonte": "{{c:lefteri:118}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; Victrex è un produttore importante {{c:lefteri:118-119}}.",
+  "**Costo.** Alto: 83,55 €/kg {{c:lefteri:119}}.",
+  "**Sostenibilità.** È uno dei polimeri più puri e stabili: non contiene additivi che possano liberarsi scaldandolo durante lo stampaggio, ed è per questo adatto anche agli impianti nel corpo umano {{c:lefteri:118}}. È riciclabile {{c:lefteri:119}}."
+ ],
+ "famiglia": "Ultra polimeri: le plastiche dalle prestazioni più alte, al vertice della famiglia {{c:lefteri:118}}."
+}

@@ -1,0 +1,256 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non tratta il polifenilsolfone: la sua colonna è n.d. Il «polietersulfone (PES)» della Tab. 15.3 (p. 321) è un altro polimero."
+ ],
+ "slug": "ppsu",
+ "nome": "Polifenilsolfone",
+ "sigla": "PPSU",
+ "nomeOriginale": "PPSU (Polyphenylsulphone)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una plastica ad alte prestazioni, trasparente e rigida, che regge fino a 207 °C e la sterilizzazione continua: sostituisce l’acciaio inossidabile negli strumenti medici {{c:lefteri:126}}.",
+ "inBreve": [
+  "I designer conoscono di solito la divisione tra termoplastici, che si rifondono, e termoindurenti, che non si rifondono; ma conviene capire anche la piramide che va dai polimeri di largo consumo ai tecnici, a quelli ad alte prestazioni e agli ultra polimeri. Più si sale, più le proprietà sono specializzate e raffinate: in basso le plastiche più comuni, in alto il polifenilsolfone, per usi molto specifici {{c:lefteri:126}}.",
+  "Come in tanti casi, le plastiche prendono il posto dei metalli. La medicina chiede materiali resistenti, sterilizzabili e stampabili in forme complesse: l’{{l:acciaio-inox|acciaio inossidabile}}, che non si corrode e resiste all’usura, è stato a lungo insuperato, ma è difficile da formare in modo complesso. Qui entra il polifenilsolfone {{c:lefteri:126}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È trasparente, rigido e stabile ad alta temperatura. È pensato per ambienti duri e regge fino a 207 °C; allo stato naturale è stabile e autoestinguente, mentre altri materiali hanno bisogno di additivi per esserlo {{c:lefteri:126}}.",
+   "Si forma con le normali tecniche di stampaggio delle plastiche e si trova anche in lastre termoformabili {{c:lefteri:126}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "La piramide delle plastiche",
+   "didascalia": "Dal basso verso l’alto, i livelli della piramide delle plastiche: più si sale, più le proprietà sono specializzate {{c:lefteri:126}}.",
+   "evidenzia": 2,
+   "passi": [
+    {
+     "titolo": "Polimeri di largo consumo",
+     "testo": "le plastiche più comuni"
+    },
+    {
+     "titolo": "Polimeri tecnici"
+    },
+    {
+     "titolo": "Alte prestazioni",
+     "testo": "qui sta il polifenilsolfone"
+    },
+    {
+     "titolo": "Ultra polimeri",
+     "testo": "usi molto specifici"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigido",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "126-127"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resistente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 126
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "alta resistenza all’urto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 127
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "207",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 126
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "biologicamente inerte; autoestinguente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "126-127"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "buona trasparenza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 127
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "alto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 126
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "buona",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "126-127"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 126
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente {{c:lefteri:126}}.",
+  "È resistente e rigido {{c:lefteri:126}}.",
+  "Resiste a temperature molto alte e agli agenti chimici {{c:lefteri:126}}.",
+  "È adatto al contatto con gli alimenti ed emette pochi gas tossici {{c:lefteri:127}}.",
+  "È riciclabile {{c:lefteri:126}}."
+ ],
+ "contro": [
+  "Il costo alto lo limita a usi specialistici {{c:lefteri:126}}.",
+  "Resiste poco ai raggi UV {{c:lefteri:126}}."
+ ],
+ "applicazioni": [
+  "Molti usi sono in medicina: vassoi per strumenti, manici e componenti di attrezzi chirurgici, che vanno sterilizzati di continuo e devono reggere urti e cadute. È molto usato anche negli aerei, per i sedili, dove libera poco calore e pochi fumi e gas tossici {{c:lefteri:127}}. L’immagine della fonte mostra un vassoio chirurgico {{c:lefteri:126}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "termoformatura delle lastre",
+    "gemello": "termoformatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:126}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova facilmente da molti fornitori; tra i nomi commerciali, Radel®, Quadrant® e Ultrason® P {{c:lefteri:127}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è alto, ma Solvay, che produce il Radel®, offre l’Acudel®, un PPSU modificato più economico per usi meno impegnativi {{c:lefteri:126}}.",
+  "**Sostenibilità.** È riciclabile {{c:lefteri:126}}."
+ ],
+ "famiglia": "Polimeri ad alte prestazioni, sotto gli ultra polimeri nella piramide delle plastiche {{c:lefteri:126}}."
+}

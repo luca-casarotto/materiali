@@ -1,0 +1,277 @@
+{
+ "tipo": "scheda",
+ "slug": "vetro-sodocalcico",
+ "nome": "Vetro sodico-calcico",
+ "sigla": "",
+ "nomeOriginale": "Soda-lime Glass",
+ "sintesi": "Il vetro di tutti i giorni: duro, trasparente, chimicamente inerte e molto economico, ma fragile e poco resistente agli sbalzi di temperatura {{c:lefteri:232-233}}.",
+ "inBreve": [
+  "È uno dei vetri più usati, il «cavallo da tiro» della famiglia, scelto per durezza, trasparenza e inerzia chimica {{c:lefteri:232}}. Si trova ovunque, dai vetri delle finestre alle bottiglie del latte {{c:lefteri:233}}.",
+  "Il vetro è anche la base di molte tecnologie: gli schermi dei telefoni e dei computer, le fibre ottiche che trasportano dati, i vetri autopulenti. Unito ad altri materiali, come le plastiche, può bloccare i raggi UV, diventare antiproiettile o infrangibile, o rinforzare le plastiche sotto forma di fibre {{c:lefteri:232}}.",
+  "I vetri sodico-calcici contengono molti modificatori, che li rendono facili da lavorare. I loro limiti sono la temperatura di rammollimento bassa, che ne impedisce in pratica l’uso sopra i 300 °C, e l’alta dilatazione termica, che li rende poco resistenti agli sbalzi di temperatura {{c:delcurto:195}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il vetro è un materiale {{l:struttura-legami|amorfo}}, ottenuto raffreddando una massa fusa abbastanza in fretta da non lasciare agli atomi il tempo di ordinarsi in un reticolo cristallino {{c:delcurto:192}}. Alla {{l:silice|silice}}, che forma il vetro, si aggiungono {{t:modificatori|ossidi, detti anche fondenti, aggiunti alla silice per abbassare la temperatura di rammollimento}} come gli ossidi di sodio e di calcio {{c:delcurto:194}}.",
+   "La composizione non è la stessa nelle due fonti. Per una la silice, sotto forma di sabbia, è la parte maggiore, con ossido di sodio al 12–16%, ossido di calcio al 5–11%, ossido di magnesio all’1–3% e ossido di alluminio all’1–3% {{cv:lefteri:232}}. Per l’altra la silice è al 65–73%, l’ossido di sodio all’8–16%, l’ossido di calcio al 5–18% e l’ossido di alluminio all’1–8% {{cv:delcurto:195}}.",
+   "La soda abbassa la temperatura di fusione; la tinta verdina di molti vetri comuni viene da impurezze di ferro, mentre una piccola aggiunta di bario rende il vetro più brillante {{c:lefteri:232}}. Fonde a 1500 °C {{c:lefteri:233}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Resistenza agli shock termici di tre vetri",
+   "unita": "°C",
+   "didascalia": "Sbalzo di temperatura che i tre vetri sopportano {{c:delcurto:203}}: il sodico-calcico è il meno resistente, per via dell’alta dilatazione termica {{c:delcurto:195}}.",
+   "voci": [
+    {
+     "nome": "Sodico-calcico",
+     "valore": {
+      "v": "50",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Borosilicato",
+     "valore": {
+      "v": "150",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Di silice",
+     "valore": {
+      "v": "1000",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 203
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "maggiore di quella del vetro di silice",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "gli ossidi di sodio e calcio riempiono i vuoti tra gli atomi"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "60–90",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "per i vetri in genere: dipende poco dalla composizione"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "14–175",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "a trazione, per la maggior parte dei prodotti commerciali in vetro"
+   },
+   "perIlProgetto": "Pesano i piccoli difetti della superficie: vicino a questi microintagli lo sforzo può essere da 100 a 1000 volte quello applicato {{c:delcurto:201}}."
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "solido quasi perfettamente elastico",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "232-233"
+    }
+   },
+   "delcurto": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 192
+    }
+   },
+   "perIlProgetto": "Per ridurre il rischio si usano i vetri di sicurezza, armati, temprati o stratificati, che si rompono in modo meno pericoloso {{c:delcurto:202}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "in pratica non oltre 300",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 195
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1",
+    "u": "W/m °C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 203
+    },
+    "nota": "a 0 °C"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza agli agenti atmosferici e chimici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 233
+    }
+   },
+   "delcurto": {
+    "v": "ottima resistenza agli acidi, tranne l’acido fluoridrico; alcuni vetri sono attaccati dalle soluzioni alcaline",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 203
+    },
+    "nota": "per i vetri in genere"
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "trasparente, spesso con una tinta verdina",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 232
+    }
+   },
+   "delcurto": {
+    "v": "indice di rifrazione circa 1,51",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 205
+    },
+    "nota": "per i vetri comuni"
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "molto economico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 232
+    }
+   },
+   "delcurto": {
+    "v": "basso costo",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 195
+    }
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora in moltissimi modi {{c:lefteri:232}} {{c:delcurto:195}}.",
+  "Costa poco ed è disponibile ovunque {{c:lefteri:232-233}}.",
+  "Resiste bene agli agenti chimici e atmosferici {{c:lefteri:232-233}}.",
+  "Si ricicla {{c:lefteri:232-233}}."
+ ],
+ "contro": [
+  "È fragile {{c:lefteri:232}}.",
+  "Resiste poco agli sbalzi di temperatura {{c:lefteri:232-233}} {{c:delcurto:195}}.",
+  "In pratica non si usa sopra i 300 °C {{c:delcurto:195}}."
+ ],
+ "applicazioni": [
+  "È difficile fare un elenco: si usa in tutto, dalle lastre per finestre alle bottiglie del latte {{c:lefteri:233}}. Ne derivano il vetro float in lastre e il vetro di Boemia, ricco di calce e silice, limpido e brillante quasi come il {{l:vetro-piombo|vetro al piombo}} {{c:lefteri:233}}.",
+  "Le applicazioni principali sono l’edilizia, con le finestre, i trasporti, le bottiglie e i bulbi delle lampadine {{c:delcurto:195}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "soffiatura a mano libera o in stampo",
+    "gemello": "soffiatura-vetro"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "colata"
+   },
+   {
+    "nome": "taglio e incisione a freddo",
+    "gemello": "taglio-vetro"
+   },
+   {
+    "nome": "filatura in fibre"
+   },
+   {
+    "nome": "vetro float"
+   }
+  ],
+  "fonte": "{{c:lefteri:232}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque {{c:lefteri:233}}.",
+  "**Costo.** È molto economico {{c:lefteri:232}}; basso costo {{c:delcurto:195}}.",
+  "**Sostenibilità.** Si ricicla. Secondo l’associazione dei produttori britannici di vetro, l’energia risparmiata riciclando una sola bottiglia basta a tenere accesa una lampadina da 100 watt per quasi un’ora {{c:lefteri:232}}."
+ ],
+ "conflitti": [
+  "composizione: Na2O 12–16%, CaO 5–11%, MgO 1–3%, Al2O3 1–3% (lefteri p. 232) | SiO2 65–73%, Na2O 8–16%, CaO 5–18%, Al2O3 1–8% (delcurto p. 195, Tab. 9.1)"
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 233) scrive «Melts at 1500ºC (273ºF)»: la conversione in °F è sbagliata; nella scheda si riporta solo il valore in °C."
+ ],
+ "famiglia": "Ceramici, famiglia dei vetri: materiali amorfi a base di silice {{c:delcurto:4}} {{c:delcurto:192}} {{c:delcurto:194}}."
+}

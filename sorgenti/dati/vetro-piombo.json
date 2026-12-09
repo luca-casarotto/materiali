@@ -1,0 +1,270 @@
+{
+ "tipo": "scheda",
+ "slug": "vetro-piombo",
+ "nome": "Vetro al piombo",
+ "sigla": "",
+ "nomeOriginale": "Lead Glass (aka Crystal or Lead Crystal)",
+ "sintesi": "Il cristallo: un vetro pesante, brillante e tenero, che si taglia e si incide bene e si riconosce dal suono limpido quando lo si colpisce {{c:lefteri:236-237}}.",
+ "inBreve": [
+  "Il vetro al piombo, o cristallo, è un materiale che si definisce con il suono: il «ping» limpido è il modo in cui molti ne giudicano la qualità. È associato al lusso, a diamanti e perle, all’ostentazione {{c:lefteri:236}}.",
+  "Si ottiene aggiungendo ossido di piombo, che prende il posto della calce del {{l:vetro-sodocalcico|vetro sodico-calcico}}. Il piombo dà un indice di rifrazione più alto, cioè più brillantezza, e una superficie più tenera; la limpidezza e la morbidezza, insieme a molatura, taglio e incisione, danno l’effetto del cristallo {{c:lefteri:236}}.",
+  "Sostituendo il piombo ai metalli alcalini o alcalino-terrosi si ottengono vetri che rammolliscono a temperature più basse, con peso specifico e indice di rifrazione più alti: costano di più, ma sono più facili da lavorare e da formare {{c:delcurto:196}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La qualità del cristallo si classifica in base alla percentuale di ossido di piombo, con nomi come vetro cristallo, cristallo al piombo pressato, cristallo al piombo e pieno cristallo al piombo {{c:lefteri:236}}. Il pieno cristallo inglese ne contiene il 30%; per essere chiamato cristallo al piombo un vetro ne deve avere almeno il 24% {{c:lefteri:236}}.",
+   "Secondo l’altra fonte i vetri al piombo contengono il 51–56% di {{l:silice|silice}} e il 30–34% di ossido di piombo {{c:delcurto:195}}. I vetri al piombo per la schermatura delle radiazioni arrivano al 65% di ossido di piombo {{c:lefteri:237}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Ossido di piombo nei vetri al piombo",
+   "unita": "%",
+   "didascalia": "Percentuale di ossido di piombo: minimo per chiamare un vetro «cristallo al piombo», pieno cristallo inglese {{c:lefteri:236}}, composizione tipica dei vetri al piombo {{c:delcurto:195}}, vetro per schermare le radiazioni {{c:lefteri:237}}. Dove la fonte dà un intervallo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Minimo per il cristallo",
+     "valore": {
+      "v": "24",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 236
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Pieno cristallo inglese",
+     "valore": {
+      "v": "30",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 236
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Vetri al piombo",
+     "valore": {
+      "v": "30–34",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     },
+     "numero": 34,
+     "evidenzia": true
+    },
+    {
+     "nome": "Schermatura radiazioni",
+     "valore": {
+      "v": "65",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 237
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "uno dei vetri più pesanti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 237
+    }
+   },
+   "delcurto": {
+    "v": "peso specifico più alto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 196
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "bassa rigidità rispetto agli altri vetri",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 237
+    }
+   },
+   "delcurto": {
+    "v": "60–90",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "per i vetri in genere: dipende poco dalla composizione"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "14–175",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    },
+    "nota": "a trazione, per la maggior parte dei prodotti commerciali in vetro"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "solido quasi perfettamente elastico",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 201
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 192
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "tenero: si incide facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 237
+    }
+   },
+   "delcurto": {
+    "v": "suscettibile agli shock termici",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 203
+    }
+   },
+   "perIlProgetto": "Resiste agli sbalzi di temperatura meno del borosilicato e della vetroceramica {{c:lefteri:237}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "alto indice di rifrazione, quindi molto limpido e brillante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 237
+    }
+   },
+   "delcurto": {
+    "v": "alto indice di rifrazione",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "195-196,205"
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente costoso, più del vetro sodico-calcico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 237
+    }
+   },
+   "delcurto": {
+    "v": "più costoso",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 196
+    }
+   }
+  }
+ ],
+ "pro": [
+  "È molto limpido e brillante {{c:lefteri:236-237}} {{c:delcurto:196}}.",
+  "Si incide e si lavora facilmente {{c:lefteri:236}} {{c:delcurto:196}}.",
+  "Per formarlo serve meno energia che per altri vetri {{c:lefteri:236}}."
+ ],
+ "contro": [
+  "È relativamente poco rigido {{c:lefteri:236-237}}.",
+  "Costa relativamente molto {{c:lefteri:236-237}}.",
+  "Resiste poco agli shock termici {{c:lefteri:236}} {{c:delcurto:203}}."
+ ],
+ "applicazioni": [
+  "Per la sua limpidezza è spesso scelto per bicchieri, vasi, vasellame decorativo in vetro tagliato e posacenere. Si usa anche in componenti ottici e nei tubi al neon {{c:lefteri:237}}.",
+  "Le applicazioni tipiche sono la cristalleria e gli schermi contro le radiazioni, come i raggi X {{c:delcurto:195-196}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "soffiatura a mano",
+    "gemello": "soffiatura-vetro"
+   },
+   {
+    "nome": "pressatura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "taglio e incisione",
+    "gemello": "taglio-vetro"
+   }
+  ],
+  "fonte": "{{c:lefteri:236}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque {{c:lefteri:237}}.",
+  "**Costo.** Relativamente costoso {{c:lefteri:237}}.",
+  "**Sostenibilità.** Si forma a temperature più basse e richiede meno energia. Il piombo è un rischio noto per la salute, ma nel cristallo è legato nella struttura chimica e non è pericoloso {{c:lefteri:236}}."
+ ],
+ "dubbi": [
+  "Nella Tab. 9.1 del Del Curto (p. 195) la colonna dei vetri al piombo riporta «12–16» sia per K₂O sia per «FeO₃»: la seconda riga sembra un refuso. Non è stata usata."
+ ],
+ "famiglia": "Ceramici, famiglia dei vetri {{c:delcurto:194}}."
+}

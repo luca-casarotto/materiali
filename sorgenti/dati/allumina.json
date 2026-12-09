@@ -1,0 +1,355 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [],
+ "slug": "allumina",
+ "nome": "Ossido di alluminio (allumina)",
+ "sigla": "Al₂O₃",
+ "nomeOriginale": "Aluminium Oxide (aka Alumina)",
+ "sintesi": "Uno dei ceramici avanzati più usati: durissimo, rigido, inerte e ottimo isolante elettrico, dalle candele di accensione ai coltelli e alle protesi d’anca {{c:lefteri:220}} {{c:lefteri:221}}.",
+ "inBreve": [
+  "Prima di tutto, gli {{t:ossidi metallici|composti di un metallo con l’ossigeno: sono ceramici, non metalli, come la ruggine non è ferro}} come allumina e {{l:zirconia|zirconia}} non sono metalli, così come la ruggine, ossido di ferro, non è ferro. Il nome segue una regola: il suffisso “-io” diventa “-a”, e l’ossido di alluminio si chiama allumina, un materiale che sta a pieno titolo tra i ceramici {{c:lefteri:220}}.",
+  "In quarant’anni i ceramici sono cambiati moltissimo. Restano le associazioni con l’artigianato, la {{l:porcellana|porcellana}} fragile e la {{l:terracotta|terracotta}}, ma i ceramici avanzati portano nuovi significati: durezza (un coltello ceramico perde il filo meno di uno metallico), inerzia e rigidità li spingono nel territorio dei metalli {{c:lefteri:220}}.",
+  "I designer cercano di portarli dalle auto ai telefoni; gli ostacoli sono i costi e le tolleranze dei piccoli componenti, che devono accoppiarsi a parti in plastica stampata. Allumina e zirconia, i più diffusi, stanno trasformando i ceramici in materiali di tecnologia e di lusso {{c:lefteri:220}}."
+ ],
+ "struttura": {
+  "titolo": "Ceramico avanzato",
+  "paragrafi": [
+   "I ceramici sono in genere solidi inorganici fatti di ossidi metallici, come l’allumina, cioè ossido di alluminio {{c:delcurto:172}}. I ceramici avanzati sono circa il 5% di tutti i ceramici prodotti, ma hanno un valore aggiunto più alto {{c:delcurto:175}}.",
+   "Tra gli abrasivi sintetici c’è l’allumina, una forma sintetica del corindone {{c:delcurto:184}}. Lo zaffiro, un monocristallo di allumina, unisce trasparenza e resistenza ai graffi e protegge le finestre dei lettori di codici a barre {{c:delcurto:189}}.",
+   "Sinterizzata con magnesia, l’allumina diventa un refrattario che lascia passare la luce: contiene la scarica delle lampade al sodio ad alta pressione, dove il plasma arriva a 1200 °C {{c:delcurto:189}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove fonde l’allumina rispetto ad alcuni metalli",
+   "unita": "°C",
+   "didascalia": "Temperatura di fusione di allumina e zirconia {{c:lefteri:221}} {{c:lefteri:231}} e di alcuni metalli {{c:lefteri:175}} {{c:lefteri:179}} {{c:delcurto:121}} {{c:delcurto:136}}.",
+   "voci": [
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "3410",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Zirconia",
+     "valore": {
+      "v": "2549",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 231
+      }
+     }
+    },
+    {
+     "nome": "Allumina",
+     "valore": {
+      "v": "2072",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 221
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1536",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Quanto costa l’allumina rispetto ad alcuni metalli",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei due ceramici avanzati per cui la fonte lo indica {{c:lefteri:221}} {{c:lefteri:225}} e di tre metalli {{c:lefteri:175}} {{c:lefteri:179}} {{c:lefteri:183}}. Per il titanio la barra arriva al valore più alto. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Carburo di boro",
+     "valore": {
+      "v": "50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 225
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Allumina",
+     "valore": {
+      "v": "3,20",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 221
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "poco più bassa della zirconia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "buona rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resistente e tenace; durezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "220-221"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "2072",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    },
+    "nota": "punto di fusione"
+   },
+   "delcurto": {
+    "v": "1200",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 189
+    },
+    "nota": "plasma contenuto nelle lampade al sodio in allumina"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buona stabilità termica; eccellente isolante elettrico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza alla corrosione; all’usura più della zirconia",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "lo zaffiro, monocristallo di allumina, è trasparente",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 189
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "3,20",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 221
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È cara, ma meno della zirconia {{c:lefteri:221}}."
+  }
+ ],
+ "pro": [
+  "È resistente e tenace {{c:lefteri:220}}.",
+  "Si lavora in molti modi {{c:lefteri:220}}.",
+  "È durissima e resiste all’usura {{c:lefteri:220}}.",
+  "È largamente disponibile {{c:lefteri:220}}."
+ ],
+ "contro": [
+  "È fragile {{c:lefteri:220}}.",
+  "Costa molto {{c:lefteri:220}}.",
+  "Non è riciclabile {{c:lefteri:220}}."
+ ],
+ "applicazioni": [
+  "È uno dei ceramici avanzati più diffusi: isola le candele di accensione e, resistendo all’usura, serve per matrici, cuscinetti e coltelli da cucina. Si usa per substrati elettronici, fibre e carte ceramiche, giubbotti antiproiettile e protesi d’anca, dove non rilascia le particelle prodotte dai giunti metallici; e in telefoni Vertu e orologi Rado {{c:lefteri:221}}.",
+  "L’allumina trasparente, lo zaffiro, protegge le finestre dei lettori di codici a barre; quella sinterizzata con magnesia contiene la luce delle lampade al sodio {{c:delcurto:189}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "pressatura a secco o a umido",
+    "gemello": "pressatura-ceramica"
+   },
+   {
+    "nome": "sinterizzazione"
+   },
+   {
+    "nome": "rettifica con diamante",
+    "gemello": "rettifica-levigatura"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "brasatura ai metalli",
+    "gemello": "brasatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:220}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È tra i ceramici avanzati più disponibili, in varie purezze per usi diversi; l’Australia ha di gran lunga le maggiori riserve di bauxite, il suo minerale principale {{c:lefteri:221}}. Un derivato, l’allumina tenacizzata con zirconia (ZTA), contiene il 10–20% di particelle fini di zirconia: è molto più resistente e tenace, costa di più ma dura di più {{c:lefteri:221}}.",
+  "**Costo.** 4,18 €/kg {{c:lefteri:221}}.",
+  "**Sostenibilità.** Essendo inerte, non si degrada; ma per produrla serve una reazione chimica irreversibile, e a differenza dei termoplastici non si può rifondere: non si ricicla in senso stretto, anche se frantumata diventa riempitivo e ghiaia per usi industriali {{c:lefteri:220}}."
+ ],
+ "famiglia": "Ceramici avanzati, ossidi metallici {{c:delcurto:172}} {{c:lefteri:220}}."
+}

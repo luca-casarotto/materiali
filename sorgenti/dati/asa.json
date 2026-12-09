@@ -1,0 +1,255 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 100) mette l’ASA nella famiglia dei poliacrilati, mentre a p. 142 lo elenca tra i derivati del polistirene, come ABS e SAN: la famiglia indicata qui evita di scegliere.",
+  "Il Del Curto non tratta l’ASA: la sua colonna è n.d."
+ ],
+ "slug": "asa",
+ "nome": "Acrilonitrile-stirene-acrilato",
+ "sigla": "ASA",
+ "nomeOriginale": "ASA (Acrylonitrile Styrene Acrylate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Un parente dell’ABS pensato per l’esterno: resiste ai raggi UV e alle intemperie e mantiene il colore senza verniciatura {{c:lefteri:100}}.",
+ "inBreve": [
+  "Di solito non pensiamo che le plastiche si degradino, ma chi ha lasciato un giocattolo in giardino sotto pioggia, gelo o sole sa che non resta lucido e colorato a lungo: la superficie invecchia, sbiadisce o si crepa per effetto dell’ambiente {{c:lefteri:100}}.",
+  "L’ASA è più robusto della maggior parte delle plastiche: la sua qualità principale è resistere all’uso all’aperto. È la resistenza ai raggi UV a distinguerlo da materiali da stampaggio come l’{{l:abs|ABS}}; per questo l’industria dell’auto lo usa per pezzi che non vanno verniciati e mantengono il colore {{c:lefteri:100}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Come l’ABS è una miscela di tre monomeri: acrilonitrile, stirene e acrilato. Le proprietà sono simili a quelle dell’ABS, ma al posto del butadiene c’è una gomma che resiste ai raggi UV e all’ossigeno: è questa la differenza principale, che lo rende adatto all’esterno {{c:lefteri:100}}.",
+   "Allo stato fuso scorre bene, quindi si stampa a iniezione e si estrude facilmente, anche in forme complesse e con forti differenze di spessore. Spesso si coestrude con ABS o {{l:pc|PC}} per migliorarne la resistenza alle intemperie {{c:lefteri:100}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "ABS e ASA: cosa cambia",
+   "didascalia": "I due materiali condividono acrilonitrile e stirene; cambia la gomma, e con lei la resistenza all’esterno {{c:lefteri:98}} {{c:lefteri:100}}.",
+   "gruppi": [
+    {
+     "titolo": "ABS",
+     "voci": [
+      "acrilonitrile",
+      "gomma: butadiene",
+      "stirene",
+      "resiste poco ai raggi UV"
+     ]
+    },
+    {
+     "titolo": "ASA",
+     "evidenzia": true,
+     "voci": [
+      "acrilonitrile",
+      "gomma: acrilato",
+      "stirene",
+      "resiste a raggi UV e ossigeno"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "resistente all’usura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 100
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "buona resistenza all’urto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "100-101"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "alta resistenza al calore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 101
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste a luce e intemperie",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 100
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "alta limpidezza; mantiene il colore",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "100-101"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "3,80",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 101
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 101
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 101
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "È il motivo per sceglierlo al posto dell’ABS nei pezzi da esterno {{c:lefteri:100}}."
+  }
+ ],
+ "pro": [
+  "Resiste alla luce e alle intemperie {{c:lefteri:100}}.",
+  "È disponibile ovunque {{c:lefteri:100}}.",
+  "È resistente all’usura {{c:lefteri:100}}.",
+  "Si colora facilmente {{c:lefteri:100}}."
+ ],
+ "contro": [
+  "Bruciando produce fumi tossici {{c:lefteri:100}}.",
+  "Deriva dal petrolio, con dubbi sulla sostenibilità {{c:lefteri:100}}."
+ ],
+ "applicazioni": [
+  "Allunga la vita dei prodotti che stanno all’aperto, in tre mercati principali: auto, edilizia e tempo libero. Esempi sono mobili da giardino, irrigatori, lampade da giardino, vetrature estruse e antenne satellitari; poi forni a microonde, aspirapolvere e lavatrici {{c:lefteri:101}}. L’immagine della fonte mostra gli specchietti di un’auto in ASA {{c:lefteri:100}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione e coestrusione con ABS o PC"
+   }
+  ],
+  "fonte": "{{c:lefteri:100}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova facilmente da molti fornitori; tra i nomi commerciali, Geloy®, Luran®, Korad® e KIBILAC® {{c:lefteri:101}}.",
+  "**Costo.** Abbastanza caro: 4,96 €/kg {{c:lefteri:101}}.",
+  "**Sostenibilità.** Come tutte le plastiche da petrolio solleva dubbi sulla sostenibilità; essendo termoplastico si può rifondere e quindi riciclare {{c:lefteri:100}}."
+ ],
+ "famiglia": "Polimeri tecnici termoplastici: una miscela di tre monomeri, come l’ABS {{c:lefteri:100}}."
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, tono da redazione tecnica
+   IDEA: il registro di una scansione (pagina per pagina, ciò che c'è e ciò che manca)
+   PICTURE: striscia delle 423 pagine del Del Curto con le 10 mancanti + barra delle 112 schede per livello di integrazione
+   COLOUR and TYPE: bianco, inchiostro, un teal profondo; Libre Caslon + Inter
+   LAYOUT: titolo, figura a tutta larghezza, colonne di cifre, poi tabelle e domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--a:light-dark(#0b5d63,#5cc3c9);--b:light-dark(#5f9ea3,#3f8c92);--c:light-dark(#b9d3d5,#2c5559);--q:light-dark(#d98b2b,#e0a34f);--miss:light-dark(#c0392b,#ff7a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+p{max-width:70ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(5px,1fr));gap:1px;margin:18px 0 6px}
+.strip i{height:34px;background:var(--rule)}.strip i.m{background:var(--miss);height:34px}
+.strip i.ch{background:var(--teal)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--k)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-top:26px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.bar{display:flex;height:40px;margin:14px 0 8px;border-radius:3px;overflow:hidden}
+.bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.bar .c{color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n{text-align:right;white-space:nowrap}
+ol li{margin-bottom:10px;max-width:75ch}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · checkpoint Fase 1, piano v2 · 6 dicembre 2026</p>
+<h1>Piano v2: il sito segue il Lefteri, il Del Curto lo integra (153 pagine)</h1>
+<p><strong>Nuova impostazione:</strong> la navigazione segue <em>Materials for design</em> (3 sezioni, 12 sottocategorie, 112 schede); <em>Materiali per il design</em> fornisce dati citati a parte, sintesi di famiglia e approfondimenti.</p>
+<p>Le 423 pagine numerate del Del Curto sono collegate, una per una, alla pagina del PDF. Nella scansione mancano 10 pagine, tutte subito prima di un'apertura di capitolo. Il Lefteri ha lo scarto costante di una pagina, verificato su tutte le 112 voci.</p>
+<div class="strip" id="strip" aria-label="Pagine 1–423 del Del Curto: in rosso le mancanti, in teal le aperture di capitolo"></div>
+<div class="legend"><span style="--k:var(--rule)">pagina presente</span><span style="--k:var(--teal)">apertura di capitolo</span><span style="--k:var(--miss)">mancante: 24, 154, 170, 190, 206, 224, 238, 316, 326, 340</span></div>
+<div class="figs">
+<div><b>429/429</b><small>pagine PDF passate all'OCR</small></div>
+<div><b>391</b><small>numeri di pagina letti in intestazione</small></div>
+<div><b>112/112</b><small>voci Lefteri con offset verificato</small></div>
+<div><b>12</b><small>sottocategorie Lefteri come navigazione</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 112 schede per livello di integrazione con il Del Curto</h2>
+<div class="bar">
+<div style="flex:30;background:var(--a)">A 30</div>
+<div style="flex:16;background:var(--b)">B 16</div>
+<div class="c" style="flex:66;background:var(--c)">C 66</div>
+</div>
+<p class="mute">A = il Del Curto ha una sezione dedicata · B = dati in tabelle comparative o in un paragrafo breve · C = solo Lefteri (compresa la balsa, C/B). Tutte le voci hanno ora una sottocategoria Lefteri, quindi nessuna resta senza collocazione.</p>
+</section>
+
+<section class="band">
+<h2>Struttura del sito proposta</h2>
+<table class="stack">
+<thead><tr><th>Livello</th><th>Pagine</th><th>Fonte</th><th>Pilota</th></tr></thead>
+<tbody>
+<tr><td>Home e sezioni</td><td class="n">4</td><td>Lefteri pp. 9–11, 13, 97, 159 + Del Curto cap. 1 in breve</td><td></td></tr>
+<tr><td>Sottocategorie</td><td class="n">12</td><td>Lefteri (elenco e confronto delle Key features) + sintesi di famiglia dal Del Curto</td><td>Polimeri di largo consumo</td></tr>
+<tr><td>Schede materiale</td><td class="n">112</td><td>Lefteri pp. 14–241; Del Curto citato a parte dove c'è</td><td>PP – Polipropilene</td></tr>
+<tr><td>Approfondimenti</td><td class="n">22</td><td>Del Curto: 8 concetti + 14 famiglie, sezione secondaria</td><td>Le proprietà dei materiali</td></tr>
+<tr><td>Servizio</td><td class="n">3</td><td>Indice A–Z con filtri, glossario (anche dai termini del Lefteri pp. 242–245), bibliografia</td><td></td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="band">
+<h2>Da sapere</h2>
+<ol>
+<li><strong>OCR:</strong> tesseract non è installato. Ho usato l'OCR nativo di macOS (Vision), già presente, senza installare nulla. I numeri si controllano comunque sull'immagine; per esempio "3000-1000" a p. 227 è già segnalato.</li>
+<li><strong>Colophon:</strong> © 2015, 2008 C.E.A., 2ª edizione settembre 2015, confermati. I curatori non si possono verificare: la scansione non ha il frontespizio.</li>
+<li><strong>Sito gemello:</strong> riuso solo <code>stile.css</code>; il sito include three.js e scene 3D, che qui sono escluse.</li>
+</ol>
+<h2>Domande aperte</h2>
+<ol>
+<li>Tengo il riferimento Del Curto con i curatori che hai indicato?</li>
+<li>Qual è l'URL del sito "Processi per il design"?</li>
+<li>Escludo o tengo come contesto le sezioni §6.14, §8.3, §8.5.1 e §14.3?</li>
+<li>Approvi i nomi italiani proposti per le schede?</li>
+<li>Tengo tutti e 22 gli approfondimenti Del Curto o solo gli 8 concetti?</li>
+</ol>
+<p class="mute">File: piano.md · fonti/delcurto/mappa-pagine.csv · fonti/delcurto/pagine-mancanti.md · fonti/delcurto/sommario.tsv · fonti/lefteri/indice-intestazioni.txt · strumenti/</p>
+</section>
+<script>{
+const miss=new Set([24,154,170,190,206,224,238,316,326,340]);
+const ch=new Set([1,9,25,51,77,109,155,171,191,207,225,239,261,305,317,327,341,373,387,399]);
+const s=document.getElementById('strip');
+let h='';for(let i=1;i<=423;i++)h+=`<i class="${miss.has(i)?'m':ch.has(i)?'ch':''}" title="p. ${i}"></i>`;
+s.innerHTML=h;
+}</script>
+</body>
+</html>

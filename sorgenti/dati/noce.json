@@ -1,0 +1,347 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dà 610 kg/m³ ma, tra parentesi, 40 lbs/ft³ (p. 35): 610 kg/m³ corrispondono a circa 38 lbs/ft³. Si riporta solo il valore in kg/m³. Il Del Curto non nomina il noce: la sua colonna è n.d."
+ ],
+ "slug": "noce",
+ "nome": "Noce",
+ "sigla": "",
+ "nomeOriginale": "European Walnut (Juglans regia)",
+ "sintesi": "Il legno come status symbol: decorativo, caldo e ondulato, dalla radica dei cruscotti Jaguar ai mobili dell’“età del noce” {{c:lefteri:34}}.",
+ "inBreve": [
+  "Per molti il legno è uno status symbol: come i metalli porta con sé una ricca storia di associazioni. Insieme al profumo della pelle, l’abitacolo di un’auto è il luogo dove queste qualità sono più apprezzate; anche accanto a tecnologie d’avanguardia, il legno resta forte nel raccontare il prodotto {{c:lefteri:34}}.",
+  "Il noce è famoso per le qualità decorative quanto per il frutto. Dal 1620 al 1720 circa, l’“età del noce” dei mobili inglesi di pregio, fino agli interni Jaguar, le associazioni sono forti. Ci sono tre gruppi principali: il noce europeo, rispetto all’americano e al sudamericano, ha un disegno più ondulato e un bruno più caldo, ma tutti si lavorano in modo simile {{c:lefteri:34}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Ha densità media, 610 kg/m³; è duro e resiliente, di colore variabile, con venatura naturalmente ondulata; si curva bene a vapore, si lavora facilmente e si rifinisce bene {{c:lefteri:35}}. Resiste a flessione in modo medio, come il {{l:faggio|faggio}}, e molto a compressione; è rigido {{c:lefteri:34}}.",
+   "Tagliato in fogli d’impiallacciatura dà talvolta la radica, in cui la fibra corre in tutte le direzioni: nelle auto Jaguar è coperta da un rivestimento poliestere resistente e senza cera che ne aumenta la tenacità. Si tinge e si rifinisce molto bene {{c:lefteri:34}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre latifoglie",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei tredici legni di latifoglia {{c:lefteri:25-49}}. Per il teak la barra arriva al valore più alto dell’intervallo. Per la balsa le due fonti non coincidono, e compaiono entrambe {{cv:lefteri:47}} {{cv:delcurto:231}}.",
+   "voci": [
+    {
+     "nome": "Bosso",
+     "valore": {
+      "v": "885",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 45
+      }
+     }
+    },
+    {
+     "nome": "Hickory",
+     "valore": {
+      "v": "835",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 49
+      }
+     }
+    },
+    {
+     "nome": "Quercia",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 27
+      }
+     }
+    },
+    {
+     "nome": "Faggio",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 29
+      }
+     }
+    },
+    {
+     "nome": "Acero",
+     "valore": {
+      "v": "720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 31
+      }
+     }
+    },
+    {
+     "nome": "Teak",
+     "valore": {
+      "v": "630–720",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 33
+      }
+     },
+     "numero": 720
+    },
+    {
+     "nome": "Frassino",
+     "valore": {
+      "v": "680",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 39
+      }
+     }
+    },
+    {
+     "nome": "Noce",
+     "valore": {
+      "v": "610",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 35
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Betulla",
+     "valore": {
+      "v": "580",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 37
+      }
+     }
+    },
+    {
+     "nome": "Tiglio",
+     "valore": {
+      "v": "535",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 25
+      }
+     }
+    },
+    {
+     "nome": "Salice",
+     "valore": {
+      "v": "450",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 43
+      }
+     }
+    },
+    {
+     "nome": "Pioppo tremolo",
+     "valore": {
+      "v": "417",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 41
+      }
+     }
+    },
+    {
+     "nome": "Balsa (2015)",
+     "valore": {
+      "v": "0,2",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 231
+      }
+     },
+     "numero": 200
+    },
+    {
+     "nome": "Balsa (2014)",
+     "valore": {
+      "v": "40",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 47
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "610",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 35
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigido",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 34
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "a flessione media, come il faggio; alta a compressione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 34
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "duro e resiliente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 35
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "moderata; meglio altri legni all’esterno",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 35
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bruno caldo, venatura ondulata; radica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 34
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente alto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 35
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora facilmente {{c:lefteri:34}}.",
+  "Si curva molto bene a vapore {{c:lefteri:34}}.",
+  "Ha una finitura molto decorativa {{c:lefteri:34}}."
+ ],
+ "contro": [
+  "Sta diventando poco sostenibile, quindi è poco disponibile {{c:lefteri:34}}.",
+  "Costa relativamente caro {{c:lefteri:34}}."
+ ],
+ "applicazioni": [
+  "Nella storia europea è servito per l’ebanisteria fine e per usi di pregio come i calci di fucili e carabine, arredi di negozi, mobili e serramenti interni. È un’impiallacciatura decorativa molto ricercata per mobili, interni e cruscotti delle auto. Ha una durabilità moderata, ma per l’esterno ci sono legni molto più adatti {{c:lefteri:35}}.",
+  "Oltre al tronco, anche le radici danno buon legname, ed è per questo che a volte si scava attorno all’albero. Dalle foglie si distilla il tannino per un antidoto ai veleni, e le noci sono note per il loro olio {{c:lefteri:34}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "impiallacciatura",
+    "gemello": "laminazione-legno"
+   },
+   {
+    "nome": "curvatura a vapore",
+    "gemello": "curvatura-vapore"
+   },
+   {
+    "nome": "verniciatura e finitura",
+    "gemello": "verniciatura-spruzzo"
+   }
+  ],
+  "fonte": "{{c:lefteri:34}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il noce europeo cresce in Regno Unito, Francia, Italia, Spagna, Asia Minore e Asia sud-occidentale {{c:lefteri:35}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: il costo è relativamente alto {{c:lefteri:35}}.",
+  "**Sostenibilità.** Secondo una ricerca della Purdue University, estati più calde e secche ed eventi estremi dovuti al cambiamento climatico potrebbero essere fatali per il noce. Nel Regno Unito Jaguar ha finanziato un bosco comunitario di 72 ettari piantato a noce {{c:lefteri:34}}."
+ ],
+ "famiglia": "Legni di latifoglia, detti legni duri: vengono dalle angiosperme e sono il 60% della produzione mondiale di legno {{c:delcurto:227}}."
+}

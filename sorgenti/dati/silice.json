@@ -1,0 +1,236 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 227) dà «High temperature resistance - 1704ºC» senza dire se si tratti di fusione o di temperatura d’impiego: nella tabella è riportato con questa nota e non entra nel grafico delle temperature di fusione.",
+  "Il Del Curto tratta la silice come materia prima dei ceramici (pp. 175–176, solo la parte prima del §8.4.2) e dei vetri (pp. 194–195): non dà proprietà della silice in sé, quindi la sua colonna è n.d."
+ ],
+ "slug": "silice",
+ "nome": "Biossido di silicio (silice)",
+ "sigla": "SiO₂",
+ "nomeOriginale": "Silicon Dioxide (aka Silica and Sand)",
+ "sintesi": "La sabbia: una delle sostanze più comuni della Terra, ingrediente di vetro, smalti e cemento, e materia prima di nuove tecniche a bassa energia {{c:lefteri:226}} {{c:lefteri:227}}.",
+ "inBreve": [
+  "La sabbia non è certo nel radar dei designer, ma merita un posto per due progetti molto diversi da cui sono nate nuove tecniche di produzione. Sempre più spesso il futuro sembra passare da nuovi usi di materiali antichi, e inventori con una formazione da designer esplorano sostanze che non si consideravano materiali {{c:lefteri:226}}.",
+  "Il mattone biofabbricato, sviluppato da Ginger Krieg Dosier all’American University of Sharjah, negli Emirati Arabi Uniti, unisce batteri, sabbia, sale e urea per ottenere un elemento da costruzione senza il gran calore che di solito serve per i ceramici {{c:lefteri:226}}.",
+  "Il progetto SolarSinter di Markus Kayser usa una macchina alimentata solo dal sole per fondere insieme i grani di sabbia e ricavarne oggetti solidi. È più un nuovo processo che un nuovo materiale, ma mostra come i designer guidino la ricerca di materiali alternativi {{c:lefteri:226}}."
+ ],
+ "struttura": {
+  "titolo": "Dove si trova la silice",
+  "paragrafi": [
+   "I ceramici tradizionali nascono soprattutto da silicati, composti a base di silice, e da alluminosilicati; la silice è così diffusa che si parla di ceramici silicei e di “industria della silice” {{c:delcurto:175}} {{c:delcurto:176}}. Nell’impasto, di solito sotto forma di sabbia di quarzo, fa da riempitivo inerte: dà al pezzo crudo la resistenza per essere formato e mantenere la forma in cottura, e regola il ritiro {{c:delcurto:176}}.",
+   "Nel vetro è il principale formatore: ogni atomo di silicio si lega a quattro di ossigeno in strutture a tetraedro. I vetri comuni sono per circa il 75% silice {{c:delcurto:194}}.",
+   "La silice si trova come quarzo nel {{l:granito|granito}} ed è l’ingrediente principale dell’arenaria; ne derivano anche l’aerogel di silice, il vetro e il {{l:cemento|cemento}} Portland, che ne contiene circa il 24% {{c:lefteri:227}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanta silice c’è nei vetri e nel cemento",
+   "unita": "%",
+   "didascalia": "Contenuto di silice di alcuni vetri {{c:delcurto:195}} e del cemento Portland {{c:lefteri:227}}. Dove la fonte dà un intervallo la barra arriva al valore più alto.",
+   "voci": [
+    {
+     "nome": "Vetro di silice",
+     "valore": {
+      "v": "99,5",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Vetro al borosilicato",
+     "valore": {
+      "v": "80,5",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     }
+    },
+    {
+     "nome": "Vetro sodico-calcico",
+     "valore": {
+      "v": "65–73",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     }
+    },
+    {
+     "nome": "Vetro al piombo",
+     "valore": {
+      "v": "51–56",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 195
+      }
+     }
+    },
+    {
+     "nome": "Cemento Portland",
+     "valore": {
+      "v": "circa 24",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 227
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "blocco di 0,028 m³ per le piastrelle dello Space Shuttle: meno di 4 kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 227
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 227
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "1704",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 227
+    },
+    "nota": "resistenza alle alte temperature, come la indica la fonte"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "non conduce; alta resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 227
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "impossibile da definire con precisione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 227
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È durissima {{c:lefteri:226}}.",
+  "Resiste alle alte temperature e agli shock termici {{c:lefteri:226}}.",
+  "È largamente disponibile {{c:lefteri:226}}."
+ ],
+ "contro": [
+  "I processi per lavorarla in modo nuovo sono ancora in sviluppo {{c:lefteri:226}}."
+ ],
+ "applicazioni": [
+  "È l’ingrediente dominante del vetro, degli smalti ceramici e del cemento. Per la resistenza alla temperatura si usa nelle piastrelle dello Space Shuttle: un blocco leggerissimo di 0,028 m³ pesa meno di 4 kg {{c:lefteri:227}}.",
+  "Nei ceramici tradizionali è il maggiore ingrediente dei refrattari e delle ceramiche bianche {{c:delcurto:176}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "sinterizzazione solare della sabbia"
+   },
+   {
+    "nome": "colata di fibre di silice in stampo poroso, come nel colaggio",
+    "gemello": "colaggio-ceramico"
+   }
+  ],
+  "fonte": "{{c:lefteri:226}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il biossido di silicio è una delle sostanze più comuni della Terra {{c:lefteri:227}}.",
+  "**Costo.** Impossibile da definire con precisione {{c:lefteri:227}}.",
+  "**Sostenibilità.** La sabbia è ovunque, e i due progetti descritti la trasformano con poca energia {{c:lefteri:226}}."
+ ],
+ "famiglia": "Ceramici avanzati; per l’altra fonte è la materia prima di ceramici tradizionali e vetri {{c:lefteri:226}} {{c:delcurto:175}}."
+}

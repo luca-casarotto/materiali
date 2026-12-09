@@ -1,0 +1,194 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 57) scrive che il cellofan e derivati come Tencel® e Rayon® furono sviluppati da DuPont e sono ora un marchio di Innovia Films: la frase mescola prodotti diversi e non è riportata.",
+  "Il Lefteri descrive soprattutto prodotti a base di cellulosa (carta, DuraPulp, cellofan), non la cellulosa come materiale: per questo quasi tutte le celle numeriche sono n.d."
+ ],
+ "slug": "cellulosa",
+ "nome": "Cellulosa",
+ "sigla": "",
+ "nomeOriginale": "Cellulose",
+ "sintesi": "Il polimero naturale delle pareti vegetali: dalla carta al cellofan, dalla celluloide al rayon, con usi troppo numerosi per elencarli {{c:lefteri:56}} {{c:delcurto:227}}.",
+ "inBreve": [
+  "La cellulosa è uno degli ingredienti della natura che abbiamo sfruttato di più: l’abbiamo identificata, estratta e applicata in usi diversissimi. Non è possibile riassumerne le applicazioni in poche righe: vanno dalle carte artigianali coreane all’architettura di Shigeru Ban {{c:lefteri:56}}.",
+  "Componente strutturale delle piante, è servita per plastiche di palline da ping-pong, occhiali da sole e manici di cacciavite, per le prime pellicole, per fibre e tessuti e naturalmente per la carta. Reagisce facilmente con acidi come l’acetico e il nitrico, dando acetati e nitrati come l’acetato e il nitrato di cellulosa {{c:lefteri:56}}.",
+  "In Sri Lanka la si ricava perfino dallo sterco degli elefanti: la digestione dell’animale scompone e ammorbidisce le fibre, svolgendo la prima fase della fabbricazione della carta. La lampada a LED dell’immagine è fatta di fogli di carta DuraPulp sovrapposti {{c:lefteri:56}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Con emicellulosa e lignina è uno dei tre polimeri naturali che formano le cellule del legno {{c:delcurto:227}}; il legno è la materia prima della pasta di cellulosa e della carta {{c:delcurto:226}}.",
+   "Per le parti in cartoncino si pressano insieme fogli di carta impregnati di {{l:pla|PLA}}, un materiale biodegradabile ricavato da amido di mais o {{l:canna-zucchero|canna da zucchero}}: calore e pressione fondono il PLA e legano gli strati in pezzi molto resistenti, che durano 3–4 anni di uso intenso e poi si biodegradano {{c:lefteri:56}}. La pasta di carta Södra è molto rigida, un’alternativa al compensato, e si produce senza sostanze tossiche {{c:lefteri:57}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla cellulosa al cellofan",
+   "didascalia": "Come una soluzione di cellulosa diventa una pellicola trasparente {{c:lefteri:56}}.",
+   "passi": [
+    {
+     "titolo": "Viscosa",
+     "testo": "fibre di legno o cotone in base alcalina"
+    },
+    {
+     "titolo": "Estrusione",
+     "testo": "attraverso una fessura stretta"
+    },
+    {
+     "titolo": "Bagno acido",
+     "testo": "la cellulosa si rigenera in un film"
+    },
+    {
+     "titolo": "Lavaggio e sbiancatura"
+    },
+    {
+     "titolo": "Cellofan"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "pasta Södra molto rigida, alternativa al compensato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 57
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "fogli con PLA pressati: pezzi molto resistenti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 56
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "carta con PLA: 3–4 anni di uso intenso, poi biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 56
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 57
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha un’enorme varietà di usi {{c:lefteri:56}}.",
+  "È molto diffusa {{c:lefteri:56}}."
+ ],
+ "contro": [
+  "La produzione può richiedere molta energia e sostanze nocive, anche se aziende come Södra non usano sostanze tossiche {{c:lefteri:56}}."
+ ],
+ "applicazioni": [
+  "Carta, polpa pressata e circuiti stampati per l’elettronica. Oltre a carta, tessuti come il cotone e varie plastiche, è un riempitivo per plastiche dalla finitura fine, si usa negli alimenti e addensa pitture al lattice, inchiostri e cosmetici. Le palline da ping-pong in celluloide sono una miscela di nitrocellulosa e canfora {{c:lefteri:57}}.",
+  "Dalla cellulosa sono nati i primi materiali plastici. Nel 1845 si sintetizzò il nitrato di cellulosa, da cui Alexander Parkes ricavò la Parkesine, primo polimero sintetico, prodotta industrialmente dal 1862 {{c:delcurto:240}}. Sciogliendo la cellulosa parzialmente nitrata e aggiungendo canfora si ottenne nel 1869 la celluloide; nel 1884 si brevettò il rayon, fibra lucente come la {{l:seta|seta}}, e la celluloide permise la pellicola fotografica al posto della lastra di vetro {{c:delcurto:241}}.",
+  "Con paglia, trucioli e altre fibre entra nei pannelli di gesso per l’isolamento termico e acustico {{c:delcurto:212}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "polpa di carta",
+    "gemello": "polpa-carta"
+   },
+   {
+    "nome": "pressatura a caldo di fogli impregnati",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "estrusione in bagno acido (cellofan)"
+   }
+  ],
+  "fonte": "{{c:lefteri:56}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La cellulosa è molto diffusa {{c:lefteri:57}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economica {{c:lefteri:57}}.",
+  "**Sostenibilità.** Per la pasta di carta il legno sminuzzato si cuoce per ore a 130–180 °C con un agente chimico: sono soprattutto i trattamenti chimici a preoccupare. La carta ha uno dei flussi di riciclo più grandi, ma molta carta raccolta in Europa viaggia fino in Cina; la carta riciclata, brunastra, si sbianca con ossido di magnesio, acqua ossigenata e cloro, e sia la carta vergine sia quella riciclata consumano molta acqua {{c:lefteri:56}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

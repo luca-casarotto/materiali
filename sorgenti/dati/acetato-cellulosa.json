@@ -1,0 +1,261 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il testo del Lefteri sul prodotto M49 di Mazzucchelli si interrompe a metà frase (p. 103): la parte mancante non è riportata.",
+  "Il Del Curto non tratta l’acetato di cellulosa: la sua colonna è n.d."
+ ],
+ "slug": "acetato-cellulosa",
+ "nome": "Acetato di cellulosa",
+ "sigla": "CA",
+ "nomeOriginale": "CA (Cellulose Acetate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una delle plastiche più seducenti: superficie bellissima, caldo al tatto e molto tenace, ricavato in parte dalla polpa di legno; è il materiale delle montature degli occhiali {{c:lefteri:102}}.",
+ "inBreve": [
+  "Superficie bellissima, lavorazione semplice e una sensazione di calore quando lo si tiene in mano: l’acetato di cellulosa è una delle plastiche più seducenti {{c:lefteri:102}}.",
+  "Il nitrato di cellulosa fu una delle prime plastiche commerciali, scoperta a metà Ottocento e poi nota come celluloide, ma durò poco perché era molto infiammabile. Oggi l’acetato di cellulosa e gli altri cellulosici sono molto più presenti nel lavoro del designer: uniscono buone proprietà meccaniche, come tenacità e trasparenza, a molte qualità sensoriali. Per immaginarlo basta pensare agli occhiali da sole {{c:lefteri:102}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Nasce da due componenti: la {{l:cellulosa|cellulosa}}, un polimero naturale e abbondante ricavato dalla polpa di legno di {{l:faggio|faggio}}, e l’acido acetico {{c:lefteri:102}}.",
+   "Nella stessa famiglia ci sono l’acetobutirrato di cellulosa (CAB), che rammollisce a temperatura più alta e resiste bene ai raggi UV, quindi va bene all’esterno, e il propionato di cellulosa (CAP), simile ma in alcuni gradi più resistente, per questo usato per i manici degli utensili; con un plastificante il CAP resiste meglio agli urti {{c:lefteri:102}}.",
+   "Si stampa a iniezione, si cola e si estrude, ma a differenza di molti termoplastici non va bene per il soffiaggio e lo stampaggio rotazionale. Nelle sezioni sottili non è stabile nelle dimensioni: in quel caso conviene lavorarlo a macchina da un blocco colato. Le lastre permettono sia il pezzo unico sia la grande serie {{c:lefteri:102}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "La famiglia dei cellulosici",
+   "didascalia": "Le alternative all’acetato di cellulosa nella stessa famiglia, con la qualità che le distingue {{c:lefteri:102}}.",
+   "gruppi": [
+    {
+     "titolo": "Acetato (CA)",
+     "evidenzia": true,
+     "voci": [
+      "cellulosa + acido acetico",
+      "tenace e trasparente",
+      "caldo al tatto",
+      "occhiali, manici"
+     ]
+    },
+    {
+     "titolo": "Altri cellulosici",
+     "voci": [
+      "nitrato: la celluloide, infiammabile",
+      "CAB: più resistente al calore e agli UV",
+      "CAP: gradi più resistenti",
+      "CAP plastificato: regge meglio gli urti"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "molto tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "102-103"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "caldo al tatto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "102-103"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "poco stabile nelle sezioni sottili",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 102
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "trasparente; superficie bella, si lucida anche a mano",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "102-103"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2–3",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 103
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "più basso di quello del CAB",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 102
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "102-103"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "il CAB, della stessa famiglia, resiste bene",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 102
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È piacevole al tatto, quindi adatto agli oggetti a contatto con la pelle {{c:lefteri:102}}.",
+  "È estremamente tenace {{c:lefteri:102}}.",
+  "È disponibile ovunque {{c:lefteri:102}}."
+ ],
+ "contro": [
+  "Resiste poco agli agenti chimici {{c:lefteri:102}}.",
+  "Non è stabile nelle dimensioni nelle sezioni sottili {{c:lefteri:102}}."
+ ],
+ "applicazioni": [
+  "Per le sue qualità calde e amichevoli si usa per tutto ciò che sta a contatto con la pelle: spazzolini, manici di utensili e posate, fermagli per capelli, giocattoli, carte da gioco, dadi, impugnature di cacciaviti e montature di occhiali da sole. È molto usato anche negli accessori di moda, come chiusure di borse, fibbie, cinture e gioielli {{c:lefteri:103}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "colata"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "lavorazione a macchina da blocco",
+    "gemello": "lavorazione-cnc"
+   }
+  ],
+  "fonte": "{{c:lefteri:102}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque, ma gran parte della materia prima viene dalla statunitense Eastman Chemicals; le lastre per montature vengono dall’italiana Mazzucchelli 1849, che produce lastre nuvolate e venate {{c:lefteri:103}}.",
+  "**Costo.** Da 2,61 a 3,92 €/kg {{c:lefteri:103}}.",
+  "**Sostenibilità.** Poiché contiene polpa di legno, usa meno petrolio della maggior parte delle plastiche; è riciclabile {{c:lefteri:102-103}}."
+ ],
+ "famiglia": "Polimeri tecnici termoplastici, famiglia dei cellulosici {{c:lefteri:102}}."
+}

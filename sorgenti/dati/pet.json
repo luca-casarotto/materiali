@@ -1,0 +1,278 @@
+{
+ "tipo": "scheda",
+ "slug": "pet",
+ "nome": "Polietilentereftalato",
+ "sigla": "PET",
+ "nomeOriginale": "PET (Polyethylene Terephthalate)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Limpido e tenace, impermeabile all’acqua e all’anidride carbonica: è il materiale delle bottiglie per bibite gassate e una delle plastiche più riciclate {{c:lefteri:146}}.",
+ "inBreve": [
+  "Dai tappeti ai cosmetici, il PET è ovunque. Fa parte della famiglia dei poliesteri, con {{l:pbt|PBT}} e PETG; è limpidissimo e non lascia passare acqua e anidride carbonica, per questo è ideale per le bibite gassate {{c:lefteri:146}}.",
+  "Spesso viene estruso insieme ad altri materiali per migliorarne le prestazioni: nelle bottiglie per la birra, strati che catturano l’ossigeno impediscono che entri o esca. Una colorazione verde ispirata alla clorofilla fa da schermo ai raggi UV e conserva meglio il contenuto, senza nasconderlo come il marrone tradizionale {{c:lefteri:146}}.",
+  "Cristallizza con difficoltà, soprattutto se raffreddato in fretta. Si usa soprattutto per fibre, film e bottiglie, perché le tecnologie che orientano le molecole favoriscono la cristallizzazione e migliorano le proprietà meccaniche {{c:delcurto:294}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il PET è un {{t:poliestere|polimero con il gruppo estere (–CO–O–) nella catena}}, come il PBT {{c:delcurto:294}}. È semicristallino, con Tg intorno a 80 °C e Tm di circa 265 °C {{c:delcurto:294}} {{c:delcurto:297}}.",
+   "Fuori da fibre, film e bottiglie si usa per altri oggetti solo se caricato con minerali o rinforzato con fibre di vetro {{c:delcurto:294}}. Durante la trasformazione può degradarsi per il calore {{c:delcurto:297}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il PET sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e Tm {{c:delcurto:294}}, massima temperatura d’impiego {{c:delcurto:297}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,38",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "2,8",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "55",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace, buona resistenza agli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "146-147"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "245",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "durevole, ottima stabilità dimensionale; non biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "146-147"
+    }
+   },
+   "delcurto": {
+    "v": "può degradarsi per il calore durante la trasformazione",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "limpidissimo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "146-147"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,30",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 147
+    }
+   },
+   "delcurto": {
+    "v": "circa 1,60",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "294,297"
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 80",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 265",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 294
+    }
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 147
+    }
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   },
+   "perIlProgetto": "Il PET colorato di verde fa da schermo ai raggi UV per il contenuto {{c:lefteri:146}}."
+  }
+ ],
+ "pro": [
+  "Costa poco ed è versatile {{c:lefteri:146}}.",
+  "È tenace, durevole e dimensionalmente stabile {{c:lefteri:146-147}}.",
+  "È limpidissimo e non lascia passare acqua e anidride carbonica {{c:lefteri:146}}.",
+  "Resiste agli agenti chimici {{c:lefteri:146-147}} {{c:delcurto:297}}.",
+  "È tra le plastiche più riciclate {{c:lefteri:146}}."
+ ],
+ "contro": [
+  "Può essere associato all’idea di prodotto economico {{c:lefteri:146}}.",
+  "Non è biodegradabile {{c:lefteri:146}}.",
+  "Durante la trasformazione può degradarsi per il calore {{c:delcurto:297}}."
+ ],
+ "applicazioni": [
+  "Oltre agli imballaggi per alimenti, bevande, detersivi e cosmetici, il PET si usa per film decorativi e da esposizione, carte di credito, abbigliamento, perfino pannelli di carrozzeria e palle da bowling {{c:lefteri:147}}. La sedia 111 Navy, nata dalla collaborazione tra Coca-Cola ed Emeco, è fatta con 111 bottiglie di PET riciclate {{c:lefteri:146}}.",
+  "Tra le innovazioni più recenti c’è una bottiglia da mezzo litro che pesa dal 25 al 40% in meno di una convenzionale; film in PET sono venduti con i nomi Mylar® e Melinex® {{c:lefteri:147}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "calandratura in lastre"
+   }
+  ],
+  "fonte": "{{c:lefteri:146}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori in tutto il mondo, sia vergine sia riciclato {{c:lefteri:147}}.",
+  "**Costo.** 1,70 €/kg {{c:lefteri:147}}; circa 1,60 €/kg {{c:delcurto:294}}.",
+  "**Sostenibilità.** È uno dei settori più grandi del riciclo: le bottiglie si rifondono per fare tappeti, fibre e imbottiture per cuscini e abiti; cinque bottiglie da due litri bastano per l’imbottitura di una giacca da sci. Nel simbolo di riciclo porta il numero 1 {{c:lefteri:146}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 146) intitola la scheda «PET (Polyethylene Terephthalate, aka Polythene)»: «polythene» è il nome comune del polietilene, non del PET. Il nome alternativo non è stato riportato."
+ ],
+ "famiglia": "Polimeri semicristallini, famiglia dei poliesteri {{c:delcurto:294}} {{c:delcurto:297}}."
+}

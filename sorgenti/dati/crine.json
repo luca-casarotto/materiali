@@ -1,0 +1,201 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina il crine: la sua colonna è n.d."
+ ],
+ "slug": "crine",
+ "nome": "Crine",
+ "sigla": "",
+ "nomeOriginale": "Horsehair",
+ "sintesi": "Il pelo di cavallo, gommato con il lattice: traspirante, ammortizza urti e vibrazioni, antistatico e compostabile {{c:lefteri:54}} {{c:lefteri:55}}.",
+ "inBreve": [
+  "Il pelo come materia prima non è così strano: è un materiale rinnovabile, e se ne usano tanti tipi, dai pennelli da barba in tasso ai pennelli in crine fino alla lana di pecora. C’è poi l’imbottitura delle poltrone, che da una cucitura aperta mostra il crine bruno e fibroso {{c:lefteri:54}}.",
+  "Sempre più aziende cercano materiali naturali e rapidamente rinnovabili. Il pelo si unisce spesso a polimeri che fanno da riempitivo, riducendo il materiale vergine. Di solito questi materiali fibrosi si prestano poco a forme tridimensionali; il crine gommato delle poltrone, che si vede di solito sotto un materasso o dentro una scarpa, potrebbe però diventare un materiale semi-strutturale, che mostra apertamente la sua natura arruffata e gommosa {{c:lefteri:54}}.",
+  "Il pelo lascia passare l’aria e tiene caldo. Il crine in particolare è molto resistente e, con le fibre lunghe e la loro superficie, allontana l’umidità dal corpo {{c:lefteri:54}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È compostabile; la struttura aperta lo rende traspirante e fonoisolante. Ammortizza urti e vibrazioni, resiste al degrado, è antistatico, assorbe suono e microonde, ha buone proprietà igroscopiche, è antimicrobico e traspirante {{c:lefteri:55}}.",
+   "Si lavora come la {{l:fibra-cocco|fibra di cocco}}: lavaggio, asciugatura, arricciatura con una filatura e fissaggio a vapore, poi agugliatura. Si può trasformare con le tecniche tradizionali delle fibre o mescolare a resine, tra cui il {{l:lattice|lattice}} naturale, per le imbottiture dei mobili {{c:lefteri:54}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Due forme in commercio",
+   "didascalia": "Il primo riquadro elenca le lavorazioni del crine in fogli, il secondo quelle delle fibre sciolte {{c:lefteri:54}} {{c:lefteri:55}}.",
+   "gruppi": [
+    {
+     "titolo": "In fogli e blocchi",
+     "voci": [
+      "fustellatura",
+      "punzonatura",
+      "taglio di componenti"
+     ]
+    },
+    {
+     "titolo": "In fibre sciolte",
+     "voci": [
+      "stampaggio a compressione",
+      "forme tridimensionali"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "molto resistente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 54
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "ammortizza urti e vibrazioni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 55
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "tiene caldo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 54
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste al degrado; poco resistente a UV e agenti chimici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "54-55"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "bruno e fibroso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 54
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo moderato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 55
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Lascia passare l’aria e isola dal rumore {{c:lefteri:54}}.",
+  "Resiste al degrado {{c:lefteri:54}}.",
+  "È molto sostenibile e compostabile {{c:lefteri:54}}."
+ ],
+ "contro": [
+  "Resiste poco ai raggi UV e agli agenti chimici {{c:lefteri:54}}."
+ ],
+ "applicazioni": [
+  "Imbottiture e suole per scarpe; è proposto anche al posto degli imballaggi sintetici e per braccioli, sedie e sedili d’auto. Camper è tra i calzaturifici che lo usano come soletta interna {{c:lefteri:55}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "agugliatura"
+   },
+   {
+    "nome": "fustellatura",
+    "gemello": "fustellatura"
+   },
+   {
+    "nome": "punzonatura",
+    "gemello": "punzonatura-tranciatura"
+   },
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   }
+  ],
+  "fonte": "{{c:lefteri:54}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Per la produzione industriale si possono usare molti tipi di pelo, tra cui quello di tasso. Si stampa in varie forme o si compra in fogli e blocchi semilavorati, da cui si tagliano i componenti {{c:lefteri:55}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: ha un prezzo moderato {{c:lefteri:55}}.",
+  "**Sostenibilità.** È un prodotto rapidamente rinnovabile, che anzi trae vantaggio da raccolte frequenti {{c:lefteri:55}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

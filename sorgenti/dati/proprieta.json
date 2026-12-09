@@ -1,0 +1,583 @@
+{
+ "tipo": "approfondimento",
+ "slug": "proprieta",
+ "titolo": "Le proprietà dei materiali",
+ "descrizione": "Le dodici proprietà con cui si confrontano i materiali: che cosa misurano e che cosa cambiano nel progetto.",
+ "sintesi": "La scelta di un materiale si può ridurre a una dozzina di proprietà, raggruppate in generali, meccaniche, fisico-chimiche e ottiche, e confrontate su dodici materiali rappresentativi {{c:delcurto:25-29}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Il caso della padella",
+   "paragrafi": [
+    "Il capitolo parte da un esercizio di progetto: scegliere il materiale di una padella. Prima si scrivono i requisiti dell'oggetto: reggere la fiamma, portare il calore al cibo in modo rapido e uniforme, sopportare i lavaggi, essere abbastanza rigida, non ammaccarsi né rompersi negli urti, potersi ottenere piegando una lastra, pesare poco, costare il giusto, magari far vedere che cosa succede dentro e funzionare sui piani a induzione {{c:delcurto:26}}.",
+    "Poi si collega ogni requisito a un fenomeno fisico e quindi a una proprietà misurabile: reggere la fiamma diventa *massima temperatura di esercizio*, scaldare bene diventa *conducibilità termica*, e così via {{c:delcurto:26-27}}.",
+    "Con questa lista si scartano i polimeri, che reggono temperature troppo basse, conducono poco il calore e sono poco rigidi; i ceramici e il {{l:borosilicato|vetro borosilicato}}, che conducono poco e possono rompersi in una caduta; e tutti e tre per l'induzione, perché non conducono elettricità e non sono magnetici. Restano i metalli: {{l:alluminio|alluminio}}, {{l:acciaio-inox|acciaio inossidabile}} e {{l:rame|rame}}, o la ghisa per le bistecchiere {{c:delcurto:27-28}}.",
+    "Tra i metalli la scelta dipende dalla priorità: il rame conduce meglio il calore, l'alluminio è il più leggero, l'acciaio inossidabile dura di più e garantisce l'igiene; per l'induzione si aggiunge sul fondo uno strato ferromagnetico, per esempio di acciaio inossidabile ferritico {{c:delcurto:28}}. Il manico invece chiede il contrario del corpo: un materiale che conduca poco il calore, oppure, se è metallico, una forma lunga e sottile, ma non tanto da piegarsi sotto il peso {{c:delcurto:28-29}}."
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Dai requisiti alle proprietà",
+   "intro": [
+    "Ogni riga collega un'esigenza del progetto alla proprietà che la misura e alla sua unità di misura. Le proprietà sono dodici e si raggruppano in quattro famiglie: generali (densità, costo), meccaniche (rigidità, resistenza, tenacità, duttilità), chimico-fisiche (durabilità, conducibilità termica ed elettrica, magnetismo, massima temperatura di esercizio) e ottiche (trasparenza) {{c:delcurto:29}}."
+   ],
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 27,
+    "tabella": "Rielaborata dalla Tab. 3.1"
+   },
+   "colonne": [
+    "Requisito",
+    "Proprietà",
+    "Unità di misura"
+   ],
+   "righe": [
+    [
+     "Lavorazione per deformazione plastica",
+     "Deformazione a rottura εr",
+     "%"
+    ],
+    [
+     "Rigidezza",
+     "Modulo elastico E",
+     "GPa"
+    ],
+    [
+     "Resistenza",
+     "Sforzo di snervamento σsn",
+     "MPa"
+    ],
+    [
+     "Tenacità",
+     "Fattore di intensificazione degli sforzi KIC",
+     "MPa·√m"
+    ],
+    [
+     "Trasferimento del calore",
+     "Conducibilità termica λ",
+     "W/(m·K)"
+    ],
+    [
+     "Trasparenza",
+     "Trasmittanza",
+     "%"
+    ],
+    [
+     "Magnetismo",
+     "Induzione magnetica",
+     "tesla"
+    ],
+    [
+     "Conduzione di elettricità",
+     "Resistività",
+     "μΩ·cm"
+    ],
+    [
+     "Resistenza alla fiamma",
+     "Temperatura massima di esercizio Tmax",
+     "°C"
+    ],
+    [
+     "Resistenza al lavaggio",
+     "Durabilità",
+     "–"
+    ],
+    [
+     "Leggerezza",
+     "Densità ρ",
+     "kg/dm³"
+    ],
+    [
+     "Economicità",
+     "Costo unitario",
+     "€/kg"
+    ]
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Proprietà generali: densità e costo",
+   "voci": [
+    {
+     "nome": "Densità",
+     "paragrafi": [
+      "È la massa per unità di volume. Si esprime in Mg/m³, che equivale a g/cm³ e a kg/dm³; lo stesso numero dice anche quante volte il materiale pesa più di un pari volume d'acqua {{c:delcurto:29-30}}.",
+      "Dipende dagli atomi che formano il materiale e da come sono impacchettati: i metalli sono in genere densi, i polimeri leggeri (intorno a 1 kg/dm³), i ceramici molto variabili {{c:delcurto:30-31}}."
+     ],
+     "progetto": "La densità decide il peso dell'oggetto a parità di forma: per la padella leggera l'alluminio batte acciaio inossidabile e rame {{c:delcurto:28}}."
+    },
+    {
+     "nome": "Costo",
+     "paragrafi": [
+      "A rigore non è una proprietà, ma pesa sempre sulla scelta. Va da meno di 0,10 €/kg per il calcestruzzo a oltre 10000 €/kg per l'oro; in generale i materiali prodotti in quantità maggiori costano meno {{c:delcurto:31}}.",
+      "Per un oggetto conta il prezzo **per unità di volume**, cioè il prezzo al kg moltiplicato per la densità. Così i polimeri più economici costano al kg il doppio dell'acciaio, ma al dm³ un quarto; l'alluminio al kg costa tre volte l'acciaio, ma al dm³ lo stesso {{c:delcurto:32}}."
+     ],
+     "progetto": "Calcola il volume reale di materiale del pezzo prima di confrontare i prezzi al kg {{c:delcurto:32}}."
+    }
+   ]
+  },
+  {
+   "tipo": "schema",
+   "id": "curvaSforzo",
+   "titolo": "La prova di trazione e la curva sforzo-deformazione",
+   "intro": [
+    "Le proprietà meccaniche si leggono da una prova semplice: un provino a forma di barra viene tirato con una forza crescente. Lo {{t:sforzo|forza divisa per la sezione iniziale del provino, σ = F/A₀, misurata in MPa}} e la {{t:deformazione|allungamento diviso per la lunghezza iniziale, ε = ΔL/L₀, un numero puro spesso espresso in %}} descrivono la prova indipendentemente dalle dimensioni del provino {{c:delcurto:33}}.",
+    "Un materiale **elastico** torna sempre alla forma iniziale: sforzo e deformazione crescono in proporzione fino alla rottura (legge di Hooke, σ = E·ε). Un materiale **elasto-plastico** si comporta così solo fino allo {{t:sforzo di snervamento|sforzo oltre il quale resta una deformazione permanente}}; oltre, la deformazione resta anche togliendo il carico {{c:delcurto:34-35}}."
+   ],
+   "didascalia": "Schema originale e qualitativo delle due curve tipiche descritte nel testo; gli assi non riportano valori {{c:delcurto:34-36}}. Usa i pulsanti per passare da un comportamento all'altro.",
+   "dopo": [
+    "Dalla curva si ricavano quattro grandezze: modulo elastico E (in GPa), sforzo di snervamento σsn e sforzo di rottura σR (in MPa), deformazione percentuale a rottura εR {{c:delcurto:36}}. Ceramici e vetri si comportano in modo elastico, così come gli elastomeri, che però si deformano moltissimo; quasi tutti i metalli (tranne ghise e bronzi) e molti polimeri sono elasto-plastici {{c:delcurto:35}}.",
+    "Per il progetto, nei materiali elasto-plastici conta più lo snervamento della rottura: una sedia caricata oltre lo snervamento non si spezza, ma resta piegata e va buttata {{c:delcurto:36}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le quattro proprietà meccaniche",
+   "voci": [
+    {
+     "nome": "Rigidità",
+     "paragrafi": [
+      "Misura quanto il materiale si deforma in campo elastico ed è data dal modulo elastico E, la pendenza del tratto iniziale della curva. Il contrario di rigido è *cedevole* {{c:delcurto:36-37}}.",
+      "A parità di forma un polimero si deforma circa 100 volte più di un acciaio, il legno circa 10 volte {{c:delcurto:37}}."
+     ],
+     "progetto": "Si chiama *rigidità* quella del materiale e *rigidezza* quella della struttura, che dipende anche dalla forma {{c:delcurto:37}}."
+    },
+    {
+     "nome": "Resistenza",
+     "paragrafi": [
+      "È la capacità di sopportare carichi senza rompersi né deformarsi in modo permanente. Per i materiali elasto-plastici si usa lo sforzo di snervamento, per quelli solo elastici, che si rompono in modo fragile, lo sforzo di rottura {{c:delcurto:37}}.",
+      "I metalli hanno resistenze di un ordine di grandezza superiori ai polimeri, che sono paragonabili al legno {{c:delcurto:38}}."
+     ],
+     "progetto": "Un materiale poco resistente non è *tenero*: è il nome comune, ma improprio {{c:delcurto:38}}."
+    },
+    {
+     "nome": "Duttilità",
+     "paragrafi": [
+      "È la capacità di subire grandi deformazioni plastiche senza rompersi e si misura con l'allungamento percentuale a rottura. Il contrario è *indeformabile* {{c:delcurto:38}}.",
+      "I polimeri sono in genere molto duttili, più degli acciai; ceramici, vetri e compositi lo sono pochissimo {{c:delcurto:38}}."
+     ],
+     "progetto": "Serve soprattutto in lavorazione: solo un materiale duttile si può trasformare in lamiere, barre, pezzi forgiati o imbutiti; ghisa, bronzo e ceramici si ottengono invece direttamente nella forma finale, per colata o per {{t:sinterizzazione|processo di lavorazione dei ceramici: i processi sono spiegati nel sito gemello «Processi per il design»}} {{c:delcurto:38}}."
+    },
+    {
+     "nome": "Tenacità",
+     "paragrafi": [
+      "È la capacità di assorbire l'energia di un urto senza rompersi di colpo. Un materiale tenace si deforma e si ammacca, come la lamiera o il paraurti di un'auto; uno fragile si spezza all'improvviso, come il fanale {{c:delcurto:39}}.",
+      "In modo semplice la si stima con l'area sotto la curva sforzo-deformazione; in modo più rigoroso con il fattore KIC (in MPa·√m), che dice quanto il materiale tollera cricche e difetti {{c:delcurto:40-41}}."
+     ],
+     "progetto": "Metalli in genere più tenaci dei polimeri; ceramici e vetro molto fragili {{c:delcurto:41}}."
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Il caso dei nastri adesivi",
+   "paragrafi": [
+    "Si tirano fino a rottura un nastro da imballaggio e un nastro isolante della stessa sezione. Il nastro da imballaggio regge uno sforzo maggiore e si allunga meno. Poi si ripete la prova dopo un piccolo intaglio al centro: il nastro isolante si comporta quasi come prima, mentre quello da imballaggio si strappa di colpo con uno sforzo molto basso {{c:delcurto:42}}.",
+    "La lezione: resistenza, duttilità e tenacità non vanno di pari passo. Un materiale molto resistente può diventare fragilissimo in presenza di un piccolo difetto, ed è proprio l'intaglio che usiamo per strappare il nastro da imballaggio {{c:delcurto:43}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Proprietà fisiche, chimiche e ottiche",
+   "voci": [
+    {
+     "nome": "Conducibilità termica",
+     "paragrafi": [
+      "Regola il passaggio di calore e si misura in W/(m·K). Si descrive su quattro livelli: buon conduttore, scarso conduttore, scarso isolante, buon isolante. I metalli conducono, i polimeri isolano, i ceramici variano molto {{c:delcurto:44-45}}."
+     ],
+     "progetto": "Per isolare la porta di un frigorifero si può aumentare lo spessore oppure scegliere un materiale meno conduttivo, che a parità di effetto permette una porta più sottile {{c:delcurto:44}}."
+    },
+    {
+     "nome": "Conducibilità elettrica",
+     "paragrafi": [
+      "Indica quanto il materiale conduce la corrente; di solito si dà la resistività, in μΩ·cm, che scende quando la conducibilità sale. I metalli conducono, polimeri e ceramici isolano {{c:delcurto:45}}."
+     ]
+    },
+    {
+     "nome": "Magnetismo",
+     "paragrafi": [
+      "I materiali si dividono in non magnetici, ferromagnetici (attratti da una calamita) e magneti permanenti. Sono {{t:ferromagnetici|attratti da una calamita}} solo ferro, nichel, cobalto e alcune ferriti; tra gli acciai inossidabili lo sono i tipi detti ferritici e martensitici, mentre i più diffusi, gli austenitici, non lo sono {{c:delcurto:45}}."
+     ],
+     "progetto": "È il motivo per cui una padella per induzione ha bisogno di un fondo ferromagnetico {{c:delcurto:28}}."
+    },
+    {
+     "nome": "Massima temperatura di servizio",
+     "paragrafi": [
+      "È la temperatura più alta a cui il materiale si può usare con funzione strutturale: molto alta per metalli e ceramici, legata a Tg o Tm per i polimeri, a volte solo poche decine di gradi sopra l'ambiente {{c:delcurto:46}}."
+     ]
+    },
+    {
+     "nome": "Durabilità",
+     "paragrafi": [
+      "È la resistenza all'ambiente d'uso: acque naturali, acqua di mare, atmosfera, sole, detergenti e solventi. Non esiste una scala unica, perché dipende dall'ambiente. Metalli e polimeri possono avere problemi, i ceramici no {{c:delcurto:46-47}}."
+     ],
+     "progetto": "Gli acciai non inossidabili vanno protetti (verniciatura, zincatura e altri trattamenti); per i polimeri sole e solventi sono i punti critici, spesso corretti con additivi {{c:delcurto:47}}."
+    },
+    {
+     "nome": "Trasparenza",
+     "paragrafi": [
+      "Si usano quattro categorie: qualità ottica (adatta alle lenti), trasparente, traslucido (passa luce diffusa ma non si distinguono le immagini), opaco. I materiali cristallini sono opachi, gli amorfi possono essere trasparenti: lo sono i vetri e i polimeri amorfi omogenei come il policarbonato, mentre i semicristallini come il polietilene sono opachi o traslucidi {{c:delcurto:47-48}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "dodici",
+   "titolo": "Dodici materiali a confronto",
+   "intro": [
+    "Dodici materiali, scelti come rappresentativi delle diverse famiglie, messi a confronto sulle stesse proprietà. Scegli una proprietà numerica per vedere le barre; i valori sono riportati senza conversioni {{c:delcurto:30}}."
+   ],
+   "didascalia": "Grafico generato dai valori della tabella qui sotto {{c:delcurto:30}} {{c:delcurto:32}} {{c:delcurto:36}} {{c:delcurto:46}}. Per modulo, costo e tenacità la scala è logaritmica perché i valori coprono più ordini di grandezza.",
+   "note": [
+    "Nella colonna della resistenza i valori con l'asterisco sono a compressione; per gli altri materiali la tabella riporta σsn o σR {{c:delcurto:36}}. La duttilità del calcestruzzo è 0 e per questo non ha barra.",
+    "Per la conducibilità compare anche il livello «ottimo conduttore», che non rientra nei quattro livelli descritti sopra {{c:delcurto:44}}: è riportato così com'è."
+   ]
+  }
+ ],
+ "tabelle": {
+  "dodici": {
+   "materiali": [
+    "Acciaio",
+    "Acciaio inossidabile",
+    "Alluminio",
+    "Rame",
+    "Polietilene",
+    "Policarbonato",
+    "Calcestruzzo",
+    "Vetro",
+    "Composito fibre di vetro",
+    "Composito fibre carbonio",
+    "Legno massello",
+    "Gomma naturale"
+   ],
+   "proprieta": [
+    {
+     "id": "densita",
+     "nome": "Densità",
+     "unita": "kg/dm³ o g/cm³",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 30,
+      "tabella": "Tab. 3.2"
+     },
+     "valori": [
+      "7,9",
+      "7,9",
+      "2,7",
+      "8,9",
+      "0,9",
+      "1,2",
+      "2,5",
+      "2,3",
+      "1,8",
+      "1,6",
+      "0,7",
+      "0,9"
+     ]
+    },
+    {
+     "id": "costo-massa",
+     "nome": "Costo per unità di massa",
+     "unita": "€/kg",
+     "log": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 32,
+      "tabella": "Tab. 3.3"
+     },
+     "valori": [
+      "0,50",
+      "5,70",
+      "1,50",
+      "2,50",
+      "1,10",
+      "4,20",
+      "0,05",
+      "1",
+      "12",
+      "60",
+      "0,90",
+      "0,90"
+     ]
+    },
+    {
+     "id": "costo-volume",
+     "nome": "Costo per unità di volume",
+     "unita": "€/dm³",
+     "log": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 32,
+      "tabella": "Tab. 3.3"
+     },
+     "valori": [
+      "4",
+      "45",
+      "4",
+      "22",
+      "1",
+      "5",
+      "0,12",
+      "2,30",
+      "22",
+      "96",
+      "0,60",
+      "0,80"
+     ]
+    },
+    {
+     "id": "modulo",
+     "nome": "Rigidità E",
+     "unita": "GPa",
+     "log": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36,
+      "tabella": "Tab. 3.4"
+     },
+     "valori": [
+      "200",
+      "200",
+      "74",
+      "125",
+      "0,8",
+      "2,2",
+      "20",
+      "70",
+      "22",
+      "110",
+      "15",
+      "0,002"
+     ]
+    },
+    {
+     "id": "resistenza",
+     "nome": "Resistenza σsn o σR",
+     "unita": "MPa",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36,
+      "tabella": "Tab. 3.4"
+     },
+     "valori": [
+      "300",
+      "550",
+      "260",
+      "50",
+      "30",
+      "65",
+      "2*",
+      "30*",
+      "150",
+      "800",
+      "50",
+      "25"
+     ]
+    },
+    {
+     "id": "duttilita",
+     "nome": "Duttilità ε",
+     "unita": "%",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36,
+      "tabella": "Tab. 3.4"
+     },
+     "valori": [
+      "30",
+      "35",
+      "22",
+      "40",
+      "600",
+      "110",
+      "0",
+      "0,05",
+      "0,9",
+      "0,3",
+      "2",
+      "700"
+     ]
+    },
+    {
+     "id": "tenacita",
+     "nome": "Tenacità KIC",
+     "unita": "MPa·√m",
+     "log": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 36,
+      "tabella": "Tab. 3.4"
+     },
+     "valori": [
+      "60",
+      "105",
+      "28",
+      "60",
+      "1,6",
+      "3,5",
+      "0,4",
+      "0,6",
+      "15",
+      "10",
+      "7",
+      "0,2"
+     ]
+    },
+    {
+     "id": "tmax",
+     "nome": "Massima temperatura di servizio",
+     "unita": "°C",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 46,
+      "tabella": "Tab. 3.6"
+     },
+     "valori": [
+      "300",
+      "900",
+      "200",
+      "200",
+      "115",
+      "120",
+      "490",
+      "300",
+      "180",
+      "180",
+      "120",
+      "85"
+     ]
+    },
+    {
+     "id": "cond-termica",
+     "nome": "Conducibilità termica",
+     "unita": "scala qualitativa",
+     "categoriale": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 44,
+      "tabella": "Tab. 3.5"
+     },
+     "valori": [
+      "Buon conduttore",
+      "Buon conduttore",
+      "Ottimo conduttore",
+      "Buon conduttore",
+      "Buon isolante",
+      "Buon isolante",
+      "Scarso isolante",
+      "Scarso isolante",
+      "Scarso isolante",
+      "Scarso isolante",
+      "Buon isolante",
+      "Buon isolante"
+     ]
+    },
+    {
+     "id": "cond-elettrica",
+     "nome": "Conducibilità elettrica",
+     "unita": "scala qualitativa",
+     "categoriale": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 44,
+      "tabella": "Tab. 3.5"
+     },
+     "valori": [
+      "Buon conduttore",
+      "Buon conduttore",
+      "Ottimo conduttore",
+      "Ottimo conduttore",
+      "Buon isolante",
+      "Buon isolante",
+      "Scarso isolante",
+      "Buon isolante",
+      "Buon isolante",
+      "Scarso isolante",
+      "Scarso isolante",
+      "Buon isolante"
+     ]
+    },
+    {
+     "id": "magnetismo",
+     "nome": "Magnetismo",
+     "unita": "",
+     "categoriale": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 44,
+      "tabella": "Tab. 3.5"
+     },
+     "valori": [
+      "Magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico",
+      "Non magnetico"
+     ]
+    },
+    {
+     "id": "durabilita",
+     "nome": "Durabilità",
+     "unita": "",
+     "categoriale": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 46,
+      "tabella": "Tab. 3.6"
+     },
+     "valori": [
+      "Scarsa",
+      "Ottima",
+      "Buona",
+      "Buona",
+      "Buona",
+      "Buona",
+      "Buona",
+      "Ottima",
+      "Buona",
+      "Buona",
+      "Buona",
+      "Buona"
+     ]
+    },
+    {
+     "id": "ottiche",
+     "nome": "Proprietà ottiche",
+     "unita": "",
+     "categoriale": true,
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 46,
+      "tabella": "Tab. 3.6"
+     },
+     "valori": [
+      "Opaco",
+      "Opaco",
+      "Opaco",
+      "Opaco",
+      "Traslucido",
+      "Qualità ottica",
+      "Opaco",
+      "Qualità ottica",
+      "Traslucido",
+      "Opaco",
+      "Opaco",
+      "Traslucido"
+     ]
+    }
+   ]
+  }
+ },
+ "dubbi": [
+  "Del Curto p. 44: nel testo la lettera A indica il materiale a bassa conducibilità e B quello ad alta; nella Fig. 3.19 è il contrario. Nel sito non uso le lettere.",
+  "Del Curto Tab. 3.5 (p. 44): compare il livello «Ottimo conduttore», non previsto dalla scala a quattro livelli del testo. Riportato com'è, con nota.",
+  "Del Curto Tab. 3.5: l'acciaio inossidabile è indicato come non magnetico, mentre il testo di p. 45 precisa che lo sono solo gli austenitici. Riportato com'è."
+ ]
+}

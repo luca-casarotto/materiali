@@ -1,0 +1,330 @@
+{
+ "tipo": "scheda",
+ "slug": "neodimio",
+ "nome": "Neodimio",
+ "sigla": "Nd",
+ "nomeOriginale": "Neodymium (Nd)",
+ "sintesi": "Una terra rara che conta per ciò che fa, non per come appare: con il neodimio si fanno i magneti più potenti, essenziali per motori elettrici, turbine eoliche e telefoni {{c:lefteri:184}}.",
+ "inBreve": [
+  "È un metallo tenero e argenteo che si opacizza facilmente, ma conta quello che fa, non come appare; per alcuni vale più dell’{{l:oro|oro}} {{c:lefteri:184}}.",
+  "Fino a poco tempo fa era solo una delle 16 {{t:terre rare|gruppo di 16 elementi della tavola periodica, tra cui neodimio e cerio, sempre più usati nelle tecnologie per l’energia e nell’elettronica}}. Oggi la domanda di questi elementi cresce in fretta, tanto che nel 2011, secondo il British Geological Survey, erano il quinto gruppo di elementi più a rischio {{c:lefteri:184}}.",
+  "La crescita viene da una serie di dispositivi legati soprattutto alle energie rinnovabili, dove servono motori molto efficienti, e da nuove tecnologie come gli smartphone {{c:lefteri:184}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Il campo d’uso principale sono i magneti: neodimio e cerio, le terre rare più diffuse, coprono il 30% dei magneti usati. Il neodimio si lega per ottenere i supermagneti detti «magneti alle terre rare», i più potenti del mondo; molte ricerche cercano alternative sintetiche {{c:lefteri:184}}.",
+   "Dà un magnetismo fortissimo con poco peso, ma ad alta temperatura perde il magnetismo {{c:lefteri:185}}.",
+   "Nel vetro riduce i riflessi e ne cambia il colore: il vetro al neodimio, detto anche vetro alessandrite, appare lilla alla luce del sole o a quella artificiale gialla, azzurro sotto luce fluorescente e bianca {{c:lefteri:184}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costa il neodimio rispetto agli altri metalli non ferrosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei metalli non ferrosi meno costosi, esclusi oro, argento e platino {{c:lefteri:167-193}}. Dove la fonte dà un intervallo la barra arriva al valore più alto; i prezzi di peltro e nichel sono da verificare. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Neodimio",
+     "valore": {
+      "v": "51",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 185
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Fibra di carbonio",
+     "valore": {
+      "v": "22,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 191
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "22",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 187
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "13,80",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "4,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 169
+      }
+     }
+    },
+    {
+     "nome": "Grafite",
+     "valore": {
+      "v": "0,32–2,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 193
+      }
+     }
+    },
+    {
+     "nome": "Leghe di magnesio",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Ottone e bronzo",
+     "valore": {
+      "v": "2,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 167
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "1,15",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 189
+      }
+     }
+    },
+    {
+     "nome": "Cromo",
+     "valore": {
+      "v": "0,36",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 171
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "tenero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 184
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "ad alta temperatura perde il magnetismo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 185
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "si opacizza facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 184
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "argenteo; nel vetro riduce i riflessi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "184-185"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "51",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 185
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Serve alle fonti di energia rinnovabile {{c:lefteri:184}}.",
+  "Riduce i riflessi nel vetro {{c:lefteri:184}}.",
+  "Ha un campo di applicazioni in crescita {{c:lefteri:184}}."
+ ],
+ "contro": [
+  "La disponibilità è limitata {{c:lefteri:184}}.",
+  "L’estrazione ha un forte impatto ambientale {{c:lefteri:184}}."
+ ],
+ "applicazioni": [
+  "Ogni Toyota Prius ne usa circa 1 kg nel motore elettrico; in forma di magneti si usa nelle turbine eoliche, e nei telefoni per la vibrazione e per gli auricolari. Nei vetri delle auto riduce i riflessi, nel vetro delle lampadine a basso consumo e degli schermi TV ne migliora i colori {{c:lefteri:184}}.",
+  "Dagli smartphone alle macchine a raggi X, molti dispositivi dipendono dalle proprietà dei suoi magneti {{c:lefteri:184}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "magneti sinterizzati o legati"
+   }
+  ],
+  "fonte": "{{c:lefteri:184}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È diventato un materiale strategico: la Cina ha il monopolio della produzione mondiale, il 97%, in gran parte da una sola miniera nella Mongolia Interna. Le restrizioni cinesi all’esportazione creano tensioni politiche con il resto del mondo industriale e spingono a sviluppare un neodimio artificiale {{c:lefteri:185}}.",
+  "**Costo.** 66,58 €/kg {{c:lefteri:185}}.",
+  "**Sostenibilità.** Lo sfruttamento eccessivo rende scarse queste terre rare; secondo alcune segnalazioni, l’estrazione del neodimio può provocare perdite di scorie radioattive {{c:lefteri:185}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Terre rare {{c:lefteri:184}}."
+}

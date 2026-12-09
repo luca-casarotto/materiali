@@ -1,0 +1,287 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri elenca tra le caratteristiche una «excellent chemical stiffness» (p. 124), probabilmente una fusione di due voci: non è riportata.",
+  "La Tab. 15.3 del Del Curto (p. 321) dà 100–180 °C come massima temperatura di utilizzo dell’intero gruppo «PA, PP, PBT, PET, PC, POM», più bassa dei valori della Tab. 13.6 per alcuni di essi: in tabella si usano i valori del singolo polimero."
+ ],
+ "slug": "pom",
+ "nome": "Poliossimetilene",
+ "sigla": "POM",
+ "nomeOriginale": "POM (Polyoxymethylene)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "L’acetalica: resistente, tenace ed elastica, autolubrificante e stabile nelle dimensioni; è l’alternativa al nylon nelle parti in movimento e nelle clip che scattano {{c:lefteri:124}} {{c:delcurto:292}}.",
+ "inBreve": [
+  "Il poliossimetilene ha un nome più semplice: acetalica. E a differenza di altre plastiche con il nome che finisce in “ene”, come {{l:ps|polistirene}}, {{l:pe|polietilene}} e {{l:pp|polipropilene}}, le acetaliche sono polimeri tecnici, con resistenza e tenacità superiori, tanto da essere considerate un’alternativa al nylon, che a sua volta sostituisce spesso i metalli {{c:lefteri:124}}.",
+  "Proprio per resistenza e tenacità uno degli usi quotidiani più comuni sono le clip che scattano su borse e spallacci degli zaini. Questa elasticità permette di sostituire in parte il metallo in usi impegnativi e lo rende adatto ai plettri per chitarra. Per capirne la sensazione si può pensare alle piccole torce tascabili di plastica opaca, dalla superficie un po’ oleosa {{c:lefteri:124}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È un polimero semicristallino, noto anche come resina acetalica, con Tg di circa −70 °C e fusione a circa 175 °C. Resiste bene ai solventi organici ma è sensibile ad alcuni solventi inorganici e si degrada ai raggi ultravioletti. Come le poliammidi ha basso attrito e buona resistenza a usura e abrasione, ma assorbe poca acqua, lo 0,2% in aria al 50% di umidità, e quindi è più stabile nelle dimensioni {{c:delcurto:292}}.",
+   "L’alta cristallinità gli dà un modulo elevato a temperatura ambiente, insieme a resistenza e tenacità elevate {{c:delcurto:293}}. Si lavora con le normali tecniche dei termoplastici {{c:lefteri:124}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il POM sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg e fusione {{c:delcurto:292}}, massima temperatura d’impiego {{c:delcurto:297}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "1,42",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 292
+    }
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "rigidità eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 124
+    }
+   },
+   "delcurto": {
+    "v": "3,2",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente resistenza a flessione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 124
+    }
+   },
+   "delcurto": {
+    "v": "72",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "si flette e torna in forma ripetutamente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 125
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 124
+    }
+   },
+   "delcurto": {
+    "v": "elevata",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 293
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "155",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 297
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "autolubrificante",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 124
+    }
+   },
+   "delcurto": {
+    "v": "buona resistenza a usura e abrasione; assorbe solo lo 0,2% d’acqua",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 292
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "solo opaco; superficie cerosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 124
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,35",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 125
+    }
+   },
+   "delcurto": {
+    "v": "circa 2,50",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "292,297"
+    }
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa −70",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 292
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "circa 175",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 292
+    }
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buona ai solventi organici; sensibile ad alcuni inorganici",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "292,297"
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "scarsa: serve un additivo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "124-125"
+    }
+   },
+   "delcurto": {
+    "v": "scarsa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": "292,297"
+    }
+   },
+   "perIlProgetto": "Per pezzi esposti alla luce del giorno va previsto un additivo anti UV {{c:lefteri:125}}."
+  }
+ ],
+ "pro": [
+  "Ha basso attrito {{c:lefteri:124}} {{c:delcurto:292}}.",
+  "È resistente ed elastico {{c:lefteri:124}}.",
+  "È più stabile nelle dimensioni delle poliammidi {{c:delcurto:292}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:124}}."
+ ],
+ "contro": [
+  "Esiste solo in gradi opachi {{c:lefteri:124}}.",
+  "Se il prodotto sta alla luce serve un additivo contro i raggi UV {{c:lefteri:124}} {{c:delcurto:292}}.",
+  "Durante la trasformazione può degradarsi per il calore {{c:delcurto:297}}."
+ ],
+ "applicazioni": [
+  "Il basso attrito lo rende adatto alle parti in movimento: cuscinetti, ruote e altri componenti meccanici. Si sceglie spesso perché si flette e torna in forma più e più volte, e per questo sostituisce i metalli in molti usi {{c:lefteri:125}}. L’immagine della fonte mostra plettri per chitarra {{c:lefteri:124}}.",
+  "I settori principali sono l’auto, gli elettrodomestici e la meccanica in generale, che sfruttano le ottime caratteristiche meccaniche e il basso attrito {{c:delcurto:293}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "tecniche standard dei termoplastici"
+   }
+  ],
+  "fonte": "{{c:lefteri:124}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; tra i nomi commerciali, Ultraform®, Delrin®, Celcon® e Hostaform® {{c:lefteri:125}}.",
+  "**Costo.** 3,07 €/kg {{c:lefteri:125}}; circa 2,50 €/kg {{c:delcurto:292}}.",
+  "**Sostenibilità.** È un termoplastico e si può riciclare, ma oggi non si ricicla in grandi quantità {{c:lefteri:124}}."
+ ],
+ "famiglia": "Polimeri semicristallini, noti anche come resine acetaliche {{c:delcurto:292}}."
+}

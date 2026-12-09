@@ -1,0 +1,229 @@
+{
+ "tipo": "scheda",
+ "slug": "argento",
+ "nome": "Argento",
+ "sigla": "Ag",
+ "nomeOriginale": "Silver (Ag)",
+ "sintesi": "Il miglior conduttore di elettricità, molto riflettente e sensibile alla luce; puro è troppo tenero, e per gioielli e posate si lega con il rame {{c:lefteri:162}}.",
+ "inBreve": [
+  "Puro è molto tenero e si usa solo per le placcature. Per renderlo più duraturo in gioielli e posate lo si lega con il {{l:rame|rame}}: l’argento sterling contiene il 92,5% di argento e il 7,5% di rame, che lo indurisce {{c:lefteri:162}}.",
+  "Viene spontaneo pensarlo come un materiale da gioielleria, ma ha proprietà eccezionali sfruttate in industrie meno note. È il conduttore di elettricità più efficiente e riflette molto la luce: per questo si accoppia al vetro negli specchi, nei vetri che riflettono luce e calore e nelle lenti fotocromatiche {{c:lefteri:162}}.",
+  "Resiste molto bene alla corrosione, ma va curato per conservare l’aspetto lucente: all’aria lui e le sue leghe anneriscono e si opacizzano {{c:delcurto:163}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Reagisce con le sostanze chimiche e si annerisce: un tempo le posate d’argento servivano a scoprire il veleno nel cibo, perché diventavano nere a contatto con l’arsenico {{c:lefteri:162}}.",
+   "Alla luce forma immagini latenti che si possono sviluppare in seguito: per questo è stato a lungo il materiale della fotografia tradizionale. Con il declino della pellicola, uno dei campi in crescita sono le applicazioni antimicrobiche, come il controllo degli odori nei capi da indossare {{c:lefteri:162}}.",
+   "Le sue leghe sono molte: con il rame l’argento sterling, l’argento Britannia e lo shibuichi; con l’{{l:oro|oro}} l’elettro; con il mercurio l’amalgama; con rame e germanio l’Argentium; con il {{l:platino|platino}} lo sterling al platino; con rame e oro il goloid; il biglione è invece rame o bronzo, a volte con argento {{c:lefteri:163}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto costano i metalli preziosi",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg dei tre metalli preziosi {{c:lefteri:161-165}}. La scala è logaritmica: l’argento costa circa cinquanta volte meno dell’oro.",
+   "voci": [
+    {
+     "nome": "Oro",
+     "valore": {
+      "v": "33245",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 161
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "30047",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     }
+    },
+    {
+     "nome": "Argento",
+     "valore": {
+      "v": "620",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 163
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "molto malleabile e duttile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 163
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "puro è molto tenero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 162
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "eccezionale; ha anche la più alta conducibilità elettrica tra i metalli",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 163
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste alla corrosione, ma si annerisce facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 163
+    }
+   },
+   "delcurto": {
+    "v": "eccellente resistenza alla corrosione, ma all’aria annerisce e si opacizza",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 163
+    }
+   },
+   "perIlProgetto": "Per conservarne l’aspetto lucente serve manutenzione {{c:delcurto:163}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "riflette molto la luce; è sensibile alla luce",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 162
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "620",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 163
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Conduce in modo eccellente l’elettricità e il calore {{c:lefteri:162}}.",
+  "È sensibile alla luce {{c:lefteri:162}}.",
+  "È malleabile e duttile {{c:lefteri:162}}.",
+  "È molto decorativo {{c:lefteri:162}}.",
+  "È antibatterico {{c:lefteri:162}}.",
+  "È riciclabile {{c:lefteri:162}}."
+ ],
+ "contro": [
+  "Si scolorisce {{c:lefteri:162}}.",
+  "Si annerisce facilmente {{c:lefteri:162}} {{c:delcurto:163}}."
+ ],
+ "applicazioni": [
+  "Si usa soprattutto in gioielleria, nell’industria e in fotografia. Con la conducibilità più alta tra i metalli serve all’elettronica per le saldature; è molto usato per le placcature e scherma bene i campi elettromagnetici {{c:lefteri:163}}.",
+  "Accoppiato al vetro fa specchi, vetri che riflettono luce e calore e lenti fotocromatiche; nei tessuti controlla gli odori e aiuta a regolare il calore del corpo {{c:lefteri:162}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione a freddo"
+   },
+   {
+    "nome": "ricottura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "fusione a cera persa",
+    "gemello": "microfusione"
+   }
+  ],
+  "fonte": "{{c:lefteri:162}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Messico e Cina sono tra i maggiori produttori e insieme danno circa un terzo della produzione mondiale. Le riserve sono stimate intorno alle 530.000 tonnellate {{c:lefteri:163}}.",
+  "**Costo.** 809 €/kg {{c:lefteri:163}}.",
+  "**Sostenibilità.** Non è noto come dannoso per il corpo, e la capacità di frenare la crescita dei batteri è un vantaggio. È il principale ingrediente attivo delle celle fotovoltaiche, e nei rivestimenti dei vetri riduce la luce ultravioletta che passa {{c:lefteri:162}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli preziosi, detti anche nobili {{c:delcurto:163}}."
+}

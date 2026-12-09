@@ -1,0 +1,286 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "La massima temperatura d’impiego della gomma SBS (80 °C) non è scritta come numero: è ricavata con la regola Tmax = Tg del PS − 20 °C (p. 302), come per l’ABS.",
+  "La conducibilità termica di 0,18 W/mK citata dal Lefteri (p. 136) è un esempio di linguaggio tecnico astratto, non un valore dei TPE: non è riportata."
+ ],
+ "slug": "tpe",
+ "nome": "Elastomeri termoplastici",
+ "sigla": "TPE",
+ "nomeOriginale": "TPE (Thermoplastic Elastomers)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Gomme che si stampano come le plastiche: morbide, con un’ottima presa, ammortizzanti e riciclabili; il segreto è una reticolazione fisica che regge finché la fase rigida resta vetrosa {{c:lefteri:136}} {{c:delcurto:302}}.",
+ "inBreve": [
+  "Quanti designer sanno che sensazione dà una superficie di durezza Shore 55A? Un grande ostacolo nel capire le differenze tra le plastiche è il linguaggio astratto: i nomi li danno i chimici per classificare una struttura molecolare, non per descrivere funzioni o usi. “Elastomeri termoplastici”, o TPE, non dice che si tratta di un materiale molto versatile e ricco di possibilità {{c:lefteri:136}}.",
+  "I TPE sono piacevoli al tatto, con un’ottima presa gommosa; resistono alla temperatura, e quindi vanno bene per gli utensili da cucina; ammortizzano gli urti, e danno robustezza ai prodotti {{c:lefteri:136}}.",
+  "Entrano anche nel discorso sui materiali come fonte di nuove esperienze. Il design industriale vuole dare ai prodotti esperienze che creino nuovi rapporti con chi li usa: la linea OXO fa dei TPE il protagonista dei suoi prodotti, costruiti sulla buona presa. Esperienze di questo tipo rafforzano un marchio stimolando i sensi o raccontando storie {{c:lefteri:136}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Un esempio è la gomma termoplastica SBS, un copolimero a blocchi di stirene e butadiene in rapporto 30/70. La matrice di polibutadiene, con Tg di −80 °C, a temperatura ambiente è gommosa; la fase dispersa di {{l:ps|polistirene}}, con Tg di 100 °C, forma domini rigidi e vetrosi che fanno da nodi di {{t:reticolazione fisica|legame tra le catene fatto da piccole zone rigide invece che da legami chimici: vale finché quelle zone restano vetrose}} {{c:delcurto:302}}.",
+   "Il materiale si comporta come una gomma reticolata, con modulo dell’ordine del MPa, finché i nodi resistono, cioè fino alla Tg del polistirene; sopra, anche la fase dispersa diventa gommosa. Il campo d’uso va da 20 °C sopra la Tg del polibutadiene a 20 °C sotto quella del polistirene {{c:delcurto:302}}.",
+   "Si estrude, si soffia, si termoforma e si stampa a iniezione, dove contano molto lo stampaggio a due componenti e il sovrastampaggio su inserti. La durezza si regola, da Shore 55A, quella del palmo di una mano, a gradi molto più duri; i TPE servono anche a rendere più resistenti agli urti i termoplastici tradizionali {{c:lefteri:136}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Due fasi nella gomma SBS",
+   "didascalia": "Nella gomma termoplastica SBS la fase rigida, dispersa nella matrice gommosa, fa da reticolazione {{c:delcurto:302}}.",
+   "gruppi": [
+    {
+     "titolo": "Matrice: polibutadiene",
+     "evidenzia": true,
+     "voci": [
+      "70% della composizione",
+      "gommosa a temperatura ambiente",
+      "Tg −80 °C",
+      "dà l’elasticità"
+     ]
+    },
+    {
+     "titolo": "Fase dispersa: polistirene",
+     "voci": [
+      "30% della composizione",
+      "domini rigidi e vetrosi",
+      "Tg 100 °C",
+      "fa da nodi di reticolazione"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "La gomma SBS sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà, per la gomma termoplastica SBS: la Tg della matrice di polibutadiene e la massima temperatura d’impiego, pari alla Tg del polistirene meno 20 °C {{c:delcurto:302}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "flessibilità eccellente; da Shore 55A a gradi più duri",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "dell’ordine del MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 302
+    },
+    "nota": "gomma SBS"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "flessibile e tenace; ammortizza gli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Ideale per impugnature e parti che devono attutire urti {{c:lefteri:136-137}}."
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resiste alla temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "80",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 302
+    },
+    "nota": "gomma SBS; calcolata con la regola Tg del PS − 20 °C; la minima è Tg del PB + 20 °C, cioè −60 °C"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "meno durevole degli elastomeri concorrenti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "colori facili da riprodurre",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "13",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 137
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "−80",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 302
+    },
+    "nota": "matrice di polibutadiene della gomma SBS; la fase di polistirene ha 100 °C"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "resiste ai raggi UV",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 136
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "I valori della terza colonna sono quelli della gomma termoplastica SBS, l’esempio di elastomero termoplastico trattato nella fonte {{c:delcurto:302}}."
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:136}}.",
+  "È piacevole al tatto e ha un’ottima presa {{c:lefteri:136}}.",
+  "È flessibile e tenace e ammortizza gli urti {{c:lefteri:136}}.",
+  "È disponibile ovunque e riciclabile {{c:lefteri:136}}."
+ ],
+ "contro": [
+  "La materia prima costa relativamente tanto {{c:lefteri:136}}.",
+  "È meno durevole degli elastomeri concorrenti {{c:lefteri:136}}."
+ ],
+ "applicazioni": [
+  "Ha usi molto pratici: dalle guarnizioni dentro i tappi delle bottiglie e dei finestrini delle auto agli imballaggi, fino alle impugnature di elettroutensili e spazzolini {{c:lefteri:137}}. L’immagine della fonte mostra il pelapatate OXO GoodGrips® {{c:lefteri:136}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione a due componenti",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:136}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile ovunque da molti fornitori; tra i nomi commerciali, Monprene®, Telcar® ed Elexar® {{c:lefteri:137}}.",
+  "**Costo.** Relativamente caro: 16,97 €/kg, ma il costo della materia prima si compensa con costi di produzione più bassi {{c:lefteri:137}}.",
+  "**Sostenibilità.** La produzione molto efficiente dà cicli più brevi, meno energia e pochissimi scarti; è riciclabile {{c:lefteri:136}}."
+ ],
+ "famiglia": "Elastomeri termoplastici, o gomme termoplastiche: gomme a reticolazione fisica {{c:delcurto:302}}."
+}

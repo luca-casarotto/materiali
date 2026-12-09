@@ -1,0 +1,179 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non parla di alghe: la sua colonna è n.d. Anche il Lefteri non dà dati sulle proprietà, quindi la tabella è quasi tutta n.d."
+ ],
+ "slug": "alghe",
+ "nome": "Alghe",
+ "sigla": "",
+ "nomeOriginale": "Algae",
+ "sintesi": "Un organismo semplicissimo e abbondante, che cresce velocissimo: dall’olio delle alghe potrebbe nascere una nuova generazione di plastiche {{c:lefteri:68}}.",
+ "inBreve": [
+  "Negli anni Cinquanta, epoca di ottimismo tecnologico, gli scienziati immaginavano il futuro dei materiali sempre ad alta tecnologia; pochi avrebbero pensato a un organismo semplice come un’alga. Eppure in futuro potremmo vedere allevamenti di alghe al largo, da cui estrarre olio per un nuovo tipo di plastica {{c:lefteri:68}}.",
+  "Il designer francese François Azambourg, con il professor Donald Ingber di Harvard, ha sviluppato un imballaggio a base di alghe: sono tra le materie prime più nuove studiate in alternativa alle plastiche da petrolio {{c:lefteri:68}}.",
+  "In parole semplici un’alga è un’erba marina, ma questo organismo semplice e abbondante ha centinaia di migliaia di specie. Le alghe producono molto ossigeno e assorbono molta anidride carbonica; versatili e capaci di crescere in molti ambienti, crescono anche velocissime, e questo le rende adatte a sostituire combustibili e plastiche tradizionali {{c:lefteri:68}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "La polimerizzazione delle alghe è ancora in fase esplorativa: non ci sono dati concreti sulle proprietà delle plastiche che se ne ricavano {{c:lefteri:69}}. Anche i dettagli della produzione non sono disponibili {{c:lefteri:68}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Le alghe oggi e domani",
+   "didascalia": "Il primo riquadro elenca gli usi attuali delle alghe, il secondo quelli allo studio {{c:lefteri:68}} {{c:lefteri:69}}.",
+   "gruppi": [
+    {
+     "titolo": "Usi attuali",
+     "voci": [
+      "alimento (nori, lattuga di mare)",
+      "pigmento per tinture naturali",
+      "trattamento dei liquami",
+      "fertilizzante",
+      "biocarburante"
+     ]
+    },
+    {
+     "titolo": "Allo studio",
+     "evidenzia": true,
+     "voci": [
+      "plastica dall’olio di alghe",
+      "imballaggio di François Azambourg",
+      "sostituto dei prodotti da petrolio"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 68
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "ancora in sviluppo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 69
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "Per le plastiche da alghe la ricerca è ancora esplorativa e non ci sono dati sulle proprietà {{c:lefteri:69}}."
+ ],
+ "pro": [
+  "Può sostituire combustibili e plastiche da petrolio {{c:lefteri:68}}.",
+  "È biodegradabile {{c:lefteri:68}}.",
+  "È sostenibile {{c:lefteri:68}}."
+ ],
+ "contro": [
+  "È ancora in sviluppo, quindi non è in commercio {{c:lefteri:68}}."
+ ],
+ "applicazioni": [
+  "Oltre ai possibili usi come biocarburante e in sostituzione dei prodotti da petrolio, l’uso più comune è alimentare, in forme diverse a seconda della cultura: il nori in Giappone, la lattuga di mare in parti d’Europa. Le alghe servono anche come pigmento per tinture naturali, per trattare i liquami al posto di sostanze artificiali e potenzialmente nocive, come fertilizzante e come fonte di biocarburante {{c:lefteri:69}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "dettagli della produzione non disponibili"
+   }
+  ],
+  "fonte": "{{c:lefteri:68}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La disponibilità non è un problema: le alghe si rinnovano in fretta, abbondano sul pianeta e si trovano in acque basse dolci e marine e perfino nelle acque reflue. Il timore è che spariscano, non per una raccolta eccessiva come per molti materiali naturali, ma per un loro naturale declino {{c:lefteri:69}}.",
+  "**Costo.** La fonte non dà un prezzo: il materiale è ancora in sviluppo {{c:lefteri:69}}.",
+  "**Sostenibilità.** A differenza di molte plastiche vegetali, spesso ricavate dall’amido di mais, la plastica da alghe non toglierebbe spazio alle colture alimentari. Il fitoplancton, una delle basi delle alghe, è molto diminuito negli oceani nell’ultimo secolo {{c:lefteri:68}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

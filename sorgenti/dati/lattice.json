@@ -1,0 +1,416 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri dà prezzi della gomma per il 2009 e il 2011, al chilo e alla tonnellata (p. 95): come nella pagina dei materiali vegetali non sono riportati, perché datati.",
+  "La Tab. 13.3 del Del Curto riguarda il poliisoprene «naturale/sintetico» (p. 278), non solo la gomma naturale: i suoi valori sono segnati come tali. Ho controllato la tabella sull’immagine della pagina.",
+  "Il Lefteri (p. 94) scrive che dallo sciroppo d’acero si ricava l’olio di ricino: la frase è chiaramente sbagliata e non è riportata."
+ ],
+ "slug": "lattice",
+ "nome": "Lattice",
+ "sigla": "",
+ "nomeOriginale": "Latex",
+ "gruppoRighe": "polimeri",
+ "sintesi": "La linfa lattiginosa dell’albero della gomma, base della gomma naturale: molto resiliente e resistente a trazione, si allunga fino al 700% {{c:lefteri:94}} {{c:lefteri:95}} {{c:delcurto:36}}.",
+ "inBreve": [
+  "Molti usi degli alberi non riguardano mobili o strutture: la storia è piena di rimedi, unguenti e pozioni ricavati dalle piante. Il lattice è la linfa estratta dal succo lattiginoso di diverse piante da gomma, tra cui l’albero della gomma {{c:lefteri:94}}.",
+  "Come per tutto ciò che cresce, le sue proprietà cambiano con l’albero da cui viene: luogo, età, clima e metodo d’incisione contano. Oltre a essere materia prima di molti prodotti, è la base commerciale della gomma naturale, da non confondere con le gomme sintetiche da petrolio, l’altro grande tipo di gomma {{c:lefteri:94}}.",
+  "Il marchio britannico di calzature Terra Plana progetta tutto pensando all’ambiente: pochi componenti, pochissima colla, tela organica, tessuti di {{l:pa|poliammide}} da bottiglie riciclate e suole di lattice naturale ricostituito con lolla di riso {{c:lefteri:94}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Si rinnova in fretta, ha resilienza e resistenza a trazione eccellenti e un’ottima adesione, come negli adesivi a contatto. Resiste poco agli agenti chimici e ai raggi UV, è antimicrobico, difficilmente provoca allergie e si decompone in discarica {{c:lefteri:95}}.",
+   "La gomma naturale è un poliisoprene. Gli elastomeri hanno la Tg sotto la temperatura ambiente, un modulo dell’ordine del MPa e recuperano subito e del tutto la deformazione quando si toglie il carico {{c:delcurto:275}}. Per diventare elastici e stabili le loro catene vanno legate tra loro: è la {{t:vulcanizzazione|reazione con lo zolfo che lega tra loro le catene della gomma}}, in cui il polimero si scalda con lo zolfo e si formano ponti tra catene diverse {{c:delcurto:277}}.",
+   "La gomma naturale si può formare in molti modi: si applica liquida su uno stampo per immersione, come per i preservativi, si cola in pezzi pieni in uno stampo e si espande {{c:lefteri:94}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto si allunga prima di rompersi",
+   "unita": "%",
+   "didascalia": "Allungamento a rottura della gomma naturale e di altri materiali rappresentativi {{c:delcurto:36}}.",
+   "voci": [
+    {
+     "nome": "Gomma naturale",
+     "valore": {
+      "v": "700",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Polietilene",
+     "valore": {
+      "v": "600",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Policarbonato",
+     "valore": {
+      "v": "110",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "40",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "30",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Legno massello",
+     "valore": {
+      "v": "2",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Vetro",
+     "valore": {
+      "v": "0,05",
+      "u": "%",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "scalaTemperature",
+   "titolo": "La gomma naturale sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà: Tg {{c:delcurto:278}} e massima temperatura d’impiego secondo la tabella dei dodici materiali, 85 °C {{c:delcurto:46}}; la tabella degli elastomeri dà 100 °C {{c:delcurto:278}}. Sotto la Tg la gomma diventa vetrosa e rigida, quindi la Tg limita dal basso il campo d’impiego {{c:delcurto:276}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,9",
+    "u": "kg/dm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 30
+    },
+    "nota": "gomma naturale"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "0,002",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "gomma naturale"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente resistenza a trazione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": {
+    "v": "25",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "gomma naturale"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "eccellente resilienza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": {
+    "v": "700",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "gomma naturale"
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "resistente e resiliente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 94
+    }
+   },
+   "delcurto": {
+    "v": "0,2",
+    "u": "MPa·√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    },
+    "nota": "gomma naturale"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": [
+    {
+     "v": "85",
+     "u": "°C",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 46
+     },
+     "nota": "gomma naturale, Tab. 3.6"
+    },
+    {
+     "v": "100",
+     "u": "°C",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 278
+     },
+     "nota": "poliisoprene naturale o sintetico, Tab. 13.3"
+    }
+   ]
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "buon isolante",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 44
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "si decompone in discarica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": {
+    "v": "buona",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "traslucida",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo molto variabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": [
+    {
+     "v": "0,90",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 32
+     },
+     "nota": "gomma naturale, Tab. 3.3"
+    },
+    {
+     "v": "1,10",
+     "u": "€/kg",
+     "fonte": {
+      "libro": "delcurto",
+      "pagina": 278
+     },
+     "nota": "poliisoprene, Tab. 13.3"
+    }
+   ]
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "−70",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "bassa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": {
+    "v": "scarsa agli idrocarburi, discreta ai solventi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "bassa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 95
+    }
+   },
+   "delcurto": {
+    "v": "discreta ai raggi UV, scarsa a ossigeno e ozono",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  }
+ ],
+ "noteProprieta": [
+  "La terza colonna riporta i valori della gomma naturale e del poliisoprene, il polimero di cui è fatta. Dove due tabelle dello stesso libro danno valori diversi compaiono entrambi {{c:delcurto:46}} {{c:delcurto:278}}."
+ ],
+ "pro": [
+  "Ha un’ottima adesione a contatto {{c:lefteri:94}}.",
+  "È versatile {{c:lefteri:94}}.",
+  "È resistente e resiliente {{c:lefteri:94}}.",
+  "Provoca poche allergie {{c:lefteri:94}}.",
+  "È rinnovabile {{c:lefteri:94}}."
+ ],
+ "contro": [
+  "Resiste poco agli agenti chimici e ai raggi UV {{c:lefteri:94}}."
+ ],
+ "applicazioni": [
+  "Tra i primi usi della gomma naturale ci sono le gomme da cancellare. Espansa serve per materassi e imbottiture; fa da legante con varie fibre per tappeti e altri materiali ammortizzanti. Il lattice dell’albero di jelutong si usa per la gomma da masticare. Formata per immersione dà preservativi, palloncini e guanti chirurgici; la colla Copydex è lattice sciolto in acqua. Il mercato principale è il trasporto: pneumatici e prodotti collegati assorbono da soli più del 50% del consumo {{c:lefteri:95}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio per immersione",
+    "gemello": "stampaggio-immersione"
+   },
+   {
+    "nome": "colata in stampo",
+    "gemello": "colata-sottovuoto"
+   },
+   {
+    "nome": "espansione"
+   },
+   {
+    "nome": "vulcanizzazione"
+   }
+  ],
+  "fonte": "{{c:lefteri:94}} {{c:delcurto:277}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La gomma naturale si ricava quasi solo da Hevea brasiliensis, un albero alto originario dei paesi tropicali e subtropicali. L’Asia è di gran lunga il primo produttore; anche la Malesia produce molto {{c:lefteri:95}}.",
+  "**Costo.** La gomma naturale costa 0,90 €/kg secondo una tabella e 1,10 €/kg secondo un’altra dello stesso libro {{cv:delcurto:32}} {{cv:delcurto:278}}. Il prezzo cambia molto nel tempo {{c:lefteri:95}}.",
+  "**Sostenibilità.** È un termoindurente e non si può rifondere, ma il lattice e quasi tutte le gomme si riciclano: i prodotti si macinano in briciole e granuli che fanno da riempitivo in altri prodotti. L’albero impiega da cinque a dieci anni per arrivare alla maturità, quando si può incidere; la linfa raccolta contiene dal 20 al 50% di gomma vera e propria {{c:lefteri:94}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

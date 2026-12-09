@@ -1,0 +1,302 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Nella colonna Del Curto alcuni valori sono dei ceramici tradizionali in genere (p. 180) e sono segnati come tali; le temperature di cottura delle porcellane (p. 179) sono nel §8.4.2, escluso."
+ ],
+ "slug": "porcellana",
+ "nome": "Porcellana",
+ "sigla": "",
+ "nomeOriginale": "Porcelain",
+ "sintesi": "Ceramica bianca, dura e traslucida, nata in Cina: va dal servizio da tavola agli isolatori delle linee elettriche {{c:lefteri:204}}.",
+ "inBreve": [
+  "È un materiale di nobili origini: sottile e delicata, ha una storia che risale alla Cina del 600 d.C., ed è per questo che in inglese la si chiama china. Fino all’invenzione della {{l:bone-china|bone china}}, nell’Inghilterra del Settecento, non ebbe rivali come ceramica bianca, fine, dura e traslucida {{c:lefteri:204}}.",
+  "Non serve solo per i servizi raffinati: durezza e buon isolamento elettrico la rendono adatta anche a usi gravosi. È stata usata per le candele di accensione e per isolare i cavi della luce e della corrente, e la sua storia in questi prodotti è andata di pari passo con quella dell’elettricità {{c:lefteri:204}}.",
+  "Gli isolatori in porcellana per linee elettriche e ferrovie hanno forme e colori diversi a seconda della potenza in gioco, del grado di isolamento e del modo di reggere il filo; alcuni produttori ne hanno perfino brevettato la forma {{c:lefteri:204}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Le porcellane sono ceramiche bianche completamente vetrose: grazie all’alto contenuto di vetro si possono usare senza smalto, sono resistenti e tenaci, cioè resistono agli urti, e assorbono poca acqua {{c:delcurto:181}}.",
+   "Le ceramiche bianche sono fatte di argilla, {{l:silice|silice}} e {{t:feldspato|minerale (alluminosilicato con sodio, potassio o calcio) che nell’impasto ceramico fa da fondente e abbassa la temperatura di fusione}}; per quelle di qualità migliore l’argilla è il caolino {{c:delcurto:181}}.",
+   "Come gli altri ceramici tradizionali è di solito opaca, ma le porcellane più fini, soprattutto se sottili, diventano traslucide {{c:delcurto:180}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto è rigida una ceramica",
+   "unita": "GPa",
+   "didascalia": "Modulo elastico dei ceramici tradizionali in genere {{c:delcurto:180}} confrontato con quello di alcuni materiali rappresentativi {{c:delcurto:36}}. Per i ceramici la barra arriva al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Ceramici tradizionali",
+     "valore": {
+      "v": "100–400",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 180
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "200",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "125",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "74",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Vetro",
+     "valore": {
+      "v": "70",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    },
+    {
+     "nome": "Calcestruzzo",
+     "valore": {
+      "v": "20",
+      "u": "GPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 36
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "non porosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 205
+    }
+   },
+   "delcurto": {
+    "v": "2–2,5",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 180
+    },
+    "nota": "per i ceramici tradizionali in genere"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "100–400",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 180
+    },
+    "nota": "per i ceramici tradizionali in genere"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta: permette sezioni sottili",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 205
+    }
+   },
+   "delcurto": {
+    "v": "elevata",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 181
+    },
+    "nota": "per le porcellane"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "elevata, resiste all’impatto",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 181
+    },
+    "nota": "per le porcellane"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "elevata",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 180
+    },
+    "nota": "per i ceramici tradizionali in genere"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "eccellente resistenza elettrica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 205
+    }
+   },
+   "delcurto": {
+    "v": "ottimo isolante termico ed elettrico",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 180
+    },
+    "nota": "per i ceramici tradizionali in genere"
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza chimica; vetrosa, quindi resiste all’acqua; resiste ai graffi",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 205
+    }
+   },
+   "delcurto": {
+    "v": "chimicamente inerte anche in ambienti corrosivi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 181
+    },
+    "nota": "per le porcellane tecniche"
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "traslucida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 205
+    }
+   },
+   "delcurto": {
+    "v": "traslucida se fine e sottile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 180
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "circa metà della bone china, più di terraglia, gres e terracotta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 204
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È molto resistente e dura {{c:lefteri:204}}.",
+  "Ha un’eccellente resistenza elettrica e chimica {{c:lefteri:204}}.",
+  "Si lavora in molti modi {{c:lefteri:204}}.",
+  "Si forma in sezioni sottili {{c:lefteri:204}}."
+ ],
+ "contro": [
+  "Non è riciclabile {{c:lefteri:204}}.",
+  "Produrla richiede molta energia {{c:lefteri:204}}."
+ ],
+ "applicazioni": [
+  "Si usa per protesi e corone dentali, isolatori elettrici, servizi da tavola e statuine decorative, e per le piastrelle in porcellana da interno e da esterno. La porcellana ad alta tensione serve dove ci sono tensioni elevate, ma anche per mortai e pestelli; lo smalto porcellanato protegge e decora i metalli che lavorano ad alta temperatura {{c:lefteri:205}}.",
+  "Le ceramiche bianche servono per stoviglie, lavandini, sanitari, impianti dentali e isolanti delle candele di accensione, perché sono impermeabili, conducono poco l’elettricità, sono chimicamente inerti e si producono in forme complesse {{c:delcurto:181}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "tornitura",
+    "gemello": "tornitura-argilla"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "calibratura (jiggering e jollying)"
+   },
+   {
+    "nome": "pressatura",
+    "gemello": "pressatura-ceramica"
+   }
+  ],
+  "fonte": "{{c:lefteri:204}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova in molte parti del mondo, ma i maggiori produttori di porcellana sono Francia e Regno Unito {{c:lefteri:205}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: costa circa metà della bone china, ma più di {{l:terraglia|terraglia}}, {{l:gres|gres}} e {{l:terracotta|terracotta}} {{c:lefteri:204}}.",
+  "**Sostenibilità.** Essendo inerte, la ceramica non si degrada. Per ottenerla serve una reazione chimica irreversibile: a differenza dei termoplastici non si può rifondere e rimodellare, quindi non si ricicla in senso stretto, ma frantumata diventa riempitivo e ghiaia per usi industriali. Il problema principale è il gran calore della cottura, spesso ripetuta una seconda volta per lo smalto {{c:lefteri:204}}."
+ ],
+ "famiglia": "Ceramici tradizionali, ceramiche bianche completamente vetrose {{c:delcurto:181}}."
+}

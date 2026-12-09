@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 5 · aggiornato il 9 dicembre 2026</p>
+<h1>Gruppo 5 pronto: i ceramici sono completi, e con loro i materiali estratti (77 di 139)</h1>
+<p>Ho scritto le <strong>15 schede</strong> dei ceramici: 9 tradizionali, dalla bone china alla vetroceramica, e 6 avanzati, dall’allumina alla zirconia. Con questo gruppo la sezione «Materiali estratti» è completa.</p>
+<p>Ho anche tolto <strong>«Bibliografia» dal menù</strong>. La pagina esiste ancora, ma nessuna pagina del sito la collega più: si raggiunge solo con l’indirizzo diretto. Le fonti restano nel piede di ogni pagina.</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; in nessuna pagina compaiono il simbolo £ o i nomi dei libri fuori dalle intestazioni della tabella e dal piede.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 77 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 77 costruite.</p>
+<div class="figs">
+<div><b>2065</b><small>valori, ciascuno con libro e pagina (erano 1701)</small></div>
+<div><b>609</b><small>valori «n.d.» (erano 430): per sei ceramici il Del Curto non ha dati</small></div>
+<div><b>26</b><small>conflitti, nessuno nuovo</small></div>
+<div><b>75</b><small>dubbi sulle fonti, 24 nuovi</small></div>
+<div><b>72</b><small>termini spiegati, 9 nuovi</small></div>
+<div><b>18</b><small>schemi nuovi: 16 grafici di confronto e 2 riquadri a due colonne</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 15 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella delle proprietà: 10 righe, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Schema</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Porcellana bone china</strong></td><td data-l="Schema">composizione dell’impasto</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">solo il caolino delle ceramiche bianche, p. 181</td></tr>
+<tr><td data-l="Scheda"><strong>Porcellana</strong></td><td data-l="Schema">rigidità dei ceramici e di altri materiali</td><td data-l="n.d.">6/20</td><td data-l="Del Curto">§8.4.3–8.4.4, pp. 180–181</td></tr>
+<tr><td data-l="Scheda"><strong>Terraglia</strong></td><td data-l="Schema">temperature di cottura</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente: solo smalto e vetrina, p. 180</td></tr>
+<tr><td data-l="Scheda"><strong>Gres</strong></td><td data-l="Schema">temperature di cottura</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Terracotta</strong></td><td data-l="Schema">temperature di cottura</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">mattoni e tegole, pp. 182–183</td></tr>
+<tr><td data-l="Scheda"><strong>Cemento</strong></td><td data-l="Schema">composizione del calcestruzzo; temperatura sopportata</td><td data-l="n.d.">6/20</td><td data-l="Del Curto">cap. 10, pp. 214–222; Tabb. 3.x (calcestruzzo)</td></tr>
+<tr><td data-l="Scheda"><strong>Granito</strong></td><td data-l="Schema">durezza Shore di granito e marmo</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Marmo</strong></td><td data-l="Schema">durezza Shore di granito e marmo</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Vetroceramica</strong></td><td data-l="Schema">vetro comune e vetroceramica (due colonne)</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">solo il vetro sodico-calcico di confronto, p. 195</td></tr>
+<tr><td data-l="Scheda"><strong>Allumina</strong> <span class="mute">Al₂O₃</span></td><td data-l="Schema">temperatura di fusione; costo</td><td data-l="n.d.">9/20</td><td data-l="Del Curto">pp. 172, 175, 184, 189</td></tr>
+<tr><td data-l="Scheda"><strong>Carburo di silicio</strong></td><td data-l="Schema">abrasivi naturali e sintetici (due colonne)</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">solo tra gli abrasivi, pp. 183–184</td></tr>
+<tr><td data-l="Scheda"><strong>Carburo di boro</strong></td><td data-l="Schema">costo</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente: solo Lefteri</td></tr>
+<tr><td data-l="Scheda"><strong>Silice</strong> <span class="mute">SiO₂</span></td><td data-l="Schema">silice nei vetri e nel cemento</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">materia prima, pp. 175–176; vetri, pp. 194–195</td></tr>
+<tr><td data-l="Scheda"><strong>Nitruro di silicio</strong></td><td data-l="Schema">rispetto all’acciaio</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">solo citato, p. 20</td></tr>
+<tr><td data-l="Scheda"><strong>Zirconia</strong></td><td data-l="Schema">temperatura di fusione; durata degli stampi</td><td data-l="n.d.">10/20</td><td data-l="Del Curto">zirconia conduttrice e zircone, p. 172; p. 188</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Un nuovo tipo di schema.</strong> Per vetroceramica e carburo di silicio le fonti non danno numeri confrontabili, quindi ho aggiunto un riquadro a due colonne: vetro comune e vetroceramica; abrasivi naturali e sintetici. Su schermo stretto le colonne vanno una sotto l’altra.</li>
+<li><strong>Grandezze omogenee nei grafici.</strong> Il grafico di fusione usa solo punti di fusione (allumina 2072 °C, zirconia 2549 °C, metalli). Sono rimasti fuori i 1704 °C della silice e i 2000 °C del Ciment Fondu, che la fonte dà come resistenza alla temperatura.</li>
+<li><strong>Cemento e calcestruzzo.</strong> Le tabelle del Del Curto danno valori del calcestruzzo, non del cemento: ogni cella lo dice, e una nota sotto la tabella lo ripete.</li>
+<li><strong>Valori di famiglia.</strong> Per la porcellana ho usato i valori dei ceramici tradizionali in genere (2–2,5 g/cm³, 100–400 GPa), segnati come tali, come già fatto per i vetri. Per le pietre, il cemento e i ceramici avanzati non li ho usati.</li>
+<li><strong>Esclusioni rispettate.</strong> Ho escluso il §8.4.2 (pp. 176–180), dove sono le temperature di cottura di porcellane e terracotte, il §8.5.1 (p. 185), il §8.3 (p. 174) e la p. 148, che cade nei §§6.14–6.18. Per questo il grafico della cottura usa solo il Lefteri e la p. 182.</li>
+<li><strong>Nessun nuovo conflitto.</strong> Dove le due fonti parlano dello stesso materiale dicono cose compatibili. I casi simili ma non uguali sono tra i dubbi.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Il controllo sul Lefteri trova 255 numeri su 256: l’unico mancante è l’«1» di riferimento dell’acciaio nel grafico del nitruro, che non è un dato. Quello sul Del Curto trova 69 numeri su 69.</li>
+<li>Sull’immagine della pagina ho controllato la Tab. 3.4 (p. 36): il calcestruzzo ha resistenza «2*» e l’asterisco significa «a compressione». Ho controllato anche la composizione del calcestruzzo a p. 217 (14–21% di acqua; l’OCR leggeva «1421%») e la frase sulla resistenza a p. 218.</li>
+<li>Una nota sotto la tabella del cemento diceva «colonna Del Curto»: l’ho riscritta come «terza colonna», perché i nomi dei libri non vanno nei testi.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Zirconia, usura:</strong> il Lefteri la dice più resistente dell’allumina a p. 230 e meno resistente a p. 230 (contro), p. 231 e p. 221. Ho scritto «meno», segnato «da verificare».</li>
+<li><strong>Zirconia, provenienza:</strong> nel Lefteri il riquadro «Sources» ripete parola per parola quello dell’allumina, quindi non l’ho usato.</li>
+<li><strong>Nitruro di silicio:</strong> il Lefteri dà la resistenza a compressione in psi («4 million psi»). Non l’ho convertita: la descrivo a parole. Nel grafico rispetto all’acciaio, peso (0,4) e attrito (0,2) sono ricavati da «60% lighter» e «80% lower», e le etichette riportano le frasi della fonte.</li>
+<li><strong>Calcestruzzo a 2 MPa «a compressione»</strong> (Del Curto, p. 36): è molto sotto le classi del cemento a 28 giorni (32,5–52,5 MPa, p. 215). L’ho riportato com’è stampato.</li>
+<li><strong>Il terzo materiale più duro:</strong> il Lefteri lo dice del carburo di boro tra tutti i materiali (p. 224) e del nitruro di silicio tra nitruri e carburi (p. 228). Gli ambiti sono diversi, quindi non è un conflitto.</li>
+<li><strong>Molte celle n.d.:</strong> per gres, terraglia, granito, marmo, vetroceramica e carburo di boro il Del Curto non dice nulla. Le parole «granito» a p. 189 (un pigmento) e «marmo» alle pp. 79 e 337 (esempi) non riguardano questi materiali.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Restano 62 pagine, tutte schede: 41 dei materiali coltivati e 21 dei polimeri tecnici. Per il <strong>gruppo 6</strong> propongo i <strong>18 legni</strong>: le 5 conifere e le 13 latifoglie (Lefteri, pp. 14–49; Del Curto, cap. 11 senza il §11.5 escluso).</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<77)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

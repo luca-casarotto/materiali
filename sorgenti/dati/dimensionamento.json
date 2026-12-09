@@ -1,0 +1,205 @@
+{
+ "tipo": "approfondimento",
+ "slug": "dimensionamento",
+ "titolo": "Il dimensionamento",
+ "dubbi": [
+  "Del Curto Tab. 5.1 (p. 86): l’asterisco di calcestruzzo (2*) e vetro (30*) non ha legenda; la spiegazione «a compressione» è sotto la Tab. 3.4 (p. 36), che riporta gli stessi valori.",
+  "Del Curto p. 86: il rapporto «legno circa 10 volte» è calcolato con E ≈ 20 GPa, mentre la tabella dà 15 GPa. Detto esplicitamente nel testo.",
+  "Del Curto p. 91: la freccia cresce «con il quadrato» della lunghezza a parità di momento; con forza fissa le formule di pp. 92–94 hanno L³. Nel sito si dice solo che cresce con la lunghezza."
+ ],
+ "descrizione": "Sforzo, deformazione, modulo di elasticità e flessione: come si verifica che un oggetto non si rompa e non si deformi troppo.",
+ "sintesi": "Note le forze e la forma, si calcola se un materiale è abbastanza resistente per non rompersi e abbastanza rigido per non deformarsi più del voluto {{c:delcurto:78-79}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa si vuole sapere",
+   "paragrafi": [
+    "Con quale materiale fare un cavo di 10 mm² che regga 300 kg? Quanto spessa deve essere una panchina di {{l:marmo|marmo}} su cui salgono dieci persone? Perché le travi dei ponti d’{{l:acciaio|acciaio}} hanno la sezione a doppia T? Sono le domande a cui risponde il dimensionamento {{c:delcurto:78}}.",
+    "Qualsiasi oggetto caricato cambia dimensioni: tanto un elastico da portapacchi, in modo evidente, quanto un blocco di marmo, in modo quasi impercettibile. Prevedere di quanto si deforma è importante quanto sapere se si romperà: una mensola che si flette troppo è già un difetto {{c:delcurto:79}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Sforzo, deformazione e rigidità",
+   "paragrafi": [
+    "Lo sforzo è la forza divisa per la sezione resistente, σ = F/A₀, e si misura in MPa, cioè N/mm². La deformazione è l’allungamento diviso per la lunghezza iniziale: due barre che si allungano di 5 cm, una lunga 10 cm e l’altra 100 cm, sono deformate in modo molto diverso. Entrambe le grandezze sono spiegate nella pagina {{l:proprieta|Le proprietà dei materiali}} {{c:delcurto:80-83}}.",
+    "Nel tratto elastico vale la legge di Hooke, σ = E · ε: a parità di sforzo, più alto è il modulo di elasticità E, meno il materiale si deforma {{c:delcurto:84-85}}.",
+    "Il modulo dell’acciaio vale 200 000 MPa, che nelle tabelle si scrive 200 GPa. Conviene convertire subito tutti i dati in N, mm e MPa: così anche i risultati escono in queste unità e si evitano errori {{c:delcurto:85}}."
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Modulo di elasticità e sforzo critico",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 86
+   },
+   "intro": [
+    "Valori tipici per le principali classi di materiali. Lo sforzo critico è lo sforzo di snervamento o, per i materiali che si rompono senza deformarsi plasticamente, lo sforzo di rottura {{c:delcurto:37}} {{c:delcurto:86}}."
+   ],
+   "colonne": [
+    "Materiale",
+    "Modulo di elasticità E (GPa)",
+    "Sforzo critico (MPa)"
+   ],
+   "righe": [
+    [
+     "Acciaio",
+     "200",
+     "300"
+    ],
+    [
+     "Acciaio inossidabile",
+     "200",
+     "550"
+    ],
+    [
+     "Alluminio",
+     "74",
+     "260"
+    ],
+    [
+     "Rame",
+     "125",
+     "50"
+    ],
+    [
+     "Polietilene",
+     "0,8",
+     "30"
+    ],
+    [
+     "Policarbonato",
+     "2,2",
+     "65"
+    ],
+    [
+     "Calcestruzzo",
+     "20",
+     "2*"
+    ],
+    [
+     "Vetro",
+     "70",
+     "30*"
+    ],
+    [
+     "Composito fibre di vetro",
+     "22",
+     "150"
+    ],
+    [
+     "Composito fibre di carbonio",
+     "110",
+     "800"
+    ],
+    [
+     "Legno massello",
+     "15",
+     "50"
+    ],
+    [
+     "Gomma naturale",
+     "0,002",
+     "25"
+    ]
+   ],
+   "note": [
+    "I valori con l’asterisco sono resistenze a compressione. Gli stessi dati compaiono nel confronto dei dodici materiali della pagina {{l:proprieta|Le proprietà dei materiali}} {{c:delcurto:36}}.",
+    "A parità di forma e di sforzo, un polimero di largo uso, con E intorno a 2 GPa, si deforma circa 100 volte più dell’acciaio; un elastomero circa 100 000 volte; il legno circa 10 volte, un rapporto calcolato con E ≈ 20 GPa per renderlo facile da ricordare, anche se la tabella riporta 15 {{c:delcurto:86}}."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Le due verifiche",
+   "paragrafi": [
+    "Per un oggetto tirato o compresso si controllano due cose. La resistenza: lo sforzo critico del materiale deve superare lo sforzo che agisce, F/A₀. La rigidità: il modulo E deve essere abbastanza alto da tenere l’allungamento sotto il massimo ammesso dal progetto {{c:delcurto:86-87}}.",
+    "Le stesse formule, girate, danno la sezione necessaria o la forza massima applicabile quando il materiale è già scelto: si risolve ogni volta un’equazione con una sola incognita {{c:delcurto:87}}."
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Il carico di punta",
+   "paragrafi": [
+    "Una barra lunga e sottile compressa sembra reggere molto, se si guarda solo lo sforzo. In realtà si piega di lato e cede per flessione: è il {{t:carico di punta|inflessione laterale di una barra snella compressa, che cede per flessione molto prima di quanto direbbe il solo sforzo di compressione; in inglese buckling}} {{c:delcurto:87-88}}.",
+    "Per evitarlo la barra non deve essere troppo snella. Il calcolo esatto dipende dai vincoli; come indicazione, per una barra ben vincolata il rapporto tra lunghezza e dimensione trasversale non dovrebbe superare 100, cioè circa 1 cm² di sezione per 1 m di lunghezza {{c:delcurto:88}}."
+   ]
+  },
+  {
+   "tipo": "schema",
+   "id": "traveFlessa",
+   "titolo": "La flessione",
+   "intro": [
+    "Quando una trave si inflette, le fibre da un lato si allungano e sono tese, quelle dall’altro si accorciano e sono compresse. In mezzo c’è l’{{t:asse neutro|linea della sezione in cui le fibre di un elemento inflesso non sono né tese né compresse}}; se la sezione è simmetrica, è a metà altezza {{c:delcurto:88-89}}."
+   ],
+   "didascalia": "Schema qualitativo di una trave su due appoggi caricata al centro {{c:delcurto:88-89}} {{c:delcurto:92}}.",
+   "dopo": [
+    "Lo sforzo è nullo sull’asse neutro e massimo nelle fibre più lontane. Oltre alla deformazione locale c’è lo spostamento d’insieme della trave, la freccia, che aumenta con il momento applicato e con la lunghezza, e diminuisce con il momento di inerzia e con il modulo E: una mensola d’acciaio (E = 200 GPa) si flette molto meno di una di polimero (E = 2 GPa) {{c:delcurto:91}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Il momento di inerzia",
+   "intro": [
+    "Una tavola si flette meno se è messa di taglio che se è messa di piatto: conta come è disposta la sezione. Lo misura il {{t:momento di inerzia|grandezza geometrica della sezione che misura quanto si oppone alla flessione; si esprime in mm⁴}} {{c:delcurto:89}}."
+   ],
+   "voci": [
+    {
+     "nome": "Altezza e larghezza",
+     "paragrafi": [
+      "Il momento di inerzia cresce con il cubo dell’altezza e solo in proporzione alla larghezza. Per una sezione rettangolare larga w e alta h vale I = w · h³/12 {{c:delcurto:90}} {{c:delcurto:92}}."
+     ],
+     "progetto": "Per questo le travi in legno di un tetto si mettono con il lato lungo in verticale {{c:delcurto:90}}."
+    },
+    {
+     "nome": "Sezione a doppia T",
+     "paragrafi": [
+      "A parità di area, e quindi di materiale, è la sezione con il momento di inerzia più alto {{c:delcurto:90}}."
+     ],
+     "progetto": "Quasi tutte le travi d’acciaio di solai e ponti hanno questa sezione {{c:delcurto:90}}."
+    },
+    {
+     "nome": "Sezioni cave",
+     "paragrafi": [
+      "A parità di area hanno un momento di inerzia più alto delle sezioni piene {{c:delcurto:90}}."
+     ],
+     "progetto": "Pali della luce, lampioni e strutture dei gazebo sono cavi: più rigidi a parità di peso {{c:delcurto:90}}."
+    }
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Formule per la sezione rettangolare",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": "92-94"
+   },
+   "intro": [
+    "Due casi semplici ma frequenti. L è la distanza tra gli appoggi o la lunghezza dell’asta, w la larghezza, h lo spessore, E il modulo di elasticità; forze in N, lunghezze in mm, sforzi e moduli in MPa {{c:delcurto:92}} {{c:delcurto:94}}."
+   ],
+   "colonne": [
+    "Caso",
+    "Momento massimo",
+    "Sforzo massimo σ",
+    "Freccia massima δ"
+   ],
+   "righe": [
+    [
+     "Trave su due appoggi, forza F al centro",
+     "F · L/4, al centro",
+     "3 · F · L/(2 · w · h²)",
+     "F · L³/(4 · E · w · h³)"
+    ],
+    [
+     "Asta incastrata, forza F all’estremo libero",
+     "F · L, nell’incastro",
+     "6 · F · L/(w · h²)",
+     "4 · F · L³/(E · w · h³)"
+    ]
+   ],
+   "note": [
+    "Girando le formule si ottengono lo sforzo critico e il modulo minimi che il materiale deve avere, oppure lo spessore h necessario o la forza massima ammessa {{c:delcurto:93-94}}."
+   ]
+  }
+ ]
+}

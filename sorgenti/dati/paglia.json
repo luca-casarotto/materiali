@@ -1,0 +1,196 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il prezzo del Lefteri è per pannello (spessori 13 mm o 2 cm, 1,2 × 2,4 m, p. 81), non al kg: come nella pagina dei materiali vegetali non è riportato. Il Del Curto non parla di paglia di grano: la sua colonna è n.d."
+ ],
+ "slug": "paglia",
+ "nome": "Paglia di grano",
+ "sigla": "",
+ "nomeOriginale": "Wheat Straw",
+ "sintesi": "Pannelli di paglia di grano e sorgo legati con resine senza formaldeide: leggeri, duri in superficie, resistenti all’umidità e privi di emissioni {{c:lefteri:80}} {{c:lefteri:81}}.",
+ "inBreve": [
+  "L’industria del legno è piena di scarti recuperati in nuovi compositi per l’edilizia e gli interni: MDF, truciolare e OSB usano i sottoprodotti della lavorazione del legno, mentre Paralam® e Glulam® uniscono resine e piccoli trefoli di legno in travi resistenti, rigide e stabili. Molti di questi materiali, però, usano come leganti formaldeidi nocive {{c:lefteri:80}}.",
+  "L’azienda statunitense Kirei è andata oltre: recupera materiali agricoli che si rinnovano in fretta, come paglia di grano e gusci di girasole, e li lega con una resina senza formaldeide. Tra i suoi prodotti, Kirei Board™ e Wheatboard™ uniscono paglia di grano ed erba di sorgo: segno che l’agricoltura punta a sostituire nella produzione industriale non solo il legno, ma anche i polimeri {{c:lefteri:80}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È relativamente leggera, si rinnova in fretta, usa resine senza emissioni, ha una buona durezza superficiale e resiste bene all’umidità {{c:lefteri:81}}.",
+   "Si lavora a macchina e si rifinisce bene, come i materiali più tradizionali, ma consuma meno gli utensili. Si trova in pannelli di varie misure e spessori {{c:lefteri:80}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Pannelli da scarti: due strade",
+   "didascalia": "Il primo riquadro elenca i pannelli ricavati dagli scarti del legno, spesso legati con formaldeidi; il secondo i materiali agricoli dei pannelli Kirei, legati con resine senza formaldeide {{c:lefteri:80}}.",
+   "gruppi": [
+    {
+     "titolo": "Da scarti del legno",
+     "voci": [
+      "MDF",
+      "truciolare",
+      "OSB (scaglie orientate)",
+      "Paralam® e Glulam®",
+      "leganti spesso a base di formaldeide"
+     ]
+    },
+    {
+     "titolo": "Da scarti agricoli",
+     "evidenzia": true,
+     "voci": [
+      "paglia di grano",
+      "gusci di girasole",
+      "erba di sorgo",
+      "resine senza formaldeide"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "relativamente leggera",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 81
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buona durezza superficiale",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 81
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza all’umidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 81
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "poco attraente: adatta soprattutto a pannelli interni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 80
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "venduta in pannelli: prezzo non confrontabile al kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 81
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È leggera e dura {{c:lefteri:80}}.",
+  "Si lavora facilmente {{c:lefteri:80}}.",
+  "Resiste all’umidità {{c:lefteri:80}}.",
+  "Non emette composti organici volatili {{c:lefteri:80}}.",
+  "È rinnovabile {{c:lefteri:80}}."
+ ],
+ "contro": [
+  "Non è attraente, quindi si usa soprattutto per pannelli interni {{c:lefteri:80}}."
+ ],
+ "applicazioni": [
+  "Wheatboard™ è un pannello per interni con tutti gli usi tipici di questi materiali: scuole, musei, ospedali, case di riposo, laboratori, biblioteche e altri edifici pubblici; poi falegnameria generica, armadi, rivestimenti e pareti divisorie, piani di lavoro e mobili per ufficio, sempre in usi non strutturali {{c:lefteri:81}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione meccanica",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "giunzioni e mobili",
+    "gemello": "giunzioni-legno"
+   }
+  ],
+  "fonte": "{{c:lefteri:80}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il prodotto si compra dalla statunitense Kirei {{c:lefteri:80}}.",
+  "**Costo.** La fonte dà solo il prezzo di un pannello intero, non al kg, quindi non è confrontabile con gli altri materiali {{c:lefteri:81}}.",
+  "**Sostenibilità.** Secondo il produttore, Wheatboard™ usa la parte di scarto del grano, dopo la raccolta di quella commestibile, che altrimenti finirebbe in discarica. Non usa {{l:urea-formaldeide|urea-formaldeide}} e non rilascia composti organici volatili nell’aria {{c:lefteri:80}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

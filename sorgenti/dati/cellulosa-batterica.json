@@ -1,0 +1,181 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non parla di cellulosa batterica: la sua colonna è n.d."
+ ],
+ "slug": "cellulosa-batterica",
+ "nome": "Cellulosa batterica",
+ "sigla": "",
+ "nomeOriginale": "Bacterial Cellulose",
+ "sintesi": "Cellulosa pura filata da batteri nel tè kombucha: un tessuto che cresce e prende forma nello stesso passaggio {{c:lefteri:60}}.",
+ "inBreve": [
+  "È una voce insolita, visto che la {{l:cellulosa|cellulosa}} compare già più volte, ma ci sono buoni motivi. Mostra un modo nuovo in cui i designer guardano alla formazione dei materiali; il progetto nasce da una stilista, Suzanne Lee, pioniera della cellulosa batterica come base per far crescere tessuti; ed è una scoperta che ha meritato molta attenzione {{c:lefteri:60}}.",
+  "La giacca dell’immagine è di fibre di cellulosa pura, ma prodotte da batteri cresciuti in vasche di tè kombucha. Digerendo lo zucchero del tè, i batteri filano uno strato di cellulosa pura che dopo due o tre settimane diventa una pelle traslucida, da sollevare, raccogliere e formare {{c:lefteri:60}}.",
+  "Colpisce anche che l’idea venga da una stilista e non da un chimico o un ingegnere: Suzanne Lee e i suoi collaboratori sono “nuovi materialogi”, creativi che sviluppano nuovi materiali {{c:lefteri:60}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Non è tossica, è compostabile e antimicrobica; lo spessore si controlla, frutta e verdura danno il colore; la produzione è in un solo passaggio e non lascia scarti. Per ora non è impermeabile {{c:lefteri:61}}.",
+   "Di solito un materiale si estrae, si trasforma in fibre, granuli o fogli e poi si forma con un processo separato; qui invece cresce e prende forma nello stesso momento. Il tempo nella vasca decide lo spessore {{c:lefteri:60}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Un tessuto che cresce",
+   "didascalia": "Come si ottiene il tessuto di cellulosa batterica: crescita e formatura avvengono nello stesso passaggio {{c:lefteri:60}}.",
+   "passi": [
+    {
+     "titolo": "Vasca di tè kombucha",
+     "testo": "i batteri digeriscono lo zucchero"
+    },
+    {
+     "titolo": "Filatura",
+     "testo": "si forma uno strato di cellulosa pura"
+    },
+    {
+     "titolo": "Due o tre settimane",
+     "testo": "più tempo, più spessore"
+    },
+    {
+     "titolo": "Raccolta",
+     "testo": "la pelle traslucida si solleva"
+    },
+    {
+     "titolo": "Formatura",
+     "testo": "si modella nella forma voluta"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "compostabile, antimicrobica; per ora non impermeabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 61
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "pelle traslucida; colorata con frutta e verdura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "60-61"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "in sviluppo, non ancora in commercio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 61
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Cresce e prende forma nello stesso momento {{c:lefteri:60}}.",
+  "È del tutto sostenibile e non tossica {{c:lefteri:60}}."
+ ],
+ "contro": [
+  "È ancora in sviluppo, quindi non è in commercio {{c:lefteri:60}}.",
+  "Per ora non è impermeabile {{c:lefteri:60}}."
+ ],
+ "applicazioni": [
+  "Secondo Suzanne Lee, un giorno si potrà produrre cellulosa batterica con forme, mani e colori diversissimi, fino a trovarla nei vestiti, nei libri e nelle riviste, nelle auto e negli edifici {{c:lefteri:61}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "crescita in vasca e formatura in un solo passaggio"
+   }
+  ],
+  "fonte": "{{c:lefteri:60}}"
+ },
+ "provenienza": [
+  "**Provenienza e costo.** BioCouture è ancora in fase di sviluppo e non è in commercio {{c:lefteri:61}}.",
+  "**Sostenibilità.** La sostenibilità è nell’anima del progetto: è un’alternativa a piante che consumano molta acqua come il cotone, è compostabile e si può far crescere perfino da scarti {{c:lefteri:60}}."
+ ],
+ "famiglia": "Fibre di origine vegetale o animale, rinnovabili e spesso compostabili {{c:lefteri:50-61}}."
+}

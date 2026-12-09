@@ -1,0 +1,197 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto nomina il cuoio solo come esempio di materiale naturale resistente e flessibile (p. 12): è l’unico dato della sua colonna."
+ ],
+ "slug": "cuoio",
+ "nome": "Cuoio bovino",
+ "sigla": "",
+ "nomeOriginale": "Bovine Leather",
+ "sintesi": "Il materiale sensoriale per eccellenza: odore caldo, grana unica, perfino un suono; tenace, idrorepellente, migliora con l’età, ma pesa molto sull’ambiente {{c:lefteri:62}} {{c:lefteri:63}}.",
+ "inBreve": [
+  "Il cuoio è “il” materiale dei sensi: ha un odore ricco e caldo, una grana naturale diversa in ogni pezzo e perfino un suono, lo scricchiolio quando lo si rompe all’uso. Per sceglierlo contano allevamento, età e cura dell’animale: i vitelli giovani hanno meno morsi e graffi, per questo grandi pezzi di qualità sono difficili da trovare. Contano anche l’abilità di chi scuoia, la parte della mucca, il metodo di conservazione e il lavoro del conciatore {{c:lefteri:62}}.",
+  "Bisogna conoscere qualità, tagli e tipi. Il fiore è lo strato esterno e il migliore; sotto c’è la prima crosta, di qualità minore, poi la seconda crosta, considerata in genere uno scarto. Il capretto, dalla pelle di capre giovani, è morbidissimo e a grana fine {{c:lefteri:62}}.",
+  "Gli sgabelli di Willem de Ridder nascono da un sacco di cuoio fissato attorno a uno stampo e bollito: il cuoio si stringe e, raffreddandosi, indurisce; tolto lo stampo, resta una struttura abbastanza robusta da sedercisi {{c:lefteri:62}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È tenace e idrorepellente, dà una buona presa e le sue qualità migliorano con l’età {{c:lefteri:62}} {{c:lefteri:63}}.",
+   "La produzione ha tre fasi: scuoiatura e preparazione, {{t:concia|trattamento con sostanze chimiche, come i tannini, che conserva la pelle animale e la rende resistente al degrado}} e rifinitura, detta anche crusting. Varie finiture migliorano superficie e uniformità; nel fiore corretto si imprime una grana artificiale per ottenere una texture costante, cosa molto comune nell’auto {{c:lefteri:62}}.",
+   "Nel design contemporaneo c’è anche un approccio più brutale: il cuoio si bolle e si tende per ottenere forme e rigidità, e cuciture a mano e decorazioni traforate si uniscono a finiture verniciate industriali {{c:lefteri:62}}.",
+   "Tra i materiali naturali, il cuoio unisce resistenza e flessibilità in un modo che l’industria fatica a ottenere {{c:delcurto:12}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalla pelle al cuoio",
+   "didascalia": "Le tre fasi della produzione del cuoio, seguite dalle finiture di superficie {{c:lefteri:62}}.",
+   "passi": [
+    {
+     "titolo": "Scuoiatura e preparazione"
+    },
+    {
+     "titolo": "Concia",
+     "testo": "la pelle si conserva e resiste al degrado"
+    },
+    {
+     "titolo": "Rifinitura (crusting)"
+    },
+    {
+     "titolo": "Finiture di superficie",
+     "testo": "per esempio la grana artificiale"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "resistente e flessibile",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 12
+    }
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 62
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "idrorepellente; migliora con l’età",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 63
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "grana naturale, diversa in ogni pezzo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 62
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "molto variabile: manodopera, qualità, dimensione della pelle",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 63
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È tenace e idrorepellente {{c:lefteri:62}}.",
+  "Ha un’enorme gamma di usi {{c:lefteri:62}}.",
+  "Ammette una grandissima varietà di finiture {{c:lefteri:62}}."
+ ],
+ "contro": [
+  "Può avere un impatto ambientale molto pesante {{c:lefteri:62}}."
+ ],
+ "applicazioni": [
+  "Più facile dire dove il cuoio non si usa: va dalle borse allo stampaggio insieme alla plastica nei telefoni cellulari di lusso {{c:lefteri:63}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "concia"
+   },
+   {
+    "nome": "bollitura su stampo"
+   },
+   {
+    "nome": "cucitura e imbottitura",
+    "gemello": "imbottitura"
+   },
+   {
+    "nome": "co-iniezione con la plastica",
+    "gemello": "stampaggio-iniezione"
+   }
+  ],
+  "fonte": "{{c:lefteri:62}} {{c:lefteri:63}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È largamente disponibile {{c:lefteri:63}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Il costo varia moltissimo con la manodopera, il tipo e la qualità del cuoio e la dimensione della pelle rispetto ai difetti; la forma irregolare della mucca lascia anche molti piccoli ritagli inutilizzabili {{c:lefteri:63}}.",
+  "**Sostenibilità.** L’impatto ambientale è enorme: la concia usa sostanze pericolose come il {{l:cromo|cromo}}, la depilazione usa calce caustica, e pesano l’allevamento e gli scarichi della produzione. La convenzione CITES regola il commercio del cuoio di animali esotici perché non metta a rischio le specie {{c:lefteri:63}}."
+ ],
+ "famiglia": "Materiali di origine animale: il cuoio, tradizionale, e materiali nati da scarti o da ricerche recenti {{c:lefteri:62-67}} {{c:lefteri:70-71}}."
+}

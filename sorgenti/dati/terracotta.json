@@ -1,0 +1,242 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Nella colonna Del Curto i valori sono dei prodotti strutturali a base di argilla (mattoni, tegole, tubi; pp. 182–183), segnati come tali: il Del Curto nomina la terracotta solo in elenchi (p. 30) e a p. 179, nel §8.4.2 escluso."
+ ],
+ "slug": "terracotta",
+ "nome": "Terracotta",
+ "sigla": "",
+ "nomeOriginale": "Terracotta",
+ "sintesi": "Argilla cotta e non smaltata, porosa ed economica: lascia evaporare l’acqua attraverso le pareti, e per questo è perfetta per vasi e brocche {{c:lefteri:210}}.",
+ "inBreve": [
+  "Si usa fin dai tempi più antichi: l’esercito di terracotta cinese risale al 210–209 a.C. È una delle forme più semplici di ceramica a base di argilla, quella dei vasi da fiori, ma dietro la sua grana color biscotto c’è un fenomeno che pochi conoscono {{c:lefteri:210}}.",
+  "Il nome viene dall’italiano “terra cotta”: è argilla semicotta e non smaltata, dalla grana asciutta, rossa e cremosa, ottenuta lavando l’argilla e aggiungendo solo la sabbia più fine. Oltre alla rossa, la più comune, esiste gialla e perfino bianco latte, a seconda di dove si estrae {{c:lefteri:210}}.",
+  "Grazie ai pori, l’acqua passa attraverso la parete ed evapora in superficie. Insieme al basso costo è ciò che la rende ottima per i vasi: le piante drenano meglio e la terra resta umida. Lo stesso effetto tiene fresca l’acqua nelle brocche tradizionali dei paesi caldi, idea ripresa in una caraffa contemporanea che unisce la terracotta a un piede in {{l:silicone|silicone}} {{c:lefteri:210}}."
+ ],
+ "struttura": {
+  "titolo": "Mattoni e tegole",
+  "paragrafi": [
+   "La terracotta si usa per tegole e mattoni forati perché resiste al gelo {{c:lefteri:211}}. Mattoni, tegole e tubi di scarico sono prodotti strutturali a base di argilla: coprono almeno il 50% del mercato dei ceramici e il loro colore, dal marrone chiaro al rosso fino al nero, viene dalle impurezze, soprattutto ossidi di ferro {{c:delcurto:182}}.",
+   "Rispetto alle ceramiche bianche si usano particelle più grandi e si cuoce a temperature più basse, di solito 1050–1100 °C: le particelle di quarzo restano com’erano, mentre l’argilla fonde in parte e forma il vetro che le lega {{c:delcurto:182}}.",
+   "La cottura decide la qualità: i pezzi poco cotti resistono poco a compressione e al gelo, quelli troppo cotti hanno troppo vetro e diventano resistenti ma fragili, sensibili agli urti e agli {{t:shock termici|sbalzi rapidi di temperatura: in un pezzo raffreddato in fretta la superficie si contrae prima dell’interno, e possono aprirsi fessure}} {{c:delcurto:183}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "A che temperatura cuociono mattoni e tegole",
+   "unita": "°C",
+   "didascalia": "Temperature di cottura indicate dalle fonti: la cottura a biscotto della bone china {{c:lefteri:203}}, il gres {{c:lefteri:209}}, il limite sotto cui un ceramico si classifica come terraglia {{c:lefteri:207}} e i prodotti strutturali a base di argilla come mattoni e tegole {{c:delcurto:182}}. Per la terraglia la barra arriva al limite, per mattoni e tegole al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Bone china (biscotto)",
+     "valore": {
+      "v": "circa 1200",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 203
+      }
+     }
+    },
+    {
+     "nome": "Terraglia",
+     "valore": {
+      "v": "sotto i 1200",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 207
+      }
+     }
+    },
+    {
+     "nome": "Gres",
+     "valore": {
+      "v": "1183",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 209
+      }
+     }
+    },
+    {
+     "nome": "Mattoni e tegole",
+     "valore": {
+      "v": "1050–1100",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 182
+      }
+     },
+     "evidenzia": true
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "bassa; porosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 211
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "bassa a compressione se poco cotta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 183
+    },
+    "nota": "per i prodotti strutturali a base di argilla"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "fragile se troppo cotta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 183
+    },
+    "nota": "per i prodotti strutturali a base di argilla"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste al gelo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 211
+    }
+   },
+   "delcurto": {
+    "v": "resiste poco al gelo se poco cotta",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 183
+    },
+    "nota": "per i prodotti strutturali a base di argilla"
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "opaca, di solito rossa; anche gialla o bianco latte",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 210
+    }
+   },
+   "delcurto": {
+    "v": "dal marrone chiaro al rosso e al nero",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 182
+    },
+    "nota": "per i prodotti strutturali a base di argilla"
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 211
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si lavora in molti modi {{c:lefteri:210}}.",
+  "Costa poco {{c:lefteri:210}}.",
+  "Lascia passare e evaporare l’acqua {{c:lefteri:210}}."
+ ],
+ "contro": [
+  "Non è riciclabile {{c:lefteri:210}}.",
+  "Produrla richiede energia, anche se meno di molti altri ceramici {{c:lefteri:210}}."
+ ],
+ "applicazioni": [
+  "In India il tè chai si serviva ai passeggeri dei treni in tazze di terracotta, gettate dal finestrino dopo l’uso. Sfruttando le qualità acustiche della ceramica la si usa negli altoparlanti; più in generale per tegole, vasi da esterno e mattoni forati, perché resiste al gelo, e nei porta bottiglie che, bagnati, raffreddano il vino {{c:lefteri:211}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "tornitura al tornio da vasaio",
+    "gemello": "tornitura-argilla"
+   },
+   {
+    "nome": "calibratura (jiggering e jollying)"
+   }
+  ],
+  "fonte": "{{c:lefteri:210}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È un’argilla largamente disponibile, in molte parti del mondo {{c:lefteri:211}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economica {{c:lefteri:211}}.",
+  "**Sostenibilità.** Come gli altri ceramici è inerte e non si rifonde, ma frantumata diventa riempitivo e ghiaia. Cuocendo a temperatura relativamente bassa e senza smalto, richiede meno energia di molti altri ceramici {{c:lefteri:210}}."
+ ],
+ "famiglia": "Ceramici tradizionali, a base di argilla {{c:lefteri:210}}."
+}

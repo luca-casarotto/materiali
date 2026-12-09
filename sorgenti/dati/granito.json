@@ -1,0 +1,208 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non tratta il granito: la parola compare solo a p. 189 nel nome di un pigmento («granito di cromo»). La sua colonna è n.d."
+ ],
+ "slug": "granito",
+ "nome": "Granito",
+ "sigla": "",
+ "nomeOriginale": "Granite",
+ "sintesi": "Una pietra robusta e durissima, a grana grossa, che si lucida fino a sembrare vetro e regge bene anche all’esterno {{c:lefteri:214}}.",
+ "inBreve": [
+  "È definito da robustezza e durezza, qualità che merita. Non ha la grana fine del marmo: i grani grossi, a mosaico, mostrano i suoi ingredienti, mica (le parti lucenti), feldspato e quarzo {{c:lefteri:214}}.",
+  "È una {{t:roccia ignea|roccia nata dalla solidificazione di magma o lava fusi}}, nata dal magma o dalla lava raffreddati lentamente sotto grande pressione {{c:lefteri:214}}.",
+  "Ne esistono molti tipi, che si distinguono per il colore. Rispetto ad altre pietre, come il {{l:marmo|marmo}}, spicca per durezza, durata e resistenza agli agenti atmosferici: lucidato per far risaltare i cristalli, mantiene per anni una superficie simile al vetro anche all’esterno {{c:lefteri:214}}."
+ ],
+ "struttura": {
+  "titolo": "Quanto è duro",
+  "paragrafi": [
+   "Ha una densità simile a quella del marmo e del quarzo, ma è molto più duro del marmo: durezza Shore 85–100 contro 45–56. Anche la sua durezza all’abrasione è molto più alta, pur restando ben sotto quella del quarzo, ed è uno dei motivi del suo successo nei piani di cucina {{c:lefteri:214}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Granito e marmo: quanto sono duri",
+   "unita": "durezza Shore",
+   "didascalia": "Durezza Shore delle due pietre: il granito è molto più duro del marmo {{c:lefteri:214}}. Le barre arrivano al valore più alto dell’intervallo.",
+   "voci": [
+    {
+     "nome": "Granito",
+     "valore": {
+      "v": "85–100",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 214
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Marmo",
+     "valore": {
+      "v": "45–56",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 214
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "alta, simile a marmo e quarzo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "214-215"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza Shore 85–100",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 214
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "alta resistenza a usura e abrasione; più durevole del marmo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 215
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida fino a una finitura simile al vetro; ogni pezzo è unico",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 215
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "caro da estrarre e lavorare",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 214
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Resiste molto all’usura {{c:lefteri:214}}.",
+  "Si lucida fino a una finitura vetrosa {{c:lefteri:214}}.",
+  "Dura più del marmo {{c:lefteri:214}}."
+ ],
+ "contro": [
+  "È caro da estrarre e lavorare {{c:lefteri:214}}.",
+  "La produzione ha molti scarti {{c:lefteri:214}}."
+ ],
+ "applicazioni": [
+  "Pavimenti, piani di cucina e lapidi; essendo piano e difficile da danneggiare, in meccanica serve come piano di riferimento per le misure. Si usa anche per dissuasori stradali e altri elementi architettonici {{c:lefteri:215}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "taglio a mano"
+   },
+   {
+    "nome": "sabbiatura",
+    "gemello": "sabbiatura"
+   },
+   {
+    "nome": "taglio CNC",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "taglio a getto d’acqua",
+    "gemello": "taglio-getto-acqua"
+   }
+  ],
+  "fonte": "{{c:lefteri:214}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si estrae in vari paesi, tra cui Regno Unito, parte della Scandinavia, Sudafrica e Brasile {{c:lefteri:215}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Essendo così duro, nella produzione si scarta molto e se ne vende solo una piccola parte: estrarlo e lavorarlo costa caro {{c:lefteri:214}}.",
+  "**Sostenibilità.** È una risorsa non rinnovabile, e le cave a cielo aperto possono inquinare aria, suolo e acqua. Si cerca di ridurre gli scarti in cava e in lavorazione, e sempre più aziende offrono il riciclo {{c:lefteri:214}}."
+ ],
+ "famiglia": "Pietra naturale, che qui sta tra i ceramici tradizionali {{c:lefteri:214}}."
+}

@@ -1,0 +1,23 @@
+{
+ "tipo": "servizio",
+ "slug": "bibliografia",
+ "titolo": "Bibliografia",
+ "descrizione": "I due libri da cui vengono i contenuti del sito.",
+ "sintesi": "Tutti i contenuti del sito vengono da due libri; ogni pagina li riporta nel piede {{c:lefteri:11}} {{c:delcurto:2}}.",
+ "voci": [
+  {
+   "libro": "lefteri",
+   "paragrafi": [
+    "Dà la struttura del sito: le tre sezioni per origine dei materiali, le sottocategorie e le schede, con le informazioni chiave su ciascuno degli oltre cento materiali {{c:lefteri:11}}.",
+    "Chi vuole andare oltre trova alla fine del libro un elenco di letture consigliate e di siti web {{c:lefteri:246-248}}."
+   ]
+  },
+  {
+   "libro": "delcurto",
+   "paragrafi": [
+    "Integra le schede con le proprietà misurate, le tabelle di confronto e i capitoli di base: struttura, proprietà, sollecitazioni, dimensionamento, durabilità, sostenibilità e unità di misura {{c:delcurto:2}}.",
+    "La bibliografia completa del libro è alle pagine 416–418 {{c:delcurto:416-418}}."
+   ]
+  }
+ ]
+}

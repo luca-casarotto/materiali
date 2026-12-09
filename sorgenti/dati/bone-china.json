@@ -1,0 +1,230 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 203) indica una cottura a biscotto «at around 1200ºC» e a p. 202 dice che la bone china cuoce a temperature più basse della porcellana: per la porcellana non dà un valore. Le temperature di cottura del Del Curto (p. 179) sono nel §8.4.2, escluso."
+ ],
+ "slug": "bone-china",
+ "nome": "Porcellana bone china",
+ "sigla": "",
+ "nomeOriginale": "Bone China",
+ "sintesi": "Una ceramica bianca, dura e traslucida, fatta per metà di cenere d’ossa: così resistente da poter essere colata in pareti sottilissime {{c:lefteri:202}}.",
+ "inBreve": [
+  "La resistenza di un materiale decide le forme che se ne possono ricavare. La bone china è così resistente che si forma in sezioni sottili e delicate, con un’eleganza che richiama l’immagine raffinata del tè servito in salotto {{c:lefteri:202}}.",
+  "Curiosamente nasce in parte da un sottoprodotto dell’industria alimentare: metà dell’impasto è cenere d’ossa (fosfato di calcio), il resto è per un quarto {{t:caolino|argilla bianca e pura, detta anche china clay, usata per le ceramiche bianche di qualità}} e per un quarto quarzo {{c:lefteri:202}}.",
+  "La mise a punto un vasaio inglese nel Settecento, cercando di imitare la porcellana cinese, prodotta da oltre mille anni. Sono entrambe dure, bianche e traslucide, ma sono materiali diversi e si lavorano in modo diverso: la bone china, per esempio, cuoce a temperature più basse della {{l:porcellana|porcellana}} {{c:lefteri:202}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Appartiene alle ceramiche {{t:vetrificate|ceramiche che contengono vetro: sono compatte, poco porose e trattengono i liquidi anche senza smalto}}, cioè che contengono vetro. Il caolino le dà durezza, e per questo si ottengono sezioni sottili e dettagli fini; la natura vetrosa la rende resistente all’umidità {{c:lefteri:202}}.",
+   "È bianca, ma di un bianco leggermente più caldo, quasi crema, rispetto alla porcellana; entrambe sono traslucide {{c:lefteri:202}}.",
+   "Il caolino è il tipo di argilla impiegato per le ceramiche bianche di qualità migliore, perché dà al materiale un aspetto bianco, traslucido e vetroso {{c:delcurto:181}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Di che cosa è fatta la bone china",
+   "unita": "% dell’impasto",
+   "didascalia": "Composizione dell’impasto: metà cenere d’ossa, un quarto caolino e un quarto quarzo {{c:lefteri:202}}.",
+   "voci": [
+    {
+     "nome": "Cenere d’ossa",
+     "valore": {
+      "v": "50",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 202
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Caolino",
+     "valore": {
+      "v": "25",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 202
+      }
+     }
+    },
+    {
+     "nome": "Quarzo",
+     "valore": {
+      "v": "25",
+      "u": "%",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 202
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "non porosa",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta: permette sezioni sottili",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "meno fragile della porcellana",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "buona resistenza elettrica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza chimica; vetrosa, quindi resiste all’acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "traslucida, più bianca della porcellana",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "cara rispetto agli altri ceramici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 203
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   },
+   "perIlProgetto": "Pesano le materie prime, la cottura che richiede temperature molto precise e la cura della produzione {{c:lefteri:203}}."
+  }
+ ],
+ "pro": [
+  "È molto resistente e dura {{c:lefteri:202}}.",
+  "Resiste all’acqua {{c:lefteri:202}}.",
+  "Ha un’eccellente resistenza chimica {{c:lefteri:202}}.",
+  "Si forma in sezioni molto sottili {{c:lefteri:202}}."
+ ],
+ "contro": [
+  "Costa relativamente molto {{c:lefteri:202}}.",
+  "Non è riciclabile {{c:lefteri:202}}.",
+  "Produrla richiede molta energia {{c:lefteri:202}}."
+ ],
+ "applicazioni": [
+  "È una ceramica inglese di pregio, usata soprattutto per il servizio da tavola {{c:lefteri:203}}.",
+  "Il caolino, suo ingrediente, serve anche per varie porcellane, come polvere abrasiva, materiale refrattario, isolante elettrico, pigmento per vernici e riempitivo delle plastiche stampate, dove riduce l’assorbimento di umidità. La porcellana vetrosa si usa per i sanitari, perché non assorbe acqua {{c:lefteri:203}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "calibratura (jiggering e jollying)"
+   },
+   {
+    "nome": "pressatura",
+    "gemello": "pressatura-ceramica"
+   }
+  ],
+  "fonte": "{{c:lefteri:202}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il caolino si estrae in diverse zone del Regno Unito, in particolare in Cornovaglia, e in Francia a Limoges; Stoke-on-Trent, in Inghilterra, è la patria di molti prodotti ceramici {{c:lefteri:203}}. Una pietra derivata è la pietra di Cornovaglia, meno decomposta del caolino e ricca di feldspato, usata come fondente {{c:lefteri:202}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: rispetto agli altri ceramici è cara {{c:lefteri:203}}.",
+  "**Sostenibilità.** Essendo inerte, la ceramica non si degrada. Per ottenerla serve una reazione chimica irreversibile: a differenza dei termoplastici non si può rifondere e rimodellare, quindi non si ricicla in senso stretto, ma frantumata diventa riempitivo e ghiaia per usi industriali. Il problema principale è il gran calore della cottura, spesso ripetuta una seconda volta per lo smalto {{c:lefteri:202}}."
+ ],
+ "famiglia": "Ceramici tradizionali, ceramiche bianche {{c:delcurto:181}}."
+}

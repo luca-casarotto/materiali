@@ -1,0 +1,190 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non parla di canna da zucchero: la sua colonna è n.d. Il valore di 734.006.000 t riguarda il solo Brasile, non la produzione mondiale (p. 87)."
+ ],
+ "slug": "canna-zucchero",
+ "nome": "Canna da zucchero",
+ "sigla": "",
+ "nomeOriginale": "Sugarcane",
+ "sintesi": "La coltura più grande del mondo: dallo zucchero si possono stampare oggetti che tornano alla terra, e la bagassa diventa carta e mobili {{c:lefteri:86}} {{c:lefteri:87}}.",
+ "inBreve": [
+  "Lo zucchero è l’estratto evaporato e cristallizzato del fusto della canna. È una fonte importante di biocarburanti, ma non sembra un punto di partenza per il design. Il designer Emiliano Godoy, studiando al Pratt Institute di Brooklyn nel 2003, ne vide il potenziale per prodotti temporanei {{c:lefteri:86}}.",
+  "Cresciuto a Città del Messico, si ispirò alla calaverita de azúcar, il teschio di zucchero del Giorno dei Morti: zucchero, cremor tartaro e acqua quanto basta per la consistenza della sabbia bagnata, stampati a forma di teschio e lasciati come offerta ai defunti. Godoy legò questo rito al pensiero “dalla culla alla culla” di William McDonough e Michael Braungart {{c:lefteri:86}}.",
+  "I suoi prodotti, tra cui un tee da golf, piattelli per il tiro, un portacandele e una lampada, sono fatti quasi solo di zucchero: buttati via, tornano alla terra come “nutriente biologico”. Così non servono nemmeno i sistemi di raccolta dei rifiuti, che a loro volta consumano risorse {{c:lefteri:86}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "È abbondante, si rinnova in fretta, è compostabile e dura poco {{c:lefteri:87}}.",
+   "I fusti si schiacciano per estrarne il succo, che si concentra con la bollitura, si cristallizza e si chiarifica. I prodotti di Godoy sono fatti con una forma di stampaggio a compressione {{c:lefteri:86}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanta canna si produce",
+   "unita": "t",
+   "scalaLog": true,
+   "didascalia": "Produzione del 2011 in Brasile, primo produttore mondiale sia di canna da zucchero sia di arance, secondo la FAO {{c:lefteri:87}}. La scala è logaritmica.",
+   "voci": [
+    {
+     "nome": "Canna da zucchero",
+     "valore": {
+      "v": "734.006.000",
+      "u": "t",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 87
+      }
+     },
+     "numero": 734006000,
+     "evidenzia": true
+    },
+    {
+     "nome": "Arance",
+     "valore": {
+      "v": "19.000.000",
+      "u": "t",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 87
+      }
+     },
+     "numero": 19000000
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "vita breve; biodegradabile al 100%",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "86-87"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "relativamente economica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 87
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È versatile {{c:lefteri:86}}.",
+  "È molto abbondante {{c:lefteri:86}}.",
+  "È biodegradabile al 100% {{c:lefteri:86}}."
+ ],
+ "contro": [
+  "Dura poco {{c:lefteri:86}}."
+ ],
+ "applicazioni": [
+  "L’uso principale è il saccarosio, ma se ne ricavano altri prodotti. Per il designer è utile la bagassa, la fibra legnosa che resta della canna, usata per polpa e prodotti di carta; sempre più importante è l’etanolo, sottoprodotto dello zucchero e uno dei principali biocarburanti {{c:lefteri:87}}. Le fibre di bagassa servono anche per i mobili {{c:lefteri:86}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "polpa di bagassa",
+    "gemello": "polpa-carta"
+   }
+  ],
+  "fonte": "{{c:lefteri:86}} {{c:lefteri:87}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si coltiva in piantagioni a Cuba, in Indonesia, in Sud America, alle Hawaii e in alcuni stati del sud degli Stati Uniti. Per la FAO è la coltura più grande del mondo: nel 2011 il solo Brasile, primo produttore, ne ha prodotte circa 734 milioni di tonnellate, contro 19 milioni di tonnellate di arance {{c:lefteri:87}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: è relativamente economica {{c:lefteri:87}}.",
+  "**Sostenibilità.** Con prodotti durevoli e non durevoli biodegradabili al 100%, lo smaltimento entra nel progetto: ogni prodotto prima o poi si butta, e non servono recupero e stoccaggio dei rifiuti. La canna è anche tra le piante più efficienti come fonte di biocarburante {{c:lefteri:86}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

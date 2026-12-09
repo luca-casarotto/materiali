@@ -1,0 +1,160 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "fibre",
+ "titolo": "Fibre",
+ "originale": "Grown — Fibre",
+ "descrizione": "Sei fibre naturali, dalla fibra di cocco alla cellulosa batterica.",
+ "sintesi": "Sei materiali fibrosi di origine vegetale o animale, alcuni comuni come la cellulosa, altri ancora sperimentali {{c:lefteri:50-61}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa le accomuna",
+   "paragrafi": [
+    "Sono materiali rinnovabili e spesso compostabili: la {{l:fibra-cocco|fibra di cocco}} e il {{l:crine|crine}} si possono compostare, la {{l:cellulosa-batterica|cellulosa batterica}} è compostabile e non tossica {{c:lefteri:51}} {{c:lefteri:55}} {{c:lefteri:61}}.",
+    "Per la struttura aperta lasciano passare l’aria e isolano dal rumore: è il caso della fibra di cocco e del crine {{c:lefteri:51}} {{c:lefteri:55}}. Il legno stesso è la materia prima della pasta di {{l:cellulosa|cellulosa}} e della carta {{c:delcurto:226}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le sei schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:50-61}}."
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Caratteri, costo e disponibilità",
+   "colonne": [
+    "Materiale",
+    "Caratteri principali",
+    "Costo o disponibilità"
+   ],
+   "righe": [
+    {
+     "slug": "fibra-cocco",
+     "nome": "Fibra di cocco",
+     "celle": [
+      {
+       "v": "compostabile, isola dal rumore, molto tenace",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 51
+       }
+      },
+      {
+       "v": "scarto dell’industria dell’olio di cocco, facile da trovare; prezzo variabile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 51
+       }
+      }
+     ]
+    },
+    {
+     "slug": "corteccia",
+     "nome": "Corteccia",
+     "celle": [
+      {
+       "v": "organica, resistente all’abrasione e all’acqua, ogni pezzo è unico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 53
+       }
+      },
+      {
+       "v": "21",
+       "u": "£/m²",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 53
+       }
+      }
+     ]
+    },
+    {
+     "slug": "crine",
+     "nome": "Crine",
+     "celle": [
+      {
+       "v": "compostabile, ammortizza urti e vibrazioni, antistatico",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 55
+       }
+      },
+      {
+       "v": "prezzo moderato",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 55
+       }
+      }
+     ]
+    },
+    {
+     "slug": "cellulosa",
+     "nome": "Cellulosa",
+     "celle": [
+      {
+       "v": "molto diffusa",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 57
+       }
+      },
+      {
+       "v": "relativamente economica",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 57
+       }
+      }
+     ]
+    },
+    {
+     "slug": "seta",
+     "nome": "Seta",
+     "celle": [
+      {
+       "v": "alto rapporto resistenza/peso, biodegradabile, biocompatibile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 59
+       }
+      },
+      {
+       "v": "gli usi descritti sono ancora in fase di ricerca",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 59
+       }
+      }
+     ]
+    },
+    {
+     "slug": "cellulosa-batterica",
+     "nome": "Cellulosa batterica",
+     "celle": [
+      {
+       "v": "non tossica, compostabile, antimicrobica",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 61
+       }
+      },
+      {
+       "v": "in sviluppo, non ancora in commercio",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 61
+       }
+      }
+     ]
+    }
+   ],
+   "note": [
+    "Il prezzo della corteccia è al metro quadrato, per un tessuto venduto in fogli di circa 2 × 3 m e spesso da 0,5 a 2 mm {{c:lefteri:53}}."
+   ]
+  }
+ ]
+}

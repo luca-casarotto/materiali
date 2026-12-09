@@ -1,0 +1,261 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri elenca tra le doti anche «flexibility», «elongation at break» e «volume resistance» (p. 138), senza valori e in contrasto con la durezza descritta: non sono riportate.",
+  "Il Del Curto non tratta l’urea-formaldeide: la sua colonna è n.d."
+ ],
+ "slug": "urea-formaldeide",
+ "nome": "Urea-formaldeide",
+ "sigla": "UF",
+ "nomeOriginale": "UF (Urea Formaldehyde)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Un termoindurente pesante, solido e caldo al tatto, più colorabile della bachelite: dagli interruttori ai sedili del WC, fino alle colle dell’MDF {{c:lefteri:138}} {{c:lefteri:139}}.",
+ "inBreve": [
+  "Solidità, calore al tatto e alta densità riassumono l’urea-formaldeide. L’urea, una sostanza ricca d’azoto presente nell’urina, si condensa con la formaldeide per ottenere un composto plastico {{c:lefteri:138}}.",
+  "Come termoindurente fu uno dei primi materiali a fare concorrenza alla bachelite, perché a differenza di questa si poteva stampare in molti più colori. Pesante, con una sensazione solida, dà un’impressione di valore {{c:lefteri:138}}.",
+  "Il sedile WC dell’immagine, di Celmac, la usa per la durata e la resistenza e perché ha qualità igieniche naturali {{c:lefteri:138}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Una parte del processo dà un liquido solubile in acqua, usato in adesivi e rivestimenti, soprattutto per i pannelli di legno pressato come l’MDF; l’ultima parte dà una resina da stampaggio resistente all’acqua e agli agenti chimici {{c:lefteri:138}}.",
+   "Tra le sue doti ci sono un’alta resistenza a trazione, una buona resistenza alla deformazione col calore, un basso assorbimento d’acqua e un’alta durezza superficiale {{c:lefteri:138}}.",
+   "Come composto da stampaggio si stampa di solito a compressione; a iniezione solo in parte, di solito con cariche {{c:lefteri:138}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dall’urea alla resina",
+   "didascalia": "Le fasi del processo e i due prodotti che ne escono {{c:lefteri:138}}.",
+   "evidenzia": 3,
+   "passi": [
+    {
+     "titolo": "Urea e formaldeide",
+     "testo": "si condensano insieme"
+    },
+    {
+     "titolo": "Liquido idrosolubile",
+     "testo": "adesivi e rivestimenti, come per l’MDF"
+    },
+    {
+     "titolo": "Resina da stampaggio",
+     "testo": "resiste all’acqua e agli agenti chimici"
+    },
+    {
+     "titolo": "Stampaggio a compressione",
+     "testo": "a iniezione solo in parte, con cariche"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 138
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta resistenza a trazione; durezza eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "138-139"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "resistenza al calore eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 139
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "calda al tatto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "138-139"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "non si macchia; assorbe poca acqua",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "138-139"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si colora facilmente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 139
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "0,64",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 139
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 139
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "noteProprieta": [
+  "È un ottimo isolante elettrico {{c:lefteri:139}}."
+ ],
+ "pro": [
+  "Resiste bene agli agenti chimici, alle macchie e al calore {{c:lefteri:138}}.",
+  "È dura e resistente {{c:lefteri:138}}.",
+  "Prende bene il colore {{c:lefteri:138}}.",
+  "È conveniente {{c:lefteri:138}}."
+ ],
+ "contro": [
+  "Non si ricicla {{c:lefteri:138}}.",
+  "In alcuni usi può liberare formaldeide nell’aria e causare problemi di salute {{c:lefteri:138}}."
+ ],
+ "applicazioni": [
+  "Placche di interruttori, scatole di derivazione, sedili WC, tappi e chiusure dei flaconi di profumo, bottoni, adesivi e pomoli. Espansa isola le intercapedini degli edifici; si usa molto nei laminati decorativi {{c:lefteri:139}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "stampaggio a iniezione con cariche",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "espansione"
+   }
+  ],
+  "fonte": "{{c:lefteri:138}} {{c:lefteri:139}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori {{c:lefteri:139}}.",
+  "**Costo.** Bassa rispetto a termoindurenti simili come la melammina: 0,84 €/kg {{c:lefteri:139}}.",
+  "**Sostenibilità.** Come tutti i termoindurenti non si può rifondere né riformare, quindi non si ricicla in modo convenzionale. In passato gli isolamenti a schiuma di urea-formaldeide nelle intercapedini liberavano formaldeide nell’aria e causavano problemi di salute; oggi si usano al loro posto la {{l:melammina|melammina-formaldeide}} e altri isolanti di urea-formaldeide a basse emissioni {{c:lefteri:138}}."
+ ],
+ "famiglia": "Polimeri termoindurenti {{c:lefteri:138}}."
+}

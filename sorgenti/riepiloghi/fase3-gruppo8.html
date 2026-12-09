@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 8</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 8 · aggiornato il 9 dicembre 2026</p>
+<h1>Gruppo 8 pronto: ultimi vegetali e primi polimeri tecnici (125 di 139)</h1>
+<p>Ho scritto <strong>15 schede</strong>: gli 8 materiali vegetali rimasti (Lefteri pp. 80–95) e i primi 7 polimeri tecnici (pp. 98–111). Dal Del Curto vengono i dati di gomma naturale e poliisoprene (pp. 30–46, 275–278), dell’ABS (pp. 302–304), dei laminati melamminici (pp. 332–333) e, per gli LCP, della fibra aramidica (p. 320) e dei cristalli liquidi (pp. 381, 383).</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; nei testi non compaiono £, marcatori non risolti o nomi dei libri.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 125 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 125 costruite.</p>
+<div class="figs">
+<div><b>3339</b><small>valori, ciascuno con libro e pagina (erano 2942)</small></div>
+<div><b>1334</b><small>valori «n.d.» (erano 1079)</small></div>
+<div><b>29</b><small>conflitti: 2 nuovi, entrambi nel lattice</small></div>
+<div><b>138</b><small>dubbi sulle fonti, 24 nuovi</small></div>
+<div><b>82</b><small>termini spiegati: vulcanizzazione e polimero tenacizzato sono nuovi</small></div>
+<div><b>17</b><small>schemi nuovi: 6 sequenze di fasi, 6 riquadri a due colonne, 3 grafici, 2 scale di temperatura</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 15 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella: 10 righe per i vegetali, 15 per i polimeri, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Schema</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Paglia di grano</strong></td><td data-l="Schema">pannelli da scarti di legno o agricoli</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Fibre di carota</strong></td><td data-l="Schema">dalla carota al composito</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Micelio</strong></td><td data-l="Schema">un imballaggio che cresce</td><td data-l="n.d.">12/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Canna da zucchero</strong></td><td data-l="Schema">produzione in Brasile, canna e arance</td><td data-l="n.d.">18/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Buccia d’arancia</strong></td><td data-l="Schema">dallo scarto al materiale</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>PLA</strong></td><td data-l="Schema">dall’amido al PLA</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">solo nel cap. 17, escluso</td></tr>
+<tr><td data-l="Scheda"><strong>Olio di ricino</strong></td><td data-l="Schema">lavorazioni e altri usi (due colonne)</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Lattice</strong></td><td data-l="Schema">allungamento a rottura; scala delle temperature</td><td data-l="n.d.">10/30</td><td data-l="Del Curto">gomma naturale, Tabb. 3.2–3.6, pp. 30–46; elastomeri e Tab. 13.3, pp. 275–278</td></tr>
+<tr><td data-l="Scheda"><strong>ABS</strong></td><td data-l="Schema">due fasi; scala delle temperature</td><td data-l="n.d.">15/30</td><td data-l="Del Curto">miscela SAN/PB, pp. 302–304</td></tr>
+<tr><td data-l="Scheda"><strong>ASA</strong></td><td data-l="Schema">ABS e ASA (due colonne)</td><td data-l="n.d.">22/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Acetato di cellulosa</strong></td><td data-l="Schema">la famiglia dei cellulosici</td><td data-l="n.d.">22/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>EVA</strong></td><td data-l="Schema">più vinilacetato, più morbido</td><td data-l="n.d.">20/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Resine ionomeriche</strong></td><td data-l="Schema">urti e limpidezza (due colonne)</td><td data-l="n.d.">24/30</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>LCP</strong></td><td data-l="Schema">resistenza della fibra aramidica</td><td data-l="n.d.">19/30</td><td data-l="Del Curto">fibra aramidica, Tab. 15.2, p. 320; cristalli liquidi, pp. 381, 383</td></tr>
+<tr><td data-l="Scheda"><strong>Melammina-formaldeide</strong></td><td data-l="Schema">un laminato per pavimenti, strato per strato</td><td data-l="n.d.">18/30</td><td data-l="Del Curto">laminati, pp. 332–333</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Prezzi.</strong> I prezzi al kg in sterline sono convertiti in automatico; nei testi li ho scritti in euro: ABS 2,48, ASA 4,96, acetato di cellulosa 2,61–3,92, EVA 1,96, ionomeri 2,61, melammina 1,57 €/kg. Non ho riportato i prezzi che non si confrontano con gli altri: la paglia ha solo il prezzo di un pannello intero, il lattice solo prezzi del 2009 e del 2011.</li>
+<li><strong>Rattan, scheda già approvata.</strong> Per coerenza con il lattice ho tolto dal rattan il prezzo di metà anni Novanta (circa 3,26 €/kg), che avevi visto nel gruppo 7. Ora la scheda dice che il prezzo oscilla con i raccolti, e il valore tolto è nei dubbi. Dimmi se preferisci rimetterlo.</li>
+<li><strong>Lattice come polimero.</strong> Ha la tabella dei polimeri (15 righe), perché il Del Curto dà Tg, temperatura d’impiego e resistenze chimiche della gomma naturale. Ho controllato la Tab. 13.3 sull’immagine della pagina: la colonna del prezzo è quella giusta.</li>
+<li><strong>Polimeri senza Del Curto.</strong> ASA, acetato di cellulosa, EVA e ionomeri non sono nel Del Curto: le colonne sono n.d. e non hanno la scala delle temperature, che usa solo i valori della tabella.</li>
+<li><strong>Processi.</strong> «Si lavora con…» collega il sito gemello dove la pagina tratta lo stesso processo. Estrusione, calandratura, colata del lattice e filatura delle fibre non hanno una pagina corrispondente, quindi restano senza collegamento.</li>
+<li><strong>Una correzione dal gruppo 7.</strong> Il piccolo aiuto che scrive i valori trasformava una nota testuale in lettere sparse. Era già corretto e rigenerato; qui non ha dato problemi.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Il controllo sul Lefteri trova tutti i numeri delle schede nuove. Quello sul Del Curto ne trova 50 su 51: l’unico assente è descritto al punto 1 qui sotto.</li>
+<li>Ho controllato sull’immagine della pagina la Tab. 13.3 (p. 278), la figura dell’ABS (p. 303), la Tab. 15.2 (p. 320) e la p. 270.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>ABS, 90 °C calcolati.</strong> Il Del Curto non scrive la temperatura massima come numero, ma dà la regola «Tg del SAN − 20 °C» e la Tg di 110 °C. Ho scritto 90 °C con una nota che lo dice, come avevo fatto per il PMMA.</li>
+<li><strong>LCP e Kevlar.</strong> Per gli LCP il piano non prevedeva dati del Del Curto. Il Lefteri dice che il Kevlar è un LCP solido, e il Del Curto dà i valori della fibra aramidica (kevlar). Ho usato solo densità, modulo e resistenza, con una nota. Dimmi se preferisci lasciare la colonna n.d.</li>
+<li><strong>Lattice, due tabelle diverse.</strong> Il Del Curto dà per la gomma naturale 85 °C e 0,90 €/kg in una tabella, 100 °C e 1,10 €/kg nell’altra, quella del poliisoprene. Le ho mostrate entrambe come conflitto, senza fare medie.</li>
+<li><strong>EVA, citazione assente.</strong> Il piano indicava l’EVA a p. 270 del Del Curto, ma la pagina parla del PVC. La colonna è n.d.</li>
+<li><strong>Errori nel Lefteri non riportati.</strong> Gli scarti di agrumi stimati in «95,000,000,000 tonnes», più delle arance prodotte (p. 88); l’olio di ricino ricavato dallo sciroppo d’acero (p. 94); l’EVA chiamato «copoliestere» (p. 104); la melammina confrontata con gli «altri termoplastici» (p. 110). L’ASA è messo tra i poliacrilati a p. 100 e tra gli stireni a p. 142.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Restano 14 pagine, tutte polimeri tecnici: PA, PBT, PC, PEEK, resina fenolica, PCL, POM, PPSU, PS, PTFE, silicone, SMMA, TPE e urea-formaldeide (Lefteri pp. 112–139). Per il <strong>gruppo 9</strong> le propongo tutte insieme, così la Fase 3 si chiude.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<125)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

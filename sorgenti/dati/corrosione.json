@@ -1,0 +1,220 @@
+{
+ "tipo": "approfondimento",
+ "slug": "corrosione",
+ "titolo": "Corrosione e durabilità",
+ "descrizione": "Come materiale, ambiente, forma e tempo decidono quanto dura un oggetto, e come si previene la corrosione dei metalli.",
+ "sintesi": "La durabilità è la capacità di un oggetto di conservare le sue funzioni nel tempo, in un certo ambiente; per i metalli il nemico principale è la corrosione {{c:delcurto:157}} {{c:delcurto:159}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Materiale, ambiente, geometria, tempo",
+   "paragrafi": [
+    "Un oggetto si può descrivere con quattro gruppi di attributi: il materiale, l’ambiente, la geometria e il tempo. Le resistenze del materiale e le sollecitazioni dell’ambiente non dipendono dalla forma, ma i loro effetti sì: una colonna può essere d’{{l:acciaio|acciaio}}, di legno o di plastica, purché la sezione cresca per reggere lo stesso carico {{c:delcurto:156}}.",
+    "Un esempio antico: i Romani rivestivano con lamierini di piombo i chiodi di ferro delle navi. Il piombo resiste bene al mare ed è così deformabile da poter essere applicato martellandolo a freddo {{c:delcurto:156}}.",
+    "La durabilità dipende quindi dal materiale, dall’ambiente e dalla geometria. Nel design conta anche l’aspetto: un inestetismo richiede la trasformazione di pochissimo materiale e arriva molto prima di un guasto {{c:delcurto:157}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Tre tipi di sollecitazione",
+   "voci": [
+    {
+     "nome": "Fisiche",
+     "paragrafi": [
+      "Il sole che scalda un oggetto, le dilatazioni con il caldo e il freddo, la corrente che scalda un filamento di tungsteno fino a fargli emettere luce, una calamita che attira l’acciaio {{c:delcurto:157}}."
+     ]
+    },
+    {
+     "nome": "Meccaniche",
+     "paragrafi": [
+      "Un peso o il vento che piegano o rompono un pezzo, lo sfregamento con particelle dure che consuma una superficie {{c:delcurto:158}}."
+     ]
+    },
+    {
+     "nome": "Chimiche",
+     "paragrafi": [
+      "Un solvente che scioglie un materiale, l’ossidazione, la corrosione dei metalli {{c:delcurto:158}}.",
+      "Attenzione alle combinazioni: calore e chimica, luce e chimica, carico e ambiente. Nella {{t:tensocorrosione|rottura provocata dall’azione contemporanea di un carico e di un ambiente aggressivo, ciascuno dei quali da solo sarebbe poco critico}} cedono anche cavi d’acciaio che avevano superato le prove meccaniche {{c:delcurto:158}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Il punto debole di ogni classe",
+   "voci": [
+    {
+     "nome": "Ceramici e vetri",
+     "paragrafi": [
+      "Stabili chimicamente, perché i loro elementi sono già combinati con l’ossigeno; resistono a compressione anche ad alta temperatura. Soffrono gli urti e gli sbalzi termici {{c:delcurto:158}}."
+     ]
+    },
+    {
+     "nome": "Polimeri",
+     "paragrafi": [
+      "Inerti a temperatura ambiente, ma luce e calore li ossidano: possono ingiallire e diventare fragili. Alcuni bruciano facilmente producendo fumi {{c:delcurto:158-159}}."
+     ]
+    },
+    {
+     "nome": "Metalli",
+     "paragrafi": [
+      "Resistenti meccanicamente, ma in presenza di ossigeno e acqua si corrodono {{c:delcurto:159}}."
+     ]
+    },
+    {
+     "nome": "Compositi",
+     "paragrafi": [
+      "Dipendono dalla matrice, dal rinforzo, dalle loro quantità e da come aderiscono: l’interfaccia tra i due è spesso il punto debole. Alcuni hanno proprietà diverse a seconda della direzione {{c:delcurto:159}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Come si corrode un metallo",
+   "paragrafi": [
+    "La corrosione dei metalli in atmosfera richiede metallo, ossigeno e acqua allo stato liquido. L’ossigeno è circa il 20% dell’aria; ciò che fa la differenza è quanto a lungo la superficie resta bagnata, il {{t:tempo di bagnamento|tempo in cui una superficie resta a contatto con l’acqua; dipende dal clima e dalla forma e dalla massa dell’oggetto}} {{c:delcurto:159}}.",
+    "La corrosione aumenta con l’umidità e con l’escursione tra notte e giorno. Conta anche la massa: dopo una notte fredda una lamiera sottile resta bagnata di rugiada per poche ore, mentre una trave massiccia è ancora umida a mezzogiorno. Le superfici piane e concave trattengono l’acqua, come una vasca; quelle inclinate e convesse la lasciano scorrere, come un ombrello {{c:delcurto:160}}.",
+    "I prodotti di corrosione possono proteggere oppure no. La ruggine non protegge l’acciaio; lo strato opaco dello {{l:zinco|zinco}} e la pellicola sottile e trasparente dell’{{l:acciaio-inox|acciaio inossidabile}} invece rallentano o bloccano il degrado: è la {{t:passivazione|formazione sul metallo di uno strato di prodotti di corrosione che lo protegge e ne rallenta o blocca il degrado}} {{c:delcurto:160}}.",
+    "A volte la patina è voluta: quella verde del {{l:rame|rame}} sui tetti è apprezzata, l’{{l:alluminio|alluminio}} anodizzato ha uno strato protettivo creato apposta, il {{l:titanio|titanio}} anodizzato si colora a scopo decorativo {{c:delcurto:160-161}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Forme di corrosione",
+   "intro": [
+    "La corrosione si legge sulla superficie, guardando quanto è estesa, e nella sezione, guardando quanto è profonda. Le forme piccole e penetranti sono le più insidiose, perché si vedono poco e vanno in profondità {{c:delcurto:161}}."
+   ],
+   "voci": [
+    {
+     "nome": "Generalizzata",
+     "paragrafi": [
+      "Il metallo si consuma in modo uniforme su tutta la superficie, senza prodotti protettivi. È tipica dell’acciaio al carbonio in acqua dolce o di mare: una rondella zincata, dopo 10 anni in atmosfera marina, aveva perso lo zinco ed era coperta di ruggine {{c:delcurto:161-162}}."
+     ]
+    },
+    {
+     "nome": "Localizzata",
+     "paragrafi": [
+      "Colpisce i metalli che si passivano, quando ambienti con cloruri, come l’acqua salata, rompono la pellicola protettiva in alcuni punti {{c:delcurto:162}}.",
+      "L’acciaio inossidabile 18/8 di pentole e posate (18% di cromo, 8% di nichel) può mostrare minuscoli punti neri sul fondo della pentola della pasta {{c:delcurto:162}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Scegliere il metallo",
+   "intro": [
+    "Il primo modo di prevenire la corrosione è usare un metallo adatto all’ambiente. Lo stesso sistema di protezione può funzionare in un caso e fallire in un altro apparentemente simile {{c:delcurto:162-163}}."
+   ],
+   "voci": [
+    {
+     "nome": "Oro",
+     "paragrafi": [
+      "L’unico metallo che non si ossida negli ambienti naturali; per questo si usa anche nei contatti elettrici delle apparecchiature elettroniche più delicate. Platino, rodio e argento resistono molto bene, ma l’argento annerisce all’aria {{c:delcurto:163}}."
+     ]
+    },
+    {
+     "nome": "Rame e leghe",
+     "paragrafi": [
+      "Formano prodotti protettivi e resistono anche in atmosfera marina. La patina verde può richiedere anni; l’aspetto metallico originale degli ottoni si mantiene solo lucidando spesso {{c:delcurto:163}}."
+     ]
+    },
+    {
+     "nome": "Titanio",
+     "paragrafi": [
+      "Si copre da solo di una pellicola di pochi nanometri, trasparente e incolore, che lo protegge molto bene {{c:delcurto:163}}."
+     ]
+    },
+    {
+     "nome": "Acciai inossidabili",
+     "paragrafi": [
+      "Gli austenitici (AISI 304 e 316) resistono bene grazie alla passivazione, i ferritici meno; con i cloruri possono corrodersi in punti localizzati {{c:delcurto:164}}."
+     ],
+     "progetto": "Nell’oggettistica si usano anche perché mantengono il loro aspetto e riducono la manutenzione {{c:delcurto:164}}."
+    },
+    {
+     "nome": "Alluminio",
+     "paragrafi": [
+      "Si passiva e resiste bene in atmosfera, ma con i cloruri può corrodersi localmente e macchiarsi: per questo si vernicia o si anodizza {{c:delcurto:164}}."
+     ]
+    },
+    {
+     "nome": "Zinco",
+     "paragrafi": [
+      "Resiste meno dei precedenti ma più dell’acciaio al carbonio. Ha scarse proprietà meccaniche e si usa come rivestimento dell’acciaio, che protegge {{c:delcurto:164}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Quanto dura uno strato di zinco",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 165
+   },
+   "intro": [
+    "Gli inquinanti accelerano molto la corrosione dello zinco. Durata indicativa di un rivestimento spesso 25–30 µm in atmosfera {{c:delcurto:165}}."
+   ],
+   "colonne": [
+    "Ambiente",
+    "Durata del rivestimento"
+   ],
+   "righe": [
+    [
+     "Rurale, non inquinato e secco",
+     "oltre 100 anni"
+    ],
+    [
+     "Rurale ma umido",
+     "oltre 20 anni"
+    ],
+    [
+     "Marino o industriale, molto umido",
+     "anche meno di 5 anni"
+    ]
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Progettare la forma",
+   "voci": [
+    {
+     "nome": "Niente metalli diversi a contatto",
+     "paragrafi": [
+      "Due metalli diversi collegati elettricamente formano un {{t:accoppiamento galvanico|contatto tra due metalli diversi che fa corrodere più in fretta uno dei due}}. In atmosfera l’effetto riguarda pochi millimetri attorno al contatto, ma in altri ambienti può mettere fuori uso il pezzo: un chiodo d’acciaio in una lastra di rame si corrode, uno in lega di rame no {{c:delcurto:165}}."
+     ]
+    },
+    {
+     "nome": "Far scorrere l’acqua",
+     "paragrafi": [
+      "Fori di drenaggio dove l’acqua può ristagnare e superfici inclinate {{c:delcurto:165}}."
+     ]
+    },
+    {
+     "nome": "Saldature di testa",
+     "paragrafi": [
+      "Ben eseguite non lasciano fessure. Le saldature a punti o discontinue vanno evitate: nelle fessure l’acqua condensa {{c:delcurto:165-166}}."
+     ]
+    },
+    {
+     "nome": "Forme semplici e accessibili",
+     "paragrafi": [
+      "Superfici lisce, senza spigoli vivi, fessure sigillate e parti raggiungibili per pulizia e manutenzione, che servono anche a controllare lo stato dell’oggetto {{c:delcurto:166-167}}."
+     ],
+     "progetto": "Anche i detergenti contano: quelli con ammoniaca possono corrodere le cerniere in ottone {{c:delcurto:167}}."
+    }
+   ]
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Caso: l’acciaio zincato",
+   "paragrafi": [
+    "È l’acciaio al carbonio rivestito di zinco dei pali della segnaletica, dei guard-rail e delle cancellate: si riconosce dalla superficie a macchie di diverse tonalità di grigio. Senza rivestimento l’acciaio farebbe ruggine porosa, bruno-rossastra, che trattiene l’umidità {{c:delcurto:169}}.",
+    "Lo zinco fa da barriera, si corrode più lentamente dell’acciaio e soprattutto lo protegge chimicamente nei piccoli difetti del rivestimento. Sopra i 2–3 mm questa protezione sparisce e l’acciaio arrugginisce, sporcando l’oggetto {{c:delcurto:169}}.",
+    "Si usa come rivestimento e non come materiale pieno perché, rispetto all’acciaio, ha scarse proprietà meccaniche e costa di più {{c:delcurto:169}}."
+   ]
+  }
+ ]
+}

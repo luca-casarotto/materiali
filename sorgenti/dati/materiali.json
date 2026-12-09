@@ -1,0 +1,10 @@
+{
+ "tipo": "servizio",
+ "slug": "materiali",
+ "titolo": "Indice dei materiali",
+ "descrizione": "Tutti i materiali del sito in ordine alfabetico, con la sezione e la sottocategoria a cui appartengono.",
+ "sintesi": "I 112 materiali del sito in ordine alfabetico, con il nome inglese e la famiglia a cui appartengono {{c:lefteri:14-241}}.",
+ "intro": [
+  "Ogni voce porta alla scheda del materiale. Si può cercare per nome italiano o inglese, per sezione o per sottocategoria; l’elenco segue la classificazione per origine: materiali coltivati, da petrolio ed estratti {{c:lefteri:11}}."
+ ]
+}

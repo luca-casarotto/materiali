@@ -1,0 +1,247 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non nomina la douglasia: la sua colonna è n.d."
+ ],
+ "slug": "douglas",
+ "nome": "Douglasia",
+ "sigla": "",
+ "nomeOriginale": "Douglas Fir (Pseudotsuga menziesii)",
+ "sintesi": "Una conifera color miele dalle venature tigrate: rigida, resistente a compressione e flessione, quasi priva di nodi; non è un pino {{c:lefteri:18}} {{c:lefteri:19}}.",
+ "inBreve": [
+  "La plastica resta sempre plastica: un tipo di {{l:pp|polipropilene}} sarà sempre lo stesso, in qualunque prodotto. La biografia dei materiali coltivati è invece una cronaca di clima e geografia: come nel vino la storia dell’uva si sente nel sapore, la storia del legno decide come funziona e che aspetto ha, e la venatura conserva la memoria del tempo e del luogo {{c:lefteri:18}}.",
+  "La douglasia è meno nota del pino o del cedro, ma ha colori e venature splendidi: un caldo color miele con larghe fasce di durame bruno-rossiccio, segni ondulati quasi tigrati e un profumo ricco, dolce e speziato. Ha molti nomi, tra cui pino dell’Oregon, ma è una specie a sé e non un pino {{c:lefteri:18}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "Pesa 530 kg/m³; è molto rigida, resiste molto a compressione e a flessione, contiene molta resina ed è quasi priva di nodi {{c:lefteri:19}}.",
+   "Si trova in lunghezze notevoli e in qualità senza nodi; si lavora bene ma consuma le seghe, che vanno tenute affilate. Il legno cresciuto in fretta può spaccarsi se tagliato di traverso; la venatura tende a sollevarsi dopo la lucidatura e chiede più lavoro di finitura. Si incolla bene {{c:lefteri:18}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Quanto pesa rispetto alle altre conifere",
+   "unita": "kg/m³",
+   "didascalia": "Densità dei cinque legni di conifera; per il pino la fonte dà un intervallo e la barra arriva al valore più alto {{c:lefteri:15}} {{c:lefteri:17}} {{c:lefteri:19}} {{c:lefteri:21}} {{c:lefteri:23}}.",
+   "voci": [
+    {
+     "nome": "Cedro rosso",
+     "valore": {
+      "v": "380",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 15
+      }
+     }
+    },
+    {
+     "nome": "Pioppo",
+     "valore": {
+      "v": "448",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 21
+      }
+     }
+    },
+    {
+     "nome": "Douglas",
+     "valore": {
+      "v": "530",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 19
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Tasso",
+     "valore": {
+      "v": "670",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 23
+      }
+     }
+    },
+    {
+     "nome": "Pino",
+     "valore": {
+      "v": "390–690",
+      "u": "kg/m³",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 17
+      }
+     },
+     "numero": 690
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "530",
+    "u": "kg/m³",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 19
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "alta rigidità",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 19
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta a compressione e a flessione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 19
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "si spacca se tagliata di traverso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 18
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "adatta ai serramenti esterni, senza alburno",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 19
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "color miele con fasce bruno-rossicce e segni tigrati",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 18
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "prezzo moderato rispetto ad altri legnami",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 19
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha pochi nodi {{c:lefteri:18}}.",
+  "Si lavora facilmente {{c:lefteri:18}}.",
+  "È molto rigida e resistente a flessione {{c:lefteri:18}}.",
+  "È rinnovabile {{c:lefteri:18}}."
+ ],
+ "contro": [
+  "Tagliata di traverso tende a spaccarsi {{c:lefteri:18}}.",
+  "Richiede più lavoro di finitura di altri legni {{c:lefteri:18}}."
+ ],
+ "applicazioni": [
+  "Si usa per serramenti esterni senza alburno, dove il trattamento preservante non è necessario ma può aiutare, serramenti interni, arredi e mobili, di solito non verniciati per mostrarne la venatura, e pavimenti. Nell’industria pesante serve per costruzioni e traversine ferroviarie; è anche una delle maggiori fonti di compensato al mondo {{c:lefteri:19}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "lavorazione meccanica",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "incollaggio",
+    "gemello": "giunzioni-legno"
+   },
+   {
+    "nome": "compensato",
+    "gemello": "laminazione-legno"
+   }
+  ],
+  "fonte": "{{c:lefteri:18}} {{c:lefteri:19}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Cresce in tutto il mondo, ma viene soprattutto da Stati Uniti e Canada; anche da Regno Unito, Francia, Australia e Nuova Zelanda {{c:lefteri:19}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: rispetto ad altri legnami ha un prezzo moderato {{c:lefteri:19}}.",
+  "**Sostenibilità.** Non compare in nessuno dei tre allegati principali della lista CITES delle specie minacciate; cresce in fretta, quindi con una corretta gestione forestale si può considerare rinnovabile {{c:lefteri:18}}."
+ ],
+ "famiglia": "Legni di conifera, detti legni dolci: vengono dalle gimnosperme e sono il 40% della produzione mondiale di legno {{c:delcurto:227}}."
+}

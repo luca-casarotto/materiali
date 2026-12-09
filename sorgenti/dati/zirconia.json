@@ -1,0 +1,317 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il riquadro «Sources» della zirconia nel Lefteri (p. 231) ripete il testo dell’allumina («Alumina is one of the most commonly used materials…»): nella scheda non è stato usato.",
+  "Resistenza all’usura della zirconia: a p. 230 il Lefteri la dice maggiore di quella dell’allumina, ma a p. 230 (contro), p. 231 (Key features) e p. 221 (allumina) la dice minore. Nella scheda si riporta «minore», segnato da verificare.",
+  "Il Lefteri (p. 231) scrive «2549ºC (46200ºF)»: la conversione in °F è sbagliata, ma non viene mostrata.",
+  "Il Lefteri (p. 221) dice la zirconia più cara dell’allumina, a p. 231 «comparable with other high performance ceramics»: non sono la stessa affermazione, quindi non è stato trattato come conflitto."
+ ],
+ "slug": "zirconia",
+ "nome": "Ossido di zirconio (zirconia)",
+ "sigla": "",
+ "nomeOriginale": "Zirconium Oxide (aka Zirconia)",
+ "sintesi": "Un ceramico avanzato che sembra metallo lucidato: durissimo, un po’ meno fragile dell’allumina, usato per coltelli, orologi di lusso e stampi che durano dieci volte di più {{c:lefteri:230}}.",
+ "inBreve": [
+  "I ceramici avanzati sono una parte importante del nuovo mercato dei materiali di lusso, sia per l’eco dell’ingegneria di punta sia perché sembrano davvero avanzati: la finitura va da una superficie liscia, opaca e fredda a colori scuri lucidi come cromature colorate {{c:lefteri:230}}.",
+  "Il legame con i metalli non è solo visivo. La durezza è uno dei motivi per cui li sostituiscono: i bordi metallici si consumano molto prima. Oltre che per i coltelli da cucina, gli stampi in zirconia servono a tranciare le lattine di {{l:alluminio|alluminio}}: durano 20 mesi senza consumarsi, contro i due degli utensili metallici {{c:lefteri:230}}.",
+  "Con l’{{l:allumina|allumina}} è il ceramico avanzato più usato. Le somiglia, ma è un po’ più tenace, cioè meno fragile; si lucida a specchio come il metallo e resiste alla corrosione anche a temperature ben oltre il punto di fusione dell’allumina {{c:lefteri:230}}."
+ ],
+ "struttura": {
+  "titolo": "Isolante, ma non sempre",
+  "paragrafi": [
+   "È un eccellente isolante elettrico, ma una sua forma conduttrice si usa nei sensori di ossigeno delle auto {{c:lefteri:231}}. È un’eccezione tra i ceramici: grazie alla conducibilità ionica, questa zirconia traduce in segnale elettrico la concentrazione di ossigeno nel motore {{c:delcurto:172}}.",
+   "Lo zircone, un monocristallo di biossido di zirconio, imita il diamante: i gioiellieri li distinguono perché il diamante conduce il calore più del {{l:rame|rame}} {{c:delcurto:172}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove fonde la zirconia rispetto ad alcuni metalli",
+   "unita": "°C",
+   "didascalia": "Temperatura di fusione di allumina e zirconia {{c:lefteri:221}} {{c:lefteri:231}} e di alcuni metalli {{c:lefteri:175}} {{c:lefteri:179}} {{c:delcurto:121}} {{c:delcurto:136}}.",
+   "voci": [
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "3410",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Zirconia",
+     "valore": {
+      "v": "2549",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 231
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Allumina",
+     "valore": {
+      "v": "2072",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 221
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1536",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Quanto dura uno stampo per lattine",
+   "unita": "mesi",
+   "didascalia": "Durata degli stampi per tranciare le lattine di alluminio: in zirconia e in metallo tradizionale {{c:lefteri:230}}.",
+   "voci": [
+    {
+     "nome": "Stampo in zirconia",
+     "valore": {
+      "v": "20",
+      "u": "mesi",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 230
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Stampo in metallo",
+     "valore": {
+      "v": "2",
+      "u": "mesi",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 230
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "poco più alta dell’allumina",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "durezza eccellente, il 50% più dell’acciaio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "un po’ più tenace dell’allumina",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 230
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "2549",
+    "u": "°C",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    },
+    "nota": "punto di fusione"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "eccellente isolante elettrico; alta resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "una sua forma conduce ioni",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 172
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "buona resistenza alla corrosione; all’usura meno dell’allumina",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    },
+    "daVerificare": true
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "lucidabile a specchio, simile al metallo",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 230
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "paragonabile agli altri ceramici ad alte prestazioni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 231
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È un eccellente isolante elettrico {{c:lefteri:230}}.",
+  "È durissima {{c:lefteri:230}}.",
+  "Resiste alla corrosione {{c:lefteri:230}}.",
+  "Si lavora in molti modi {{c:lefteri:230}}."
+ ],
+ "contro": [
+  "È fragile {{c:lefteri:230}}.",
+  "Resiste all’usura meno di materiali simili {{c:lefteri:230}}."
+ ],
+ "applicazioni": [
+  "La superficie liscia e fine e la tenacità la rendono ideale per lame e coltelli da cucina. Si usa nei telefoni Vertu, negli orologi Rado e, in una forma che conduce l’elettricità, nei sensori di ossigeno delle auto {{c:lefteri:231}}.",
+  "I ceramici conduttori servono nei sensori di ossigeno dei motori, negli elementi riscaldanti dei tostapane e nelle batterie {{c:delcurto:188}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "pressatura a secco o a umido",
+    "gemello": "pressatura-ceramica"
+   },
+   {
+    "nome": "sinterizzazione"
+   },
+   {
+    "nome": "rettifica con diamante",
+    "gemello": "rettifica-levigatura"
+   },
+   {
+    "nome": "taglio laser",
+    "gemello": "taglio-laser"
+   },
+   {
+    "nome": "brasatura ai metalli",
+    "gemello": "brasatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:230}}"
+ },
+ "provenienza": [
+  "**Provenienza.** La fonte non dà indicazioni proprie: con l’allumina è il ceramico avanzato più usato {{c:lefteri:230}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: dipende dal tipo, ed è paragonabile a quello degli altri ceramici ad alte prestazioni {{c:lefteri:231}}.",
+  "**Sostenibilità.** Non è tossica ed è improbabile che danneggi l’ambiente {{c:lefteri:230}}."
+ ],
+ "famiglia": "Ceramici avanzati, ossidi metallici {{c:lefteri:220}} {{c:delcurto:20}}."
+}

@@ -1,0 +1,205 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri indica la termoformatura come «vacuum forming» (p. 70): è la termoformatura sotto vuoto. Il Del Curto non parla di plastiche da proteine: la sua colonna è n.d."
+ ],
+ "slug": "proteine",
+ "nome": "Plastica da proteine",
+ "sigla": "",
+ "nomeOriginale": "Protein",
+ "sintesi": "Una plastica ricavata dalla cheratina delle piume di pollo, scarto dell’industria alimentare: trasparente, fragile e biodegradabile, ancora in sviluppo {{c:lefteri:70}} {{c:lefteri:71}}.",
+ "inBreve": [
+  "Si stima che una sola azienda nordamericana macelli sei milioni di polli al giorno per l’industria alimentare: un esempio della scala dei consumi e degli scarti. Cercando alternative alla petrolchimica per fare plastica, bisogna guardare anche agli scarti dell’industria {{c:lefteri:70}}.",
+  "Le bioplastiche oggi si dividono in quattro gruppi: da amido, da oli vegetali, da fermentazione di monomeri e da proteine. In Australia il CSIRO studia come trasformare in plastica le piume di questi scarti, estraendone la proteina. L’idea non è nuova: alcune delle prime plastiche venivano dalla caseina del latte, e un’altra dal sangue bovino {{c:lefteri:70}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatta",
+  "paragrafi": [
+   "La proteina delle piume è la {{t:cheratina|proteina che dà resistenza a capelli e unghie, presente anche nelle piume}}. Le piume si riducono in piccoli pezzi; il calore scompone le proteine, che poi si legano in una polimerizzazione formando catene più lunghe e una struttura rigida {{c:lefteri:70}}.",
+   "È un’alternativa alle plastiche da petrolio, trasparente, fragile e biodegradabile {{c:lefteri:71}}. I primi test indicano che si può formare per termoformatura, estrusione, stampaggio a compressione, a iniezione e per soffiaggio {{c:lefteri:70}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "passi",
+   "titolo": "Dalle piume alla plastica",
+   "didascalia": "Come le piume di pollo diventano una plastica, e come la si potrebbe formare secondo i primi test {{c:lefteri:70}}.",
+   "passi": [
+    {
+     "titolo": "Piume di pollo",
+     "testo": "scarto dell’industria alimentare"
+    },
+    {
+     "titolo": "Frammentazione",
+     "testo": "le piume si riducono in piccoli pezzi"
+    },
+    {
+     "titolo": "Calore",
+     "testo": "le proteine si scompongono"
+    },
+    {
+     "titolo": "Polimerizzazione",
+     "testo": "catene più lunghe, struttura rigida"
+    },
+    {
+     "titolo": "Formatura",
+     "testo": "termoformatura, estrusione, stampaggio…"
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "struttura rigida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 70
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "fragile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 71
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "molto biodegradabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 71
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "trasparente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 71
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "in sviluppo, non ancora in commercio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 71
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Può sostituire le plastiche da petrolio {{c:lefteri:70}}.",
+  "È biodegradabile {{c:lefteri:70}}.",
+  "Sfrutta gli scarti dell’industria alimentare {{c:lefteri:70}}."
+ ],
+ "contro": [
+  "È fragile {{c:lefteri:70}}.",
+  "Non è ancora in commercio {{c:lefteri:70}}."
+ ],
+ "applicazioni": [
+  "La plastica da piume potrebbe servire per ogni tipo di prodotto, da bicchieri e piatti ai mobili; usa piume che altrimenti finirebbero in discarica ed è molto biodegradabile {{c:lefteri:71}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "termoformatura",
+    "gemello": "termoformatura"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   }
+  ],
+  "fonte": "{{c:lefteri:70}}"
+ },
+ "provenienza": [
+  "**Provenienza e costo.** Il materiale non è ancora in commercio: è in sviluppo {{c:lefteri:71}}.",
+  "**Sostenibilità.** Le proteine animali sono soggette a regole severe. Dopo i casi di BSE (la “mucca pazza”) in Canada, sangue e ossa sono stati esclusi dalla lavorazione degli scarti per paura dei prioni, proteine infettive che causano la malattia, con un danno economico per i produttori di carne {{c:lefteri:70}}."
+ ],
+ "famiglia": "Materiali di origine animale: il cuoio, tradizionale, e materiali nati da scarti o da ricerche recenti {{c:lefteri:62-67}} {{c:lefteri:70-71}}."
+}

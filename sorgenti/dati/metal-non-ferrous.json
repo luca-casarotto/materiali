@@ -1,0 +1,341 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "metal-non-ferrous",
+ "titolo": "Metalli non ferrosi",
+ "originale": "Mined — Metal: Non Ferrous",
+ "descrizione": "Diciassette metalli non ferrosi: costo, proprietà fisiche e meccaniche, metalli leggeri.",
+ "sintesi": "Dai metalli preziosi al rame e alle sue leghe, fino ai metalli leggeri come alluminio, magnesio e titanio {{c:lefteri:160-193}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Il gruppo è molto vario: comprende metalli preziosi come {{l:oro|oro}}, {{l:argento|argento}} e {{l:platino|platino}}, metalli d’uso comune come {{l:rame|rame}}, {{l:alluminio|alluminio}} e {{l:zinco|zinco}}, e altri come {{l:tungsteno|tungsteno}}, {{l:stagno|stagno}} e {{l:neodimio|neodimio}} {{c:lefteri:160-189}}.",
+    "Qui stanno anche {{l:fibra-carbonio|fibra di carbonio}} e {{l:grafite|grafite}} {{c:lefteri:190-193}}. In un altro modo di classificare i materiali la grafite, come il diamante, è un ceramico {{c:delcurto:172}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le diciassette schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:160-193}}."
+   ]
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Quanto costano",
+   "unita": "€/kg",
+   "scalaLog": true,
+   "didascalia": "Prezzo al kg; dove la fonte dà un intervallo la barra arriva al valore più alto. La scala è logaritmica: tra il cromo e l’oro c’è un fattore di circa centomila {{c:lefteri:160-193}}.",
+   "voci": [
+    {
+     "nome": "Oro",
+     "valore": {
+      "v": "33245",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 161
+      }
+     }
+    },
+    {
+     "nome": "Argento",
+     "valore": {
+      "v": "620",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 163
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "30047",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     }
+    },
+    {
+     "nome": "Ottone e bronzo",
+     "valore": {
+      "v": "2,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 167
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "4,50",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 169
+      }
+     }
+    },
+    {
+     "nome": "Cromo",
+     "valore": {
+      "v": "0,36",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 171
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "30",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "1,28",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "2,55",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "70",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    },
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "13,80",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "13,40–17,90",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 183
+      }
+     }
+    },
+    {
+     "nome": "Neodimio",
+     "valore": {
+      "v": "51",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 185
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "22",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 187
+      },
+      "daVerificare": true
+     }
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "1,15",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 189
+      }
+     }
+    },
+    {
+     "nome": "Fibra di carbonio",
+     "valore": {
+      "v": "22,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 191
+      }
+     }
+    },
+    {
+     "nome": "Grafite",
+     "valore": {
+      "v": "0,32–2,60",
+      "u": "£/kg",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 193
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tabellaSemplice",
+   "titolo": "Sei metalli a confronto",
+   "fonte": {
+    "libro": "delcurto",
+    "pagina": 121
+   },
+   "intro": [
+    "Le proprietà fisiche e le caratteristiche meccaniche indicative dei sei metalli principali, nel metallo commercialmente puro o in lega commerciale {{c:delcurto:121}}."
+   ],
+   "colonne": [
+    "Proprietà",
+    "Ferro",
+    "Rame",
+    "Alluminio",
+    "Titanio",
+    "Magnesio",
+    "Zinco"
+   ],
+   "righe": [
+    [
+     "Densità (g/cm³)",
+     "7,9",
+     "8,9",
+     "2,7",
+     "4,5",
+     "1,7",
+     "7,1"
+    ],
+    [
+     "Temperatura di fusione (°C)",
+     "1536",
+     "1083",
+     "660",
+     "1668",
+     "650",
+     "420"
+    ],
+    [
+     "Resistività a 20 °C (µΩ·cm)",
+     "10,1",
+     "1,7",
+     "2,7",
+     "54",
+     "160",
+     "6,60"
+    ],
+    [
+     "Conducibilità termica (W/m K)",
+     "78,2",
+     "397",
+     "238",
+     "21,6",
+     "7,8",
+     "–"
+    ],
+    [
+     "Dilatazione termica 20–100 °C (10⁻⁶/K)",
+     "12,1",
+     "17,0",
+     "23,5",
+     "8,9",
+     "23",
+     "31"
+    ],
+    [
+     "Modulo elastico E (GPa)",
+     "200",
+     "125",
+     "74",
+     "105",
+     "45",
+     "–"
+    ],
+    [
+     "Sforzo di rottura (MPa)",
+     "400",
+     "235",
+     "260",
+     "275",
+     "152",
+     "160"
+    ],
+    [
+     "Limite elastico (MPa)",
+     "200",
+     "100",
+     "150",
+     "205",
+     "110",
+     "50"
+    ],
+    [
+     "Sforzo di rottura massimo delle leghe (MPa)",
+     "1800",
+     "550",
+     "550",
+     "1500",
+     "379",
+     "330"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Rame e metalli leggeri",
+   "paragrafi": [
+    "Il rame ha densità 8,96 g/cm³ e fonde a 1083 °C; se ne producono circa 10 milioni di tonnellate l’anno, contro 700 milioni di tonnellate di {{l:acciaio|acciaio}} {{c:delcurto:130}}. Ha resistenza modesta, circa 235 MPa, che la deformazione a freddo porta fino a 395 MPa {{c:delcurto:130}}.",
+    "L’alluminio pesa circa un terzo dell’acciaio: per questo si stima che le strutture di aerei ed elicotteri siano fatte per il 90% di leghe di alluminio. Resiste alla corrosione atmosferica e al contatto con gli alimenti, da cui i serramenti e le lattine {{c:delcurto:134}}.",
+    "Il {{l:titanio|titanio}} (4,51 g/cm³) pesa circa il 60% dell’acciaio, con proprietà meccaniche paragonabili a quelle dell’{{l:acciaio-inox|acciaio inossidabile}}; è amagnetico e biocompatibile {{c:delcurto:136}}. Il {{l:magnesio|magnesio}} (1,74 g/cm³) è il più leggero tra i metalli, circa due terzi dell’alluminio, ma ha un modulo elastico di 45 GPa contro i 2–4 GPa dei polimeri: per questo si usa in computer portatili, telefoni e cerchioni {{c:delcurto:139}}.",
+    "Lo zinco (7,13 g/cm³, fusione a 419,5 °C) entra nell’ottone insieme al rame, ma si usa soprattutto per rivestire l’acciaio e proteggerlo dalla corrosione {{c:delcurto:140}}."
+   ]
+  }
+ ],
+ "dubbi": [
+  "Peltro (p. 173) e nichel (p. 187): il prezzo in dollari indicato accanto (20 e 14 $) è più basso di quello in sterline (30 e 22 £), il che è incoerente; si riporta il valore in sterline, segnato «da verificare».",
+  "Titanio: modulo elastico 105 GPa nella Tab. 6.1 (p. 121) e 110 GPa nel testo di p. 137; in questa pagina si usa solo la tabella.",
+  "Del Curto p. 120: il testo cita «30 GPa del rame» e una densità del magnesio di 1,8, mentre la Tab. 6.1 dà 125 GPa e 1,7 g/cm³; si usa la tabella."
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "tipo": "scheda",
+ "slug": "alluminio",
+ "nome": "Alluminio",
+ "sigla": "Al",
+ "nomeOriginale": "Aluminium (Al)",
+ "sintesi": "Il metallo leggero più usato: resistente rispetto al peso, resistente alla corrosione, facile da lavorare e riciclabile, ma molto energivoro da produrre {{c:lefteri:174-175}}.",
+ "inBreve": [
+  "Quando le leghe di alluminio arrivarono sul mercato, alla fine dell’Ottocento, erano un materiale nuovo e ambito: per posate e stoviglie l’alluminio valeva più dell’{{l:oro|oro}} e costava circa il doppio. Negli anni Cinquanta la leggerezza e la resistenza lo portarono negli edifici e in veicoli diventati icone, come la roulotte Airstream {{c:lefteri:174}}.",
+  "In poco più di un secolo è diventato uno dei metalli più usati al mondo, secondo solo all’{{l:acciaio|acciaio}}. Con il {{l:magnesio|magnesio}} e il {{l:titanio|titanio}} forma il trio dei metalli leggeri, e per la sua combinazione di resistenza, leggerezza e resistenza alla corrosione è il metallo ideale per i trasporti, dalle navi agli aerei {{c:lefteri:174}}.",
+  "La qualità più importante è la leggerezza: la sua densità è circa un terzo di quella dell’acciaio. Si stima che i componenti strutturali di aerei ed elicotteri siano per il 90% in leghe di alluminio ad alta resistenza {{c:delcurto:134}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "L’alluminio ha densità 2,71 g/cm³, fonde a 660 °C e ha reticolo cubico a facce centrate {{c:delcurto:133}}. Il sistema più usato per classificarlo è quello dell’Aluminum Association, con quattro cifre: la prima indica la famiglia, da 1xxx per l’alluminio puro a 7xxx per le leghe alluminio-zinco {{c:delcurto:134}}.",
+   "L’alluminio puro ha caratteristiche meccaniche relativamente basse: nell’alluminio 1050, puro al 99,5%, lo sforzo di rottura è di 76 MPa e con il massimo incrudimento arriva a 160 MPa {{c:delcurto:135}}. Le leghe sono molto più resistenti: aggiungendo il 4% di {{l:rame|rame}} si ottiene il duralluminio, e con tempra di soluzione e {{t:invecchiamento|trattamento termico che fa precipitare nel metallo particelle finissime, che ne ostacolano la deformazione e lo rafforzano}} lo sforzo di rottura sale fino a 485 MPa {{c:delcurto:120}}.",
+   "Ogni famiglia di leghe ha il suo carattere: le alluminio-silicio (4000) resistono meglio alla corrosione e si colano benissimo, e sono soprattutto leghe da getto; le alluminio-zinco (7000) sono le più resistenti, con limite elastico anche di 500 MPa, ma più pesanti e meno resistenti alla corrosione {{c:delcurto:136}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "L’alluminio tra i metalli leggeri",
+   "unita": "g/cm³",
+   "didascalia": "Densità dei tre metalli leggeri, con l’acciaio per confronto {{c:delcurto:121}} {{c:delcurto:133-134}} {{c:delcurto:136}} {{c:delcurto:139}}.",
+   "voci": [
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "1,74",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 139
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "2,71",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 133
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "4,51",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Acciaio",
+     "valore": {
+      "v": "7,87",
+      "u": "g/cm³",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "confronto",
+   "titolo": "Come la lega rafforza l’alluminio",
+   "unita": "MPa",
+   "didascalia": "Sforzo di rottura dell’alluminio, del duralluminio (96% alluminio, 4% rame) e del duralluminio dopo tempra di soluzione e invecchiamento {{c:delcurto:120}}.",
+   "voci": [
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "75",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 120
+      }
+     }
+    },
+    {
+     "nome": "Duralluminio",
+     "valore": {
+      "v": "185",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 120
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Duralluminio invecchiato",
+     "valore": {
+      "v": "fino a 485",
+      "u": "MPa",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 120
+      }
+     },
+     "evidenzia": true,
+     "numero": 485
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "leggero",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 174
+    }
+   },
+   "delcurto": {
+    "v": "2,71",
+    "u": "g/cm³",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 133
+    },
+    "nota": "circa un terzo di quella dell’acciaio"
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "74",
+    "u": "GPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "buon rapporto resistenza/peso",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 175
+    }
+   },
+   "delcurto": {
+    "v": "260",
+    "u": "MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    },
+    "nota": "sforzo di rottura indicativo; fino a 550 MPa nelle leghe migliori"
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "22",
+    "u": "%",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "28",
+    "u": "MPa√m",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 36
+    }
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "200",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "238",
+    "u": "W/m K",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 121
+    }
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza alla corrosione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 175
+    }
+   },
+   "delcurto": {
+    "v": "buona: si passiva, ma con i cloruri può corrodersi localmente",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 164
+    }
+   },
+   "perIlProgetto": "Per evitare macchie e opacizzazioni lo si protegge con vernici o con l’anodizzazione, un’ossidazione controllata della superficie {{c:delcurto:164}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida molto; in polvere resta lucente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "174-175"
+    }
+   },
+   "delcurto": {
+    "v": "opaco",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 46
+    }
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "1,28",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 175
+    }
+   },
+   "delcurto": {
+    "v": "1,50",
+    "u": "€/kg",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 32
+    },
+    "nota": "4 €/dm³ per unità di volume"
+   },
+   "perIlProgetto": "Al kg costa tre volte l’acciaio, ma per unità di volume costa uguale {{c:delcurto:32}}."
+  }
+ ],
+ "pro": [
+  "È facile da lavorare e versatile {{c:lefteri:174}}.",
+  "Ha un buon rapporto tra resistenza e peso {{c:lefteri:174}} {{c:delcurto:134}}.",
+  "Resiste alla corrosione {{c:lefteri:174}} {{c:delcurto:134}}.",
+  "È compatibile con gli alimenti, conduce calore ed elettricità, non fa scintille e non è magnetico {{c:delcurto:135}}.",
+  "È riciclabile {{c:lefteri:174}}."
+ ],
+ "contro": [
+  "Produrlo richiede moltissima energia {{c:lefteri:174}}.",
+  "Puro ha caratteristiche meccaniche relativamente basse {{c:delcurto:135}}.",
+  "In presenza di cloruri può subire corrosione localizzata {{c:delcurto:164}}."
+ ],
+ "applicazioni": [
+  "È così diffuso che è impossibile indicarne gli usi «tipici»: vanno dalle parti centrali delle ali dell’Airbus A380, lavorate con precisione estrema, alla linguetta delle lattine {{c:lefteri:175}}. In polvere resta lucente, e per questo si aggiunge a vernici e plastiche per dare un effetto metallico {{c:lefteri:174}}.",
+  "L’alluminio puro si usa dove contano altre qualità più della resistenza: serramenti e pannelli di rivestimento, lattine e utensili da cucina, profilati e stampati, linee elettriche, applicazioni fotografiche, schermature elettriche {{c:delcurto:135}}. Per le leghe si prevede un uso crescente anche nelle auto {{c:delcurto:134}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "fusione"
+   },
+   {
+    "nome": "lavorazione alle macchine utensili",
+    "gemello": "lavorazione-cnc"
+   },
+   {
+    "nome": "estrusione a impatto"
+   }
+  ],
+  "fonte": "{{c:lefteri:174}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si estrae dalla bauxite, che si trova soprattutto in zone tropicali e subtropicali, in Africa, nelle Indie Occidentali, in Sud America e in Australia, con qualche giacimento in Europa {{c:lefteri:175}}.",
+  "**Costo.** 1,67 €/kg {{c:lefteri:175}}; 1,50 €/kg {{c:delcurto:32}}.",
+  "**Sostenibilità.** Produrlo richiede moltissima energia, e per questo si ricicla molto: riciclare costa poca energia e fa risparmiare il 95% rispetto al metallo primario. È riciclabile al 100%, e quasi tre quarti di tutto l’alluminio mai prodotto è ancora in uso. Leggerezza e durata fanno risparmiare peso e allungano la vita dei prodotti {{c:lefteri:174}}."
+ ],
+ "dubbi": [],
+ "famiglia": "Metalli leggeri, con magnesio e titanio {{c:delcurto:134}}."
+}

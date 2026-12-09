@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Revisione d’insieme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Revisione d’insieme · aggiornato il 9 dicembre 2026</p>
+<h1>Revisione d’insieme fatta: le schede ora si collegano tra loro</h1>
+<p>Ho riletto le 139 pagine insieme, come si era deciso a fine Fase 3. Il lavoro più grosso sono i collegamenti: quando una scheda nomina un altro materiale che ha la sua pagina, ora quel nome porta alla pagina. Ho anche reso uniformi due voci del glossario e tolto dalle pagine di famiglia una nota non più vera.</p>
+<p><code>node build.js</code> supera tutti i controlli. Il test nel browser su tutte le 139 pagine, a 375 px e a 1280 px, non trova nulla da correggere.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine, tutte controllate"></div>
+<p class="mute">Ogni quadratino è una pagina: tutte sono passate dal test finale.</p>
+<div class="figs">
+<div><b>268</b><small>collegamenti tra pagine nei testi (erano 30)</small></div>
+<div><b>238</b><small>collegamenti nuovi, in una novantina di schede</small></div>
+<div><b>2</b><small>termini del glossario resi uniformi</small></div>
+<div><b>13</b><small>pagine senza più la nota sulle voci «non ancora scritte»</small></div>
+<div><b>0</b><small>errori nel test del browser su 139 pagine × 2 larghezze</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Che cosa ho cambiato</h2>
+<div class="cards">
+<div class="card"><p class="tipo">Collegamenti</p><h3>La prima menzione diventa un link</h3>
+<ul>
+<li>Ho scritto uno strumento, <code>strumenti/collega-schede.js</code>, che cerca in ogni scheda i nomi e le sigle delle altre schede.</li>
+<li>Collega solo la <strong>prima</strong> menzione di ogni materiale, per non riempire il testo di link.</li>
+<li>Vince sempre il nome più lungo: «acciaio inossidabile» porta all’inox, non all’acciaio; «polistirene espanso» all’EPS, non al PS.</li>
+<li>Salta i casi in cui il nome ha un altro senso, per esempio «grigio argento», «epoca d’oro», «ossido di alluminio», «biossido di titanio», «olio di silicone», «pennelli in tasso».</li>
+<li>Scrive la modifica sia nei dati sia nel generatore della scheda, così il link resta anche se la scheda si rigenera.</li>
+</ul></div>
+<div class="card"><p class="tipo">Glossario</p><h3>Due termini, una definizione</h3>
+<ul>
+<li><strong>amorfo</strong> aveva due definizioni: una per il vetro e i minerali («atomi senza ordine regolare») e una per i polimeri («catene senza ordine»). Ora è una sola, che vale per entrambi: «con atomi o catene disposti senza un ordine regolare».</li>
+<li><strong>plastificante</strong> aveva una definizione più vaga nella scheda dell’acetato di cellulosa. Ho tenuto quella della pagina dei polimeri di largo consumo, che spiega l’effetto sulla transizione vetrosa. Nella scheda la parola resta, senza la seconda definizione.</li>
+<li>Gli altri 72 termini hanno già una sola definizione.</li>
+</ul></div>
+<div class="card"><p class="tipo">Pagine di famiglia</p><h3>Rilette con le schede finite</h3>
+<ul>
+<li>Gli elenchi delle schede mostravano ancora «Le voci tratteggiate sono previste ma non ancora scritte». Ora la nota compare solo se qualche scheda manca davvero; anche l’indice A–Z è stato aggiornato allo stesso modo.</li>
+<li>I titoli degli elenchi corrispondono al numero di schede, da «Le quattro schede» a «Le ventuno schede».</li>
+<li>Grafici e tabelle di famiglia comprendono già tutte le schede per cui le fonti danno il dato.</li>
+<li>Nel dubbio sui prezzi di rattan e lattice (pagina dei vegetali) ho precisato che la scheda del lattice riporta i prezzi in euro del secondo libro.</li>
+</ul></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Verifiche</h2>
+<ul class="check">
+<li>Prima e dopo i collegamenti ho rigenerato tutte le schede in una cartella a parte: i 136 file prodotti dai generatori coincidono byte per byte con quelli del sito. La scheda del polipropilene, scritta a mano, l’ho corretta direttamente.</li>
+<li>La build controlla fonti, pagine citate, slug, collegamenti, piede, prezzi in euro, ordine delle sezioni, media vietati, unità SI e movimento ridotto: tutto superato.</li>
+<li>Il controllo sui numeri del Lefteri trova 503 valori; restano solo i due falsi allarmi noti (nitruro di silicio «1», teak «5»).</li>
+<li>Il controllo sul Del Curto su tutte le schede ne trova 765; i 41 mancanti sono quelli già noti: prezzi convertiti dalle sterline, anni e valori citati al Lefteri in paragrafi che citano anche il Del Curto.</li>
+<li>Test nel browser su tutte le 139 pagine: nessuno sbordo, nessun link rotto o annidato, nessun id doppio, nessuna £, nessun marcatore non risolto. I nomi dei libri compaiono solo nella bibliografia, come previsto.</li>
+<li>Controllata a occhio la scheda del faggio, quella con più collegamenti in una frase sola: si legge bene.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e cose lasciate</h2>
+<ol>
+<li><strong>Le famiglie e gli approfondimenti non li ho collegati in automatico.</strong> Nei loro testi molti nomi stanno già nelle righe delle tabelle (che sono link) o hanno un senso generico, come «l’acciaio» nella pagina sulla corrosione. Collegarli richiede di scegliere caso per caso.</li>
+<li><strong>Nessun link dentro le citazioni, i termini o il grassetto.</strong> Lo strumento non tocca i marcatori esistenti, quindi un nome già spiegato come termine o già collegato resta com’è.</li>
+<li><strong>Il polipropilene rimanda al polietilene</strong> dove si parla di «polietilene ad alta densità», perché l’HDPE è trattato nella scheda del polietilene.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Se vuoi, posso collegare a mano anche i testi delle pagine di famiglia e degli approfondimenti (corrosione, proprietà, dimensionamento, sostenibilità…), scegliendo solo le menzioni che indicano proprio quel materiale.</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

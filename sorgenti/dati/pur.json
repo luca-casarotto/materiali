@@ -1,0 +1,280 @@
+{
+ "tipo": "scheda",
+ "slug": "pur",
+ "nome": "Poliuretani",
+ "sigla": "PUR",
+ "nomeOriginale": "PUR (Polyurethanes, aka Urethanes, Polyurethane Rubber)",
+ "gruppoRighe": "polimeri",
+ "sintesi": "Una famiglia enorme, dalle schiume per materassi alle vernici fino alle gomme: per il progetto contano soprattutto le gomme, molto resistenti all’abrasione e tenaci {{c:lefteri:152}}.",
+ "inBreve": [
+  "Gli uretani sono uno dei cinque grandi gruppi di polimeri, insieme a etileni, stireni, cloruri di vinile ed esteri. Come il {{l:pvc|PVC}} esistono come termoindurenti, termoplastici e gomme, e si dividono in tre grandi aree: rivestimenti, schiume rigide e flessibili, gomme {{c:lefteri:152}}.",
+  "Per il design la forma più utile sono le gomme, per l’alta resistenza all’abrasione e la tenacità. Per resistenza all’abrasione si confrontano con nylon e acetalici: alcuni poliuretani elastomerici resistono ai graffi venti volte più dei metalli {{c:lefteri:152}}.",
+  "Per flessibilità somigliano agli {{l:tpe|elastomeri termoplastici}}, senza però la stessa varietà di tecniche di stampaggio; costano molto meno dei siliconi e dell’{{l:eva|EVA}} {{c:lefteri:152}}. Il rovescio della medaglia è che orientarsi tra tanti gradi diversi può essere un campo minato {{c:lefteri:152}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "Le gomme sono {{t:elastomeri|polimeri con Tg sotto la temperatura ambiente e modulo elastico dell’ordine del MPa, che recuperano in modo totale e immediato la deformazione}} {{c:delcurto:275}}. Il poliuretano elastomerico reticolato ha una Tg di −30 °C e una massima temperatura d’impiego di 105 °C {{c:delcurto:278}}.",
+   "Nella stessa tabella spicca per resistenza: ottima all’abrasione, alla lacerazione, ai raggi UV e all’ozono, buona agli idrocarburi {{c:delcurto:278}}.",
+   "Anche gli espansi di poliuretano sono molto diffusi. Possono avere celle parzialmente aperte {{c:delcurto:308}}; quando la matrice è un elastomero, come in alcuni poliuretani espansi, le celle cedono in modo elastico e l’espanso recupera quasi del tutto la deformazione quando il carico si toglie {{c:delcurto:310}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "scalaTemperature",
+   "titolo": "Il poliuretano elastomerico sulla scala delle temperature",
+   "didascalia": "Schema costruito solo con i valori della tabella delle proprietà, che si riferiscono al poliuretano elastomerico reticolato: Tg e massima temperatura d’impiego {{c:delcurto:278}}."
+  },
+  {
+   "id": "celleEspanso",
+   "titolo": "Celle chiuse e celle aperte",
+   "didascalia": "Le due strutture di base degli espansi. Gli espansi di poliuretano possono avere celle parzialmente aperte, una via di mezzo tra i due casi {{c:delcurto:308}}."
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "dell’ordine del MPa",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 275
+    },
+    "nota": "per gli elastomeri in genere"
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "eccellente resistenza a trazione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "eccellente; buona resistenza all’urto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    }
+   },
+   "delcurto": {
+    "v": "ottima resistenza alla lacerazione",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    },
+    "nota": "poliuretano elastomerico reticolato"
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "105",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    },
+    "nota": "poliuretano elastomerico reticolato"
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "eccellente resistenza all’abrasione e al taglio; lunga vita a flessione",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    }
+   },
+   "delcurto": {
+    "v": "ottima resistenza all’abrasione e all’ossigeno/ozono",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   },
+   "perIlProgetto": "Per pezzi che strisciano o si consumano, come ruote, rulli e suole, è una delle scelte più resistenti {{c:lefteri:152-153}}."
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "2,55",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    },
+    "nota": "prezzo del TPU, la versione termoplastica"
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tg",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "−30",
+    "u": "°C",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    },
+    "nota": "poliuretano elastomerico reticolato"
+   }
+  },
+  {
+   "id": "tm",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "rammollimento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza-chimica",
+   "lefteri": {
+    "v": "eccellente",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    }
+   },
+   "delcurto": {
+    "v": "buona agli idrocarburi, discreta ai solventi",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  },
+  {
+   "id": "resistenza-uv",
+   "lefteri": {
+    "v": "buona resistenza agli agenti atmosferici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 153
+    }
+   },
+   "delcurto": {
+    "v": "ottima",
+    "fonte": {
+     "libro": "delcurto",
+     "pagina": 278
+    }
+   }
+  }
+ ],
+ "pro": [
+  "È diffuso e ha moltissime applicazioni {{c:lefteri:152}}.",
+  "È resistente, tenace e resiste all’usura {{c:lefteri:152-153}} {{c:delcurto:278}}.",
+  "Costa molto meno dei siliconi e dell’EVA {{c:lefteri:152}}."
+ ],
+ "contro": [
+  "Orientarsi tra i tanti gradi è difficile {{c:lefteri:152}}.",
+  "In genere non si ricicla {{c:lefteri:152-153}}."
+ ],
+ "applicazioni": [
+  "Le schiume di poliuretano isolano gli edifici e, in altre forme, imbottiscono arredi e materassi. Come gomma si usa per spatole tergivetro, dissuasori stradali antivandalo, rulli per rotelle, molle e ammortizzatori; nei prodotti di consumo per suole di scarpe da corsa e tacchi, rivestimenti di tessuti e arredi {{c:lefteri:153}}.",
+  "Ne derivano gli espansi di poliuretano, i memory foam e le fibre elastiche come Spandex® e Lycra® {{c:lefteri:153}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione con reazione (schiume termoindurenti)",
+    "gemello": "rim"
+   },
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "stampaggio a compressione",
+    "gemello": "stampaggio-compressione"
+   },
+   {
+    "nome": "colata"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "spruzzatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:152}}"
+ },
+ "provenienza": [
+  "**Provenienza.** È disponibile da molti fornitori in tutto il mondo {{c:lefteri:153}}.",
+  "**Costo.** Il TPU costa 3,33 €/kg {{c:lefteri:153}}.",
+  "**Sostenibilità.** In genere non si ricicla. Il riuso più comune è lo stampaggio a bassa temperatura: gli scarti si macinano e si legano di nuovo, con poca energia {{c:lefteri:152-153}}."
+ ],
+ "dubbi": [
+  "I valori del Del Curto (Tab. 13.3, p. 278) si riferiscono al poliuretano elastomerico reticolato, mentre il prezzo del Lefteri (p. 153) è quello del TPU termoplastico: le due colonne descrivono forme diverse della stessa famiglia. Nella tabella del Del Curto il prezzo del PU non è indicato."
+ ],
+ "famiglia": "Una famiglia di polimeri che comprende termoindurenti, termoplastici ed elastomeri {{c:lefteri:152}} {{c:delcurto:278}}."
+}

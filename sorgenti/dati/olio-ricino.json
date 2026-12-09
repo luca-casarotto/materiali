@@ -1,0 +1,204 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Del Curto non parla di olio di ricino: la sua colonna è n.d. Le proprietà della tabella sono quelle della poliammide Rilsan® Clear Renew ricavata dall’olio, non dell’olio stesso."
+ ],
+ "slug": "olio-ricino",
+ "nome": "Olio di ricino",
+ "sigla": "",
+ "nomeOriginale": "Castor Oil",
+ "sintesi": "Dall’olio dei semi di ricino una poliammide rinnovabile, tenace e trasparente, con le proprietà del nylon {{c:lefteri:92}} {{c:lefteri:93}}.",
+ "inBreve": [
+  "Quando la plastica smette di essere plastica? Lo stratega del design sostenibile Ezio Manzini paragona il tentativo di definire materiali in rapida evoluzione a scattare una foto di famiglia mentre tutti si muovono. Se la plastica può nascere dall’amido, dalle piume di pollo e ora dall’olio di ricino, fin dove regge la definizione di plastica come derivato del petrolio? {{c:lefteri:92}}",
+  "L’olio di ricino, che nell’immaginario è un lassativo, è un liquido viscoso estratto dai semi della pianta ed è tra gli oli vegetali più usati. Fino a poco fa le bioplastiche erano associate a oggetti fragili e usa e getta, ma hanno fatto molta strada: gli occhiali da sole dell’immagine usano Rilsan® Clear Renew di Arkema, una plastica di qualità ottica fatta di olio di ricino, con le proprietà del nylon: tenace e resistente agli urti {{c:lefteri:92}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "È tenace, molto resistente, ha basso attrito e resiste bene all’usura e allo strappo; la pianta resiste alla siccità ed è facile da coltivare. Esistono gradi trasparenti; la resistenza agli agenti chimici è limitata {{c:lefteri:93}}.",
+   "Questa {{l:pa|poliammide}} rinnovabile, cioè un nylon, si lavora facilmente con le tecniche dei termoplastici: stampaggio a iniezione, soffiaggio, stampaggio rotazionale ed estrusione. Si può caricare con molti riempitivi, come il vetro e vari coloranti, e si estrude anche in una fibra tenace per i tessuti {{c:lefteri:92}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "dueGruppi",
+   "titolo": "Dall’olio alla plastica",
+   "didascalia": "Il primo riquadro elenca le lavorazioni della poliammide da olio di ricino, il secondo gli altri usi dell’olio {{c:lefteri:92}} {{c:lefteri:93}}.",
+   "gruppi": [
+    {
+     "titolo": "La poliammide si lavora per",
+     "evidenzia": true,
+     "voci": [
+      "stampaggio a iniezione",
+      "soffiaggio",
+      "stampaggio rotazionale",
+      "estrusione",
+      "fibre tessili"
+     ]
+    },
+    {
+     "titolo": "L’olio serve anche per",
+     "voci": [
+      "lassativo e usi curativi",
+      "lubrificanti",
+      "cosmetici e saponi",
+      "biodiesel senza calore"
+     ]
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "alta",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 93
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "tenace; resistente agli urti",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "92-93"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "resiste all’usura e allo strappo; poco agli agenti chimici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 93
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "esistono gradi trasparenti, di qualità ottica",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "92-93"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "più caro di oli di semi come girasole e colza",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 93
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Si produce in molti modi {{c:lefteri:92}}.",
+  "È resistente {{c:lefteri:92}}.",
+  "Resiste bene all’usura e allo strappo {{c:lefteri:92}}.",
+  "Ha basso attrito {{c:lefteri:92}}."
+ ],
+ "contro": [
+  "Coltivarlo e lavorarlo può essere pericoloso per l’ambiente {{c:lefteri:92}}.",
+  "Resiste poco agli agenti chimici {{c:lefteri:92}}."
+ ],
+ "applicazioni": [
+  "Oltre all’uso come lassativo e ad altri usi curativi, l’olio di ricino ha più di 700 derivati, dai lubrificanti ai cosmetici per i saponi, e ora alimenta l’industria della plastica. Come molte poliammidi, questa versione rinnovabile serve soprattutto in ingegneria e negli usi impegnativi, che chiedono proprietà meccaniche superiori a quelle delle plastiche di largo consumo {{c:lefteri:93}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "stampaggio a iniezione",
+    "gemello": "stampaggio-iniezione"
+   },
+   {
+    "nome": "soffiaggio",
+    "gemello": "soffiaggio"
+   },
+   {
+    "nome": "stampaggio rotazionale",
+    "gemello": "stampaggio-rotazionale"
+   },
+   {
+    "nome": "estrusione di fibre",
+    "gemello": "tessitura"
+   }
+  ],
+  "fonte": "{{c:lefteri:92}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Oltre che come pianta ornamentale, il ricino è comune nei climi tropicali, come in Brasile e in India {{c:lefteri:93}}.",
+  "**Costo.** La fonte non dà un prezzo al kg: l’olio di ricino costa più di oli di semi simili come quelli di girasole e di colza {{c:lefteri:93}}.",
+  "**Sostenibilità.** L’ampio uso dell’olio contrasta con la tossicità della pianta, che contiene alcaloidi, glicosidi, resine e oli volatili, pericolosi per chi la coltiva; alcune città e stati degli Stati Uniti cercano di vietarne l’uso ornamentale. Dalla pianta si ricava anche la ricina, un veleno usato per armi chimiche e biologiche. Come biocarburante è insolito: diventa biodiesel senza bisogno di calore, quindi con meno energia {{c:lefteri:92}}."
+ ],
+ "famiglia": "Materiali ricavati dalle piante, tradizionali o nati da scarti agricoli e nuove ricerche; quasi tutti si rinnovano in fretta {{c:lefteri:68-69}} {{c:lefteri:72-95}}."
+}

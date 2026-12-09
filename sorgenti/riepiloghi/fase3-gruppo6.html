@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Fase 3, gruppo 6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Fase 3, gruppo 6 · aggiornato il 9 dicembre 2026</p>
+<h1>Gruppo 6 pronto: i 18 legni sono scritti (95 di 139)</h1>
+<p>Ho scritto le <strong>18 schede dei legni</strong>: 5 conifere, dal cedro rosso al tasso, e 13 latifoglie, dal tiglio all’hickory. Testi e valori vengono dal Lefteri (pp. 14–49) e, dove parla di una specie, dal Del Curto (cap. 11 senza il §11.5, più alcune pagine dei capitoli 14, 16 e 19).</p>
+<p><code>node build.js</code> supera tutti i controlli. Nel browser non sborda nulla, né a 375 px né a 1280 px; nessuna etichetta esce dai grafici; in nessuna pagina compaiono il simbolo £, marcatori non risolti o i nomi dei libri nei testi.</p>
+<div class="strip" id="strip" aria-label="Le 139 pagine previste: in teal le 95 costruite"></div>
+<p class="mute">Ogni quadratino è una pagina prevista; in teal le 95 costruite.</p>
+<div class="figs">
+<div><b>2632</b><small>valori, ciascuno con libro e pagina (erano 2065)</small></div>
+<div><b>856</b><small>valori «n.d.» (erano 609): il Del Curto non dà dati per specie</small></div>
+<div><b>27</b><small>conflitti: la balsa, già segnalata, ora compare anche nella sua scheda</small></div>
+<div><b>95</b><small>dubbi sulle fonti, 20 nuovi</small></div>
+<div><b>72</b><small>termini spiegati, nessuno nuovo</small></div>
+<div><b>18</b><small>grafici nuovi: densità tra le conifere e tra le latifoglie</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Le 18 schede</h2>
+<p class="mute">La colonna n.d. conta le celle vuote sul totale della tabella delle proprietà: 10 righe, due colonne per riga.</p>
+<table class="stack">
+<thead><tr><th>Scheda</th><th>Densità</th><th>n.d.</th><th>Dati dal Del Curto</th></tr></thead>
+<tbody>
+<tr><td data-l="Scheda"><strong>Cedro rosso</strong> <span class="mute">conifera</span></td><td data-l="Densità">380 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Pino silvestre</strong> <span class="mute">conifera</span></td><td data-l="Densità">390–690 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">esempio di legno dolce, p. 227; resina negli archi, p. 328</td></tr>
+<tr><td data-l="Scheda"><strong>Douglasia</strong> <span class="mute">conifera</span></td><td data-l="Densità">530 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Pioppo</strong> <span class="mute">conifera per il Lefteri</span></td><td data-l="Densità">448 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">tempo di rinnovo 10–20 anni, Tab. 19.1, p. 394</td></tr>
+<tr><td data-l="Scheda"><strong>Tasso</strong> <span class="mute">conifera</span></td><td data-l="Densità">670 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">più duro della balsa, p. 227</td></tr>
+<tr><td data-l="Scheda"><strong>Tiglio</strong></td><td data-l="Densità">535 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Quercia</strong></td><td data-l="Densità">720 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">i tannini contro funghi e insetti, p. 233</td></tr>
+<tr><td data-l="Scheda"><strong>Faggio</strong></td><td data-l="Densità">720 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">esempio di legno duro, p. 227</td></tr>
+<tr><td data-l="Scheda"><strong>Acero duro</strong></td><td data-l="Densità">720 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Teak</strong></td><td data-l="Densità">630–720 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">esempio di legno duro tropicale, p. 227</td></tr>
+<tr><td data-l="Scheda"><strong>Noce</strong></td><td data-l="Densità">610 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Betulla</strong></td><td data-l="Densità">580 kg/m³</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">solo una didascalia, p. 10</td></tr>
+<tr><td data-l="Scheda"><strong>Frassino</strong></td><td data-l="Densità">680 kg/m³</td><td data-l="n.d.">13/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Pioppo tremolo</strong></td><td data-l="Densità">417 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Salice</strong></td><td data-l="Densità">450 kg/m³</td><td data-l="n.d.">15/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Bosso</strong></td><td data-l="Densità">885 kg/m³</td><td data-l="n.d.">16/20</td><td data-l="Del Curto">assente</td></tr>
+<tr><td data-l="Scheda"><strong>Balsa</strong></td><td data-l="Densità">40 kg/m³ <span class="mute">e circa 0,2 g/cm³</span></td><td data-l="n.d.">12/20</td><td data-l="Del Curto">densità, p. 231; più tenera del tasso, p. 227; anima dei sandwich, pp. 306, 331–332, 336</td></tr>
+<tr><td data-l="Scheda"><strong>Hickory</strong></td><td data-l="Densità">835 kg/m³</td><td data-l="n.d.">14/20</td><td data-l="Del Curto">assente</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Come ho lavorato</h2>
+<ul>
+<li><strong>Il Del Curto parla del legno in generale.</strong> Il cap. 11 descrive struttura, umidità, difetti, proprietà e derivati del legno, ma non dà valori per le singole specie. Le sue cifre generiche (0,2–1,3 g/cm³, umidità del 12%, 20% minimo per i funghi) restano nelle pagine «Legni di conifera» e «Legni di latifoglia» e non sono state attribuite alle specie.</li>
+<li><strong>Un grafico per famiglia.</strong> Ogni scheda ha il confronto di densità con le altre conifere o con le altre latifoglie, con la specie della pagina evidenziata. Per pino e teak la barra arriva al valore più alto dell’intervallo; per la balsa le due fonti compaiono come due barre distinte, con la citazione visibile.</li>
+<li><strong>Grandezze omogenee.</strong> Il Lefteri dà quasi solo parole (rigido, tenace, tenero…). Le ho messe nelle righe giuste della tabella e non ho fatto grafici con grandezze qualitative.</li>
+<li><strong>Prezzi.</strong> Nessun legno ha un prezzo al kg nelle fonti: la riga del costo riporta il confronto a parole (per esempio il teak costa circa 5 volte la quercia).</li>
+<li><strong>Esclusioni rispettate.</strong> Non ho usato il §11.5 (p. 230), che parla del taglio e del ritiro del legno.</li>
+<li><strong>Processi.</strong> «Si lavora con…» collega le schede del sito gemello dove esistono: curvatura a vapore, giunzioni del legno, laminazione del legno, lavorazione CNC, verniciatura a spruzzo, tessitura (vimini), polpa di carta, laminazione dei compositi. Intaglio e tornitura del legno non hanno una pagina nel gemello e restano senza collegamento.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Verifiche sulle fonti</h2>
+<ul class="check">
+<li>Il controllo sul Lefteri trova tutti i numeri delle schede nuove. L’unico segnalato è il «5» del teak («circa 5 volte la quercia»), che il libro scrive in lettere («five times»). Il controllo sul Del Curto trova 40 numeri su 40.</li>
+<li>Una frase sulla betulla nel Del Curto (p. 10) è solo la didascalia di una foto: l’ho riportata come esempio, senza attribuirle altro.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Scelte e dubbi, da vedere insieme</h2>
+<ol>
+<li><strong>Il pioppo tra le conifere.</strong> Il Lefteri lo mette nella sezione «Softwood» (p. 20), anche se botanicamente è una latifoglia. Ho rispettato la sua classificazione, già usata nel sito, e l’ho scritto in un dubbio.</li>
+<li><strong>Libbre sbagliate.</strong> Per quercia (720 kg/m³ = 41 lbs/ft³), noce, betulla e frassino la conversione in libbre del Lefteri non torna. Ho riportato solo i kg/m³.</li>
+<li><strong>Balsa.</strong> 40 kg/m³ nel Lefteri e circa 0,2 g/cm³ (200 kg/m³) nel Del Curto: un fattore cinque. Entrambi i valori sono nella scheda come conflitto, senza farne la media.</li>
+<li><strong>Teak, frase corrotta.</strong> Il Lefteri (p. 32) dice che il Myanmar ha le foreste più estese «in Indonesia». Ho tenuto solo le piantagioni di Stato indonesiane, confermate a p. 33.</li>
+<li><strong>Pioppo tremolo e getto d’acqua.</strong> Textile Wood usa il getto d’acqua per sollevare la fibra, non per tagliare. Il collegamento al taglio a getto d’acqua del sito gemello indica la stessa tecnologia, non lo stesso uso: dimmi se preferisci toglierlo.</li>
+</ol>
+</section>
+
+<section class="band">
+<h2>Prossimo passo</h2>
+<p>Mi fermo qui per la tua approvazione. Restano 44 pagine: 23 schede dei materiali coltivati e 21 dei polimeri tecnici. Per il <strong>gruppo 7</strong> propongo <strong>15 schede</strong>: le 6 fibre (fibra di cocco, corteccia, crine, cellulosa, seta, cellulosa batterica), i 4 materiali animali (cuoio, pelle di pesce, squame, proteine) e i primi 5 vegetali (alghe, sughero, bambù, rattan, canapa).</p>
+</section>
+<script>
+const s=document.getElementById('strip');for(let i=0;i<139;i++){const e=document.createElement('i');if(i<95)e.className='f';s.appendChild(e)}
+</script>
+</body>
+</html>

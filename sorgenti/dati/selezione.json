@@ -1,0 +1,117 @@
+{
+ "tipo": "approfondimento",
+ "slug": "selezione",
+ "titolo": "La selezione dei materiali",
+ "descrizione": "Come si sceglie un materiale: famiglie, fasi del progetto, vincoli e obiettivi.",
+ "sintesi": "Scegliere un materiale vuol dire cercare il profilo di proprietà che risponde ai requisiti del progetto, tenendo conto della forma e del processo che lo rendono realizzabile {{c:delcurto:2-4}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Perché la scelta conta",
+   "paragrafi": [
+    "Il materiale decide se un prodotto svolge la sua funzione, quali forme si possono ottenere e quali sensazioni suscita in chi lo usa. Per questo la scelta non può essere casuale: deve essere consapevole e motivata {{c:delcurto:2}}.",
+    "Ai materiali si chiede di reggere carichi, di isolare o di condurre calore ed elettricità, di trasmettere o riflettere la luce, di resistere ad ambienti aggressivi, contenendo allo stesso tempo costi e impatto ambientale {{c:delcurto:2}}.",
+    "Durante il progetto non si cerca direttamente un materiale, ma un insieme di valori di proprietà: il {{t:profilo di proprietà|l’insieme degli attributi di un materiale: proprietà, modi di trasformarlo, conseguenze ambientali dell’uso, applicazioni tipiche}} che risponde meglio alle esigenze {{c:delcurto:3-4}}. Le proprietà sono spiegate nella pagina {{l:proprieta|Le proprietà dei materiali}} {{c:delcurto:3}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le famiglie di materiali",
+   "intro": [
+    "Per orientarsi, i materiali si raggruppano in famiglie: i membri di una famiglia hanno proprietà, lavorazioni e talvolta applicazioni simili. Le famiglie si dividono poi in classi, sottoclassi e singoli materiali {{c:delcurto:3-4}}."
+   ],
+   "voci": [
+    {
+     "nome": "Metalli",
+     "paragrafi": [
+      "Atomi di uno o più elementi metallici, come ferro, rame e alluminio, a volte con piccole quantità di elementi non metallici come carbonio o azoto {{c:delcurto:19}}."
+     ]
+    },
+    {
+     "nome": "Polimeri",
+     "paragrafi": [
+      "Comprendono gli elastomeri. Sono materiali organici fatti di lunghe catene a base di carbonio {{c:delcurto:3-4}} {{c:delcurto:19-20}}."
+     ]
+    },
+    {
+     "nome": "Ceramici",
+     "paragrafi": [
+      "Comprendono i vetri. Ne fanno parte anche i ceramici tradizionali come argille e porcellane, i ceramici avanzati come allumina e zirconia, e i cementi {{c:delcurto:4}} {{c:delcurto:20}}."
+     ]
+    },
+    {
+     "nome": "Compositi",
+     "paragrafi": [
+      "Uniscono due o più materiali della stessa famiglia o di famiglie diverse, e si considerano di solito una famiglia a sé {{c:delcurto:4}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Materiale, forma e processo",
+   "paragrafi": [
+    "La scelta del materiale e quella della tecnologia sono legate: un materiale si lavora con alcuni processi e non con altri, e il processo può a sua volta modificarne le proprietà {{c:delcurto:3}}.",
+    "Anche la forma conta: forme allungate e forme cave richiedono processi diversi, e la scelta del processo dipende molto dalla forma del prodotto {{c:delcurto:4}}. Le influenze vanno nei due sensi e diventano più strette quanto più il progetto è sofisticato {{c:delcurto:7}}. I processi sono trattati nel sito gemello «Processi per il design» {{c:delcurto:7}}."
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Le fasi del progetto",
+   "intro": [
+    "Il percorso parte dal bisogno, descritto nel brief come elenco di requisiti, e arriva alle specifiche finali: la {{t:distinta base|elenco dei componenti e dei materiali di un prodotto; in inglese BOM, Bill Of Materials}}. Spesso si parte da un prodotto esistente da migliorare o da rendere meno costoso {{c:delcurto:4-5}}."
+   ],
+   "voci": [
+    {
+     "nome": "Concept",
+     "paragrafi": [
+      "Si confrontano soluzioni alternative. Bastano valori indicativi delle proprietà, ma per il maggior numero possibile di materiali: tutte le opzioni sono aperte {{c:delcurto:5}}."
+     ]
+    },
+    {
+     "nome": "Progetto preliminare",
+     "paragrafi": [
+      "Si fanno un primo dimensionamento e una prima scelta di materiali e processi. La rosa si restringe e servono dati più precisi, presi da manuali e software dedicati a una famiglia. Il rischio è perdere di vista le alternative {{c:delcurto:5-6}}."
+     ]
+    },
+    {
+     "nome": "Progetto esecutivo",
+     "paragrafi": [
+      "Restano pochi materiali, a volte uno solo, e i dati vengono dalle schede tecniche dei produttori. Le proprietà variano con la produzione: per i componenti critici si fanno prove su un campione del materiale che si userà davvero {{c:delcurto:6}}."
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "definizioni",
+   "titolo": "Vincoli e obiettivi",
+   "intro": [
+    "Prima di cercare i candidati bisogna distinguere due tipi di requisiti. Nell’esempio di una sedia: che non si rompa e non si deformi troppo sono vincoli; essere più leggera e meno costosa possibile sono obiettivi {{c:delcurto:7}}."
+   ],
+   "voci": [
+    {
+     "nome": "Vincolo",
+     "paragrafi": [
+      "Condizione che va rispettata per forza, di solito una soglia su una proprietà del materiale o su una caratteristica del processo {{c:delcurto:7}}."
+     ],
+     "progetto": "I materiali fuori dai limiti, anche per una sola proprietà, si scartano subito {{c:delcurto:7}}."
+    },
+    {
+     "nome": "Obiettivo",
+     "paragrafi": [
+      "Grandezza da portare al valore più alto o più basso possibile: spesso costo, massa o volume, ma possono essercene altre {{c:delcurto:7}}."
+     ],
+     "progetto": "I materiali rimasti si mettono in classifica secondo l’obiettivo {{c:delcurto:7-8}}."
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Il percorso in quattro passi",
+   "paragrafi": [
+    "Prima si traducono le funzioni del componente in proprietà e vincoli. Poi si scartano i materiali che non li rispettano. Si ordinano i rimasti secondo l’obiettivo. Infine ci si documenta sui primi della classifica: non basta prendere il primo, bisogna capire come si usa e come si progetta con esso {{c:delcurto:7-8}}.",
+    "Le informazioni si trovano in manuali, schede tecniche dei fornitori, banche dati e siti qualificati {{c:delcurto:8}}. La scelta del processo segue una strada parallela: vincoli di dimensione, forma, precisione e compatibilità con il materiale escludono i processi inadatti {{c:delcurto:8}}."
+   ]
+  }
+ ]
+}

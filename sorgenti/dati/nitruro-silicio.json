@@ -1,0 +1,248 @@
+{
+ "tipo": "scheda",
+ "conflitti": [],
+ "dubbi": [
+  "Il Lefteri (p. 228) dà la resistenza a compressione come «4 million psi»: è un’unità non SI e il valore convertito non è nel libro, quindi la scheda la descrive solo a parole.",
+  "Nel grafico i valori di peso (0,4) e attrito (0,2) rispetto all’acciaio sono ricavati da «60% lighter» e «80% lower» (p. 229); le etichette riportano le frasi della fonte.",
+  "Il Del Curto nomina il nitruro di silicio solo come esempio (p. 20; p. 148 è nei §§6.14–6.18, esclusi): la sua colonna è n.d."
+ ],
+ "slug": "nitruro-silicio",
+ "nome": "Nitruro di silicio",
+ "sigla": "",
+ "nomeOriginale": "Silicon Nitride",
+ "sintesi": "Un ceramico avanzato nato per i motori a reazione: resistentissimo a compressione, leggero e liscissimo, è il materiale delle sfere dei cuscinetti {{c:lefteri:228}}.",
+ "inBreve": [
+  "La famiglia dei nitruri e dei carburi comprende alcune delle sostanze artificiali più dure, usate per lo più nell’ingegneria di punta. Il nitruro di silicio sfugge di solito ai designer, in parte per il costo, in parte perché alcune sue qualità non sono ancora arrivate ai prodotti di consumo; ma merita un posto nella loro tavolozza {{c:lefteri:228}}.",
+  "In questa famiglia è il terzo materiale più duro. Fu sintetizzato negli anni Sessanta, quando l’esplorazione spaziale produceva molti materiali nuovi, per resistere alle condizioni estreme dei motori a reazione {{c:lefteri:228}}.",
+  "Anche tra i materiali superresistenti si distingue. La resistenza a compressione è tale che un pezzo grande come una zolletta di zucchero reggerebbe 80 elefanti; un cavo di 2,5 cm di diametro solleverebbe 50 auto. E se una sua sfera da cuscinetto fosse grande come la Terra, il picco più alto della superficie misurerebbe appena 6 metri {{c:lefteri:228}}."
+ ],
+ "struttura": {
+  "titolo": "Rispetto all’acciaio",
+  "paragrafi": [
+   "È tre volte più duro dell’{{l:acciaio|acciaio}} ma più leggero del 60%, con un attrito più basso dell’80%, ed è più rigido della maggior parte dei metalli comuni {{c:lefteri:229}}.",
+   "Resiste molto all’usura e agli shock termici e ha un’eccellente resistenza a compressione {{c:lefteri:229}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Il nitruro di silicio rispetto all’acciaio",
+   "unita": "acciaio = 1",
+   "didascalia": "Durezza, peso e attrito del nitruro di silicio, fatto 1 il valore dell’acciaio {{c:lefteri:229}}.",
+   "voci": [
+    {
+     "nome": "Acciaio (riferimento)",
+     "valore": {
+      "v": "1",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 229
+      }
+     }
+    },
+    {
+     "nome": "Durezza del nitruro",
+     "valore": {
+      "v": "tre volte l’acciaio",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 229
+      }
+     },
+     "evidenzia": true,
+     "numero": 3
+    },
+    {
+     "nome": "Peso del nitruro",
+     "valore": {
+      "v": "60% più leggero",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 229
+      }
+     },
+     "evidenzia": true,
+     "numero": 0.4
+    },
+    {
+     "nome": "Attrito del nitruro",
+     "valore": {
+      "v": "80% in meno",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 229
+      }
+     },
+     "evidenzia": true,
+     "numero": 0.2
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "più leggero dell’acciaio del 60%",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "più rigido della maggior parte dei metalli comuni",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "altissima a compressione e a trazione; estremamente duro",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": "228-229"
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "adatto a parti di motore ad alta temperatura",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "alta resistenza agli shock termici",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "alta resistenza all’usura; attrito dell’80% più basso dell’acciaio",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "superficie liscissima",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 228
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "alto se prodotto in modo tradizionale; più conveniente se sinterizzato",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 229
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "Ha una resistenza a compressione altissima {{c:lefteri:228}}.",
+  "Resiste agli shock termici {{c:lefteri:228}}.",
+  "Resiste molto all’usura {{c:lefteri:228}}.",
+  "È relativamente leggero {{c:lefteri:228}}."
+ ],
+ "contro": [
+  "Si trova solo presso fornitori specializzati {{c:lefteri:228}}.",
+  "Prodotto con i metodi tradizionali è carissimo {{c:lefteri:228}}."
+ ],
+ "applicazioni": [
+  "Conta per le sue proprietà fisiche e meccaniche più che per l’aspetto. È ideale per componenti sotto carico e parti di motore, soprattutto ad alta temperatura: il motore principale dello Space Shuttle, missili militari e giroscopi. Si usa anche per i cuscinetti dei mulinelli da pesca in mare, delle bici da corsa, dei pattini e degli skateboard {{c:lefteri:229}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "pressatura a secco e isostatica a caldo e a freddo",
+    "gemello": "pressatura-ceramica"
+   },
+   {
+    "nome": "stampaggio a iniezione di polveri ceramiche"
+   },
+   {
+    "nome": "estrusione"
+   },
+   {
+    "nome": "colaggio",
+    "gemello": "colaggio-ceramico"
+   },
+   {
+    "nome": "rettifica con mole diamantate",
+    "gemello": "rettifica-levigatura"
+   }
+  ],
+  "fonte": "{{c:lefteri:228}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Si trova presso fornitori specializzati in tutto il mondo {{c:lefteri:229}}. Ne esistono vari tipi a seconda di come è consolidato: pressato a caldo, anche isostaticamente, sinterizzato con o senza pressione, o legato per reazione {{c:lefteri:228}}.",
+  "**Costo.** La fonte non dà un prezzo al kg. Il costo alto ne ha limitato l’uso in passato, ma il nuovo nitruro sinterizzato è molto più conveniente {{c:lefteri:229}}.",
+  "**Sostenibilità.** I nuovi metodi di sinterizzazione accorciano la lavorazione e consumano molta meno energia di quelli tradizionali {{c:lefteri:228}}."
+ ],
+ "famiglia": "Ceramici avanzati: nitruri e carburi {{c:lefteri:228}}; il nitruro di silicio è tra i composti puri dei ceramici avanzati {{c:delcurto:20}}."
+}

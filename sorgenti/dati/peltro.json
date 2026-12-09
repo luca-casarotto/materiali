@@ -1,0 +1,323 @@
+{
+ "tipo": "scheda",
+ "slug": "peltro",
+ "nome": "Peltro",
+ "sigla": "",
+ "nomeOriginale": "Pewter",
+ "sintesi": "Una lega di stagno molto malleabile che si lucida bene e non si ossida, legata a un’immagine tradizionale e artigianale {{c:lefteri:172-173}}.",
+ "inBreve": [
+  "Se la parola «tradizionale» fosse un materiale, potrebbe essere il peltro. È difficile trovarne usi nel design contemporaneo: più di altri metalli ha associazioni storiche, come i boccali, e si usa almeno dai tempi degli egizi {{c:lefteri:172}}.",
+  "Le aziende del settore puntano sui valori tradizionali dell’artigianato; solo pochi designer contemporanei lo usano, per esempio in collezioni di stoviglie che lo allontanano dal boccale {{c:lefteri:172}}."
+ ],
+ "struttura": {
+  "titolo": "Com’è fatto",
+  "paragrafi": [
+   "La sua qualità tecnica più evidente è la malleabilità, che viene dall’alta quota di {{l:stagno|stagno}}, almeno l’85%. Il resto è {{l:rame|rame}}, antimonio e un pizzico di bismuto: rame e antimonio induriscono lo stagno, che da solo è tenero {{c:lefteri:172}}.",
+   "La quantità di stagno cambia molto con il luogo e l’epoca: il peltro dei romani conteneva circa il 70% di stagno e il 30% di piombo, mentre il peltro fine arriva al 95% di stagno {{c:lefteri:172}}.",
+   "Fonde a una temperatura relativamente bassa, 250 °C {{c:lefteri:173}}."
+  ]
+ },
+ "schemi": [
+  {
+   "id": "confronto",
+   "titolo": "Dove fonde il peltro",
+   "unita": "°C",
+   "didascalia": "Temperatura di fusione di alcuni metalli e leghe {{c:lefteri:165-186}} {{c:delcurto:121}} {{c:delcurto:130}} {{c:delcurto:136}} {{c:delcurto:140}}.",
+   "voci": [
+    {
+     "nome": "Stagno",
+     "valore": {
+      "v": "232",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 181
+      }
+     }
+    },
+    {
+     "nome": "Peltro",
+     "valore": {
+      "v": "250",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 173
+      }
+     },
+     "evidenzia": true
+    },
+    {
+     "nome": "Zinco",
+     "valore": {
+      "v": "419,5",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 140
+      }
+     }
+    },
+    {
+     "nome": "Magnesio",
+     "valore": {
+      "v": "650",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 177
+      }
+     }
+    },
+    {
+     "nome": "Alluminio",
+     "valore": {
+      "v": "660",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 175
+      }
+     }
+    },
+    {
+     "nome": "Rame",
+     "valore": {
+      "v": "1083",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 130
+      }
+     }
+    },
+    {
+     "nome": "Nichel",
+     "valore": {
+      "v": "1455",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 186
+      }
+     }
+    },
+    {
+     "nome": "Ferro",
+     "valore": {
+      "v": "1536",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 121
+      }
+     }
+    },
+    {
+     "nome": "Titanio",
+     "valore": {
+      "v": "1668",
+      "u": "°C",
+      "fonte": {
+       "libro": "delcurto",
+       "pagina": 136
+      }
+     }
+    },
+    {
+     "nome": "Platino",
+     "valore": {
+      "v": "1768,3",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 165
+      }
+     }
+    },
+    {
+     "nome": "Tungsteno",
+     "valore": {
+      "v": "3410",
+      "u": "°C",
+      "fonte": {
+       "libro": "lefteri",
+       "pagina": 179
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "proprieta": [
+  {
+   "id": "densita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "modulo",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "resistenza",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "allungamento",
+   "lefteri": {
+    "v": "molto malleabile",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 173
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tenacita",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "tmax",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "conducibilita-termica",
+   "lefteri": {
+    "v": "n.d."
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "durabilita",
+   "lefteri": {
+    "v": "non si ossida",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 173
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "ottiche",
+   "lefteri": {
+    "v": "si lucida molto",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 173
+    }
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  },
+  {
+   "id": "costo",
+   "lefteri": {
+    "v": "30",
+    "u": "£/kg",
+    "fonte": {
+     "libro": "lefteri",
+     "pagina": 173
+    },
+    "daVerificare": true
+   },
+   "delcurto": {
+    "v": "n.d."
+   }
+  }
+ ],
+ "pro": [
+  "È malleabile {{c:lefteri:172}}.",
+  "Non si ossida {{c:lefteri:172}}.",
+  "Si lucida molto {{c:lefteri:172}}.",
+  "Non è tossico {{c:lefteri:173}}.",
+  "È riciclabile {{c:lefteri:172}}."
+ ],
+ "contro": [
+  "Può soffrire dell’associazione con i processi produttivi del passato {{c:lefteri:172}}."
+ ],
+ "applicazioni": [
+  "I campi d’uso principali sono piatti, boccali di stile antico e oggetti ornamentali, in particolare per le chiese {{c:lefteri:173}}."
+ ],
+ "siLavoraCon": {
+  "processi": [
+   {
+    "nome": "colata per gravità"
+   },
+   {
+    "nome": "fusione in sabbia",
+    "gemello": "fusione-sabbia"
+   },
+   {
+    "nome": "fusione centrifuga",
+    "gemello": "fusione-centrifuga"
+   },
+   {
+    "nome": "colata in stampi di gomma o silicone"
+   },
+   {
+    "nome": "formatura a freddo"
+   },
+   {
+    "nome": "laminazione"
+   },
+   {
+    "nome": "tornitura in lastra",
+    "gemello": "tornitura-lastra"
+   },
+   {
+    "nome": "stampaggio della lamiera",
+    "gemello": "stampaggio-lamiera"
+   },
+   {
+    "nome": "formatura a mano"
+   },
+   {
+    "nome": "ricottura, tempra e rinvenimento"
+   }
+  ],
+  "fonte": "{{c:lefteri:172}}"
+ },
+ "provenienza": [
+  "**Provenienza.** Il maggior produttore di stagno è la Cina, ma l’industria del peltro britannica ha il suo centro a Sheffield {{c:lefteri:173}}.",
+  "**Costo.** 39,17 €/kg, prezzo da verificare {{c:lefteri:173}}.",
+  "**Sostenibilità.** Ingredienti come piombo e antimonio sono un problema serio e nel peltro moderno non si usano più. Il peltro è riciclabile {{c:lefteri:172}}."
+ ],
+ "dubbi": [
+  "Il Lefteri (p. 173) dà il costo come «£30 ($20) per kg»: le due cifre sono incoerenti, perché altrove nel libro il dollaro vale meno della sterlina. Il prezzo è segnato da verificare."
+ ],
+ "famiglia": "Leghe di stagno {{c:lefteri:172}}."
+}

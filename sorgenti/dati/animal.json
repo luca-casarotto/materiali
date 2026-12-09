@@ -1,0 +1,108 @@
+{
+ "tipo": "sottocategoria",
+ "slug": "animal",
+ "titolo": "Di origine animale",
+ "originale": "Grown — Animal",
+ "descrizione": "Cuoio, pelle di pesce, squame e proteine.",
+ "sintesi": "Quattro materiali di origine animale: il cuoio, materiale tradizionale, e tre materiali che nascono da scarti o da ricerche recenti {{c:lefteri:62-67}} {{c:lefteri:70-71}}.",
+ "blocchi": [
+  {
+   "tipo": "testo",
+   "titolo": "Che cosa li accomuna",
+   "paragrafi": [
+    "Cuoio e {{l:pelle-pesce|pelle di pesce}} respingono l’acqua e offrono una buona presa; la pelle di pesce ha resistenza a trazione e allo strappo relativamente alte ed è traspirante {{c:lefteri:63}} {{c:lefteri:65}}.",
+    "Squame e proteine sono materiali ancora sperimentali: il composito di squame sembra una plastica, si colora facilmente e si scioglie in acqua; la {{l:proteine|plastica da proteine}} è trasparente, fragile e biodegradabile {{c:lefteri:67}} {{c:lefteri:71}}. Molti di questi progetti partono da scarti, come le {{l:squame|squame di pesce}} {{c:lefteri:13}}."
+   ]
+  },
+  {
+   "tipo": "elencoSchede",
+   "titolo": "Le quattro schede",
+   "intro": [
+    "Ogni materiale ha la sua scheda {{c:lefteri:62-67}} {{c:lefteri:70-71}}."
+   ]
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Costo e disponibilità",
+   "colonne": [
+    "Materiale",
+    "Costo",
+    "Disponibilità"
+   ],
+   "righe": [
+    {
+     "slug": "cuoio",
+     "nome": "Cuoio",
+     "celle": [
+      {
+       "v": "molto variabile: dipende da manodopera, qualità, dimensione della pelle e scarti dovuti alla sua forma",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 63
+       }
+      },
+      {
+       "v": "largamente disponibile",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 63
+       }
+      }
+     ]
+    },
+    {
+     "slug": "pelle-pesce",
+     "nome": "Pelle di pesce",
+     "celle": [
+      {
+       "v": "prezzo moderato",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 64
+       }
+      },
+      {
+       "v": "pesci di mare e d’acqua dolce di tutto il mondo",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 65
+       }
+      }
+     ]
+    },
+    {
+     "slug": "squame",
+     "nome": "Squame di pesce",
+     "celle": [
+      {
+       "v": "n.d."
+      },
+      {
+       "v": "non ancora in commercio",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 67
+       }
+      }
+     ]
+    },
+    {
+     "slug": "proteine",
+     "nome": "Proteine",
+     "celle": [
+      {
+       "v": "n.d."
+      },
+      {
+       "v": "in sviluppo, non ancora in commercio",
+       "fonte": {
+        "libro": "lefteri",
+        "pagina": 71
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
