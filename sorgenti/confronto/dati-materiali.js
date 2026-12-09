@@ -20,7 +20,8 @@ function genera(schede, amb, FONTI) {
   const ordineRighe = [...config.righe.base, ...config.righe.polimeri];
   const righe = ordineRighe.map(id => {
     const def = config.definizioniRighe[id];
-    return { id, nome: def.nome, unita: def.unita === 'come nella fonte' ? '' : def.unita, grafico: !!UNITA[id], unitaBase: UNITA[id] ? UNITA[id].base : undefined };
+    return { id, nome: def.nome, unita: def.unita === 'come nella fonte' ? '' : def.unita, grafico: !!UNITA[id], unitaBase: UNITA[id] ? UNITA[id].base : undefined,
+      notaAsse: id === 'costo' ? 'Costo: prezzi delle fonti del 2014/15; quelli del Lefteri sono convertiti da sterline a euro al cambio medio 2014–2015 (' + String(cambio).replace('.', ',') + ' €/£).' : undefined };
   });
   const regoleUsate = new Set();
   const grandezze = REGOLE.grandezzeResistenza.map(g => ({ chiave: g.chiave, re: new RegExp(g.cerca, 'i') }));
