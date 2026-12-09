@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il dimensionamento – Materiali per il design</title>
+<meta name="description" content="Sforzo, deformazione, modulo di elasticità e flessione: come si verifica che un oggetto non si rompa e non si deformi troppo.">
+<link rel="stylesheet" href="assets/stile.css">
+</head>
+<body style="--famiglia:var(--testo-2)">
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata"><div class="contenitore">
+<span class="marchio"><a href="index.html">Materiali per il design</a></span>
+<nav aria-label="Sezioni" class="nav-principale"><a href="index.html">Home</a> <a href="grown.html">Coltivati</a> <a href="oil-based.html">Da petrolio</a> <a href="mined.html">Estratti</a> <a href="materiali.html">Indice A–Z</a> <a href="glossario.html">Glossario</a></nav>
+</div></header>
+<main id="contenuto" class="contenitore">
+<p class="briciole"><a href="index.html">Home</a> › <span>Approfondimenti</span> › <span aria-current="page">Il dimensionamento</span></p>
+<p class="categoria" style="background:color-mix(in srgb, var(--famiglia) 16%, white)">Approfondimento</p>
+<h1>Il dimensionamento</h1>
+
+<p class="sintesi">Note le forze e la forma, si calcola se un materiale è abbastanza resistente per non rompersi e abbastanza rigido per non deformarsi più del voluto.</p>
+<section class="sezione" aria-labelledby="b0"><h2 id="b0">Che cosa si vuole sapere</h2><p>Con quale materiale fare un cavo di 10 mm² che regga 300 kg? Quanto spessa deve essere una panchina di <a href="marmo.html">marmo</a> su cui salgono dieci persone? Perché le travi dei ponti d’<a href="acciaio.html">acciaio</a> hanno la sezione a doppia T? Sono le domande a cui risponde il dimensionamento.</p>
+<p>Qualsiasi oggetto caricato cambia dimensioni: tanto un elastico da portapacchi, in modo evidente, quanto un blocco di marmo, in modo quasi impercettibile. Prevedere di quanto si deforma è importante quanto sapere se si romperà: una mensola che si flette troppo è già un difetto.</p></section>
+<section class="sezione" aria-labelledby="b1"><h2 id="b1">Sforzo, deformazione e rigidità</h2><p>Lo sforzo è la forza divisa per la sezione resistente, σ = F/A₀, e si misura in MPa, cioè N/mm². La deformazione è l’allungamento diviso per la lunghezza iniziale: due barre che si allungano di 5 cm, una lunga 10 cm e l’altra 100 cm, sono deformate in modo molto diverso. Entrambe le grandezze sono spiegate nella pagina <a href="proprieta.html">Le proprietà dei materiali</a>.</p>
+<p>Nel tratto elastico vale la legge di Hooke, σ = E · ε: a parità di sforzo, più alto è il modulo di elasticità E, meno il materiale si deforma.</p>
+<p>Il modulo dell’acciaio vale 200 000 MPa, che nelle tabelle si scrive 200 GPa. Conviene convertire subito tutti i dati in N, mm e MPa: così anche i risultati escono in queste unità e si evitano errori.</p></section>
+<section class="sezione" aria-labelledby="b2"><h2 id="b2">Modulo di elasticità e sforzo critico</h2><p>Valori tipici per le principali classi di materiali. Lo sforzo critico è lo sforzo di snervamento o, per i materiali che si rompono senza deformarsi plasticamente, lo sforzo di rottura.</p><div class="tabella-scorri"><table class="tabella-proprieta" aria-labelledby="b2"><thead><tr><th scope="col">Materiale</th><th scope="col">Modulo di elasticità E (GPa)</th><th scope="col">Sforzo critico (MPa)</th></tr></thead><tbody><tr><th scope="row">Acciaio</th><td>200</td><td>300</td></tr><tr><th scope="row">Acciaio inossidabile</th><td>200</td><td>550</td></tr><tr><th scope="row">Alluminio</th><td>74</td><td>260</td></tr><tr><th scope="row">Rame</th><td>125</td><td>50</td></tr><tr><th scope="row">Polietilene</th><td>0,8</td><td>30</td></tr><tr><th scope="row">Policarbonato</th><td>2,2</td><td>65</td></tr><tr><th scope="row">Calcestruzzo</th><td>20</td><td>2*</td></tr><tr><th scope="row">Vetro</th><td>70</td><td>30*</td></tr><tr><th scope="row">Composito fibre di vetro</th><td>22</td><td>150</td></tr><tr><th scope="row">Composito fibre di carbonio</th><td>110</td><td>800</td></tr><tr><th scope="row">Legno massello</th><td>15</td><td>50</td></tr><tr><th scope="row">Gomma naturale</th><td>0,002</td><td>25</td></tr></tbody></table></div><p>I valori con l’asterisco sono resistenze a compressione. Gli stessi dati compaiono nel confronto dei dodici materiali della pagina <a href="proprieta.html">Le proprietà dei materiali</a>.</p>
+<p>A parità di forma e di sforzo, un polimero di largo uso, con E intorno a 2 GPa, si deforma circa 100 volte più dell’acciaio; un elastomero circa 100 000 volte; il legno circa 10 volte, un rapporto calcolato con E ≈ 20 GPa per renderlo facile da ricordare, anche se la tabella riporta 15.</p></section>
+<section class="sezione" aria-labelledby="b3"><h2 id="b3">Le due verifiche</h2><p>Per un oggetto tirato o compresso si controllano due cose. La resistenza: lo sforzo critico del materiale deve superare lo sforzo che agisce, F/A₀. La rigidità: il modulo E deve essere abbastanza alto da tenere l’allungamento sotto il massimo ammesso dal progetto.</p>
+<p>Le stesse formule, girate, danno la sezione necessaria o la forza massima applicabile quando il materiale è già scelto: si risolve ogni volta un’equazione con una sola incognita.</p></section>
+<aside class="aggiunge sezione" aria-labelledby="b4"><h2 id="b4">Il carico di punta</h2><p>Una barra lunga e sottile compressa sembra reggere molto, se si guarda solo lo sforzo. In realtà si piega di lato e cede per flessione: è il <dfn>carico di punta</dfn> <span class="definizione">(inflessione laterale di una barra snella compressa, che cede per flessione molto prima di quanto direbbe il solo sforzo di compressione; in inglese buckling)</span>.</p>
+<p>Per evitarlo la barra non deve essere troppo snella. Il calcolo esatto dipende dai vincoli; come indicazione, per una barra ben vincolata il rapporto tra lunghezza e dimensione trasversale non dovrebbe superare 100, cioè circa 1 cm² di sezione per 1 m di lunghezza.</p></aside>
+<section class="sezione" aria-labelledby="b5"><h2 id="b5">La flessione</h2><p>Quando una trave si inflette, le fibre da un lato si allungano e sono tese, quelle dall’altro si accorciano e sono compresse. In mezzo c’è l’<dfn>asse neutro</dfn> <span class="definizione">(linea della sezione in cui le fibre di un elemento inflesso non sono né tese né compresse)</span>; se la sezione è simmetrica, è a metà altezza.</p><figure class="figura-schema"><div class="schema-scorri"><svg viewBox="0 0 640 330" role="img" aria-labelledby="trave-38-t trave-38-d" class="schema">
+<title id="trave-38-t">Trave su due appoggi caricata al centro</title>
+<desc id="trave-38-d">Una trave poggia su due appoggi e porta al centro una forza F; ciascun appoggio reagisce con F/2. La trave si inflette: le fibre sopra l'asse neutro sono compresse e si accorciano, quelle sotto sono tese e si allungano; sull'asse neutro non c'è sforzo. Lo spostamento massimo al centro è la freccia.</desc>
+<rect x="80" y="100" width="480" height="40" class="trave-ombra"/>
+<path d="M80 100 Q320 160 560 100 L560 120 Q320 180 80 120 Z" class="zona-compressa"/>
+<path d="M80 120 Q320 180 560 120 L560 140 Q320 200 80 140 Z" class="zona-tesa"/>
+<path d="M80 100 Q320 160 560 100 L560 140 Q320 200 80 140 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M80 120 Q320 180 560 120" class="asse-neutro"/>
+<polygon points="80,141 64,170 96,170" class="appoggio"/><polygon points="560,141 544,170 576,170" class="appoggio"/>
+<line x1="320" y1="20" x2="320.0" y2="112.0" class="forza"/><polygon points="320,126 327.0,112.0 313.0,112.0" class="forza-punta"/>
+<text x="334" y="40" class="et-forte">F</text>
+<line x1="80" y1="232" x2="80.0" y2="192.0" class="forza"/><polygon points="80,178 73.0,192.0 87.0,192.0" class="forza-punta"/><line x1="560" y1="232" x2="560.0" y2="192.0" class="forza"/><polygon points="560,178 553.0,192.0 567.0,192.0" class="forza-punta"/>
+<text x="80" y="254" text-anchor="middle" class="et-forte">F/2</text><text x="560" y="254" text-anchor="middle" class="et-forte">F/2</text>
+<line x1="420" y1="140" x2="420" y2="165" class="quota"/>
+<text x="430" y="190" class="et">freccia δ</text>
+<text x="150" y="84" class="et">sopra: compressione, fibre accorciate</text>
+<text x="170" y="222" class="et">sotto: trazione, fibre allungate</text>
+<line x1="470" y1="139" x2="540" y2="282" class="quota"/>
+<text x="560" y="300" text-anchor="end" class="et">asse neutro: né teso né compresso</text>
+<text x="320" y="322" text-anchor="middle" class="et">la trave scarica è tratteggiata; la deformata è esagerata</text>
+</svg></div><figcaption>Schema qualitativo di una trave su due appoggi caricata al centro.</figcaption></figure><p>Lo sforzo è nullo sull’asse neutro e massimo nelle fibre più lontane. Oltre alla deformazione locale c’è lo spostamento d’insieme della trave, la freccia, che aumenta con il momento applicato e con la lunghezza, e diminuisce con il momento di inerzia e con il modulo E: una mensola d’acciaio (E = 200 GPa) si flette molto meno di una di polimero (E = 2 GPa).</p></section>
+<section class="sezione" aria-labelledby="b6"><h2 id="b6">Il momento di inerzia</h2><p>Una tavola si flette meno se è messa di taglio che se è messa di piatto: conta come è disposta la sezione. Lo misura il <dfn>momento di inerzia</dfn> <span class="definizione">(grandezza geometrica della sezione che misura quanto si oppone alla flessione; si esprime in mm⁴)</span>.</p><div class="griglia-card"><div class="card"><h3>Altezza e larghezza</h3><p>Il momento di inerzia cresce con il cubo dell’altezza e solo in proporzione alla larghezza. Per una sezione rettangolare larga w e alta h vale I = w · h³/12.</p><p class="per-progetto"><b>Per il progetto:</b> Per questo le travi in legno di un tetto si mettono con il lato lungo in verticale.</p></div><div class="card"><h3>Sezione a doppia T</h3><p>A parità di area, e quindi di materiale, è la sezione con il momento di inerzia più alto.</p><p class="per-progetto"><b>Per il progetto:</b> Quasi tutte le travi d’acciaio di solai e ponti hanno questa sezione.</p></div><div class="card"><h3>Sezioni cave</h3><p>A parità di area hanno un momento di inerzia più alto delle sezioni piene.</p><p class="per-progetto"><b>Per il progetto:</b> Pali della luce, lampioni e strutture dei gazebo sono cavi: più rigidi a parità di peso.</p></div></div></section>
+<section class="sezione" aria-labelledby="b7"><h2 id="b7">Formule per la sezione rettangolare</h2><p>Due casi semplici ma frequenti. L è la distanza tra gli appoggi o la lunghezza dell’asta, w la larghezza, h lo spessore, E il modulo di elasticità; forze in N, lunghezze in mm, sforzi e moduli in MPa.</p><div class="tabella-scorri"><table class="tabella-proprieta" aria-labelledby="b7"><thead><tr><th scope="col">Caso</th><th scope="col">Momento massimo</th><th scope="col">Sforzo massimo σ</th><th scope="col">Freccia massima δ</th></tr></thead><tbody><tr><th scope="row">Trave su due appoggi, forza F al centro</th><td>F · L/4, al centro</td><td>3 · F · L/(2 · w · h²)</td><td>F · L³/(4 · E · w · h³)</td></tr><tr><th scope="row">Asta incastrata, forza F all’estremo libero</th><td>F · L, nell’incastro</td><td>6 · F · L/(w · h²)</td><td>4 · F · L³/(E · w · h³)</td></tr></tbody></table></div><p>Girando le formule si ottengono lo sforzo critico e il modulo minimi che il materiale deve avere, oppure lo spessore h necessario o la forza massima ammessa.</p></section>
+</main>
+<footer class="piede contenitore"><hr>
+<p class="piede-fonti">Fonti: C. Lefteri, <i>Materials for design</i>, Laurence King, 2014.<br>
+B. Del Curto, C. Marano, M.P. Pedeferri (A cura di), <i>Materiali per il design: Introduzione ai materiali e alle loro proprietà</i>, CEA, 2015.</p>
+<p>Nota. Le informazioni variabili nel tempo, come i prezzi, fanno riferimento al 2014/15.</p>
+<p>Progetto del <a href="https://iuav.unifind.cineca.it/get/person/004039">prof. Luca Casarotto</a> dell'<a href="https://www.iuav.it">Università Iuav di Venezia</a>, realizzato con Claude</p>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

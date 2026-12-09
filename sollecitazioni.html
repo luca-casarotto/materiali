@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le sollecitazioni su un oggetto – Materiali per il design</title>
+<meta name="description" content="Forze, momenti, equilibrio, vincoli e azioni interne: come si capisce dove un oggetto rischia di rompersi.">
+<link rel="stylesheet" href="assets/stile.css">
+</head>
+<body style="--famiglia:var(--testo-2)">
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata"><div class="contenitore">
+<span class="marchio"><a href="index.html">Materiali per il design</a></span>
+<nav aria-label="Sezioni" class="nav-principale"><a href="index.html">Home</a> <a href="grown.html">Coltivati</a> <a href="oil-based.html">Da petrolio</a> <a href="mined.html">Estratti</a> <a href="materiali.html">Indice A–Z</a> <a href="glossario.html">Glossario</a></nav>
+</div></header>
+<main id="contenuto" class="contenitore">
+<p class="briciole"><a href="index.html">Home</a> › <span>Approfondimenti</span> › <span aria-current="page">Le sollecitazioni su un oggetto</span></p>
+<p class="categoria" style="background:color-mix(in srgb, var(--famiglia) 16%, white)">Approfondimento</p>
+<h1>Le sollecitazioni su un oggetto</h1>
+
+<p class="sintesi">Prima di scegliere materiale e spessori bisogna capire quali forze agiscono su un oggetto e come si trasmettono al suo interno.</p>
+<section class="sezione" aria-labelledby="b0"><h2 id="b0">Il caso della sedia</h2><p>Quando ci si siede, il peso del corpo comprime le gambe della sedia: su ciascuna agisce circa un quarto del peso. Appoggiando la schiena, lo schienale tende a ruotare e sollecita il collegamento con la seduta, che è il punto critico.</p>
+<p>Le sedie in metallo hanno gambe sottili e di piccola sezione, quelle in plastica sezioni ampie e nervature, quelle in legno o in vetro stanno in mezzo. Non è un caso: forme e spessori dipendono dalle forze in gioco e dalla rigidità e resistenza del materiale.</p>
+<p>Per arrivare al dimensionamento servono cinque concetti: forza, momento, equazioni della statica, reazioni vincolari e azioni interne. Il passo successivo è nella pagina <a href="dimensionamento.html">Il dimensionamento</a>.</p></section>
+<section class="sezione" aria-labelledby="b1"><h2 id="b1">Forza e peso</h2><div class="griglia-card"><div class="card"><h3>Forza</h3><p>È il prodotto di una massa per un’accelerazione, F = m · a. È un vettore: ha un’intensità, una direzione e un verso, e si disegna con una freccia lunga in proporzione al suo valore.</p></div><div class="card"><h3>Newton e kg forza</h3><p>L’unità di misura della forza è il newton (N). Il vecchio kg forza è il peso di 1 kg sulla Terra, dove l’accelerazione di gravità è 9,81 m/s²: per passare da kg forza a newton si moltiplica per 9,81, che nei conti approssimati diventa 10.</p>
+<p>Per ricordarlo: una persona di circa 70 kg pesa circa 700 N.</p></div><div class="card"><h3>Multipli</h3><p>Il newton è piccolo, quindi si usano spesso i multipli: 1 kN = 1000 N, 1 MN = un milione di newton, 1 GN = un miliardo.</p></div></div></section>
+<section class="sezione" aria-labelledby="b2"><h2 id="b2">Il momento di una forza</h2><p>Per svitare un bullone con una chiave inglese si può spingere più forte oppure spostare la mano verso la fine del manico: l’effetto di rotazione cresce con la forza e con il braccio.</p>
+<p>Il <dfn>momento</dfn> <span class="definizione">(effetto di rotazione di una forza rispetto a un punto: forza per braccio, M = F × L)</span> vale M = F × L, dove L è la distanza tra il punto e la retta della forza, misurata in perpendicolare. Si misura in N · m oppure, nei conti, in N · mm: 1 N · m = 1000 N · mm.</p><figure class="figura-schema"><div class="schema-scorri"><svg viewBox="0 0 640 270" role="img" aria-labelledby="momento-124-t momento-124-d" class="schema">
+<title id="momento-124-t">Il momento di una forza</title>
+<desc id="momento-124-d">Una chiave inglese stringe un bullone. All'estremità del manico agisce una forza F perpendicolare al manico, a distanza L dal centro del bullone. L'effetto di rotazione è il momento M, pari a F per L.</desc>
+<polygon points="120,112 146,127 146,157 120,172 94,157 94,127" class="trave"/>
+<circle cx="120" cy="142" r="10" class="appoggio"/>
+<path d="M140 124 L520 124 Q536 124 536 140 Q536 156 520 156 L140 156 Z" class="trave"/>
+<line x1="500" y1="30" x2="500.0" y2="106.0" class="forza"/><polygon points="500,120 507.0,106.0 493.0,106.0" class="forza-punta"/>
+<text x="514" y="52" class="et-forte">F</text>
+<line x1="120" y1="190" x2="120" y2="232" class="quota"/><line x1="500" y1="162" x2="500" y2="232" class="quota"/>
+<line x1="120" y1="220" x2="500" y2="220" class="quota"/>
+<polygon points="120,220 130,215 130,225" class="appoggio"/><polygon points="500,220 490,215 490,225" class="appoggio"/>
+<text x="310" y="248" text-anchor="middle" class="et">braccio L: distanza tra la retta della forza e il centro di rotazione</text>
+<path d="M78 112 A 54 54 0 0 1 162 100" class="forza"/>
+<polygon points="168,108 150,104 162,92" class="forza-punta"/>
+<text x="120" y="64" text-anchor="middle" class="et-forte">M = F × L</text>
+</svg></div><figcaption>Schema del momento applicato da una chiave inglese.</figcaption></figure><p>Se la forza passa per il centro del bullone il braccio è nullo, e anche il momento: si spinge o si tira, ma non si svita.</p></section>
+<section class="sezione" aria-labelledby="b3"><h2 id="b3">Le equazioni della statica</h2><p>Un oggetto fermo non trasla e non ruota. Valgono quindi tre uguaglianze: forze verso destra uguali a quelle verso sinistra, forze verso l’alto uguali a quelle verso il basso, momenti orari uguali a quelli antiorari rispetto a un punto qualsiasi.</p>
+<p>Con la terza si verifica il ribaltamento. Un tavolo con piano rotondo di 120 cm, alto 80 cm, pesa 200 N e porta un carico di 300 N sul bordo: scrivendo l’equilibrio dei momenti attorno al bordo della base, risulta che la base deve avere un diametro di almeno 72 cm.</p></section>
+<section class="sezione" aria-labelledby="b4"><h2 id="b4">Vincoli e reazioni</h2><p>Gli oggetti sono sempre collegati a terra o ad altri oggetti. Un vincolo impedisce un movimento rispondendo con una forza uguale e contraria, detta reazione vincolare; senza carico la reazione è nulla.</p><div class="griglia-card"><div class="card"><h3>Appoggio</h3><p>Dà solo una forza perpendicolare al piano, diretta verso l’alto.</p>
+<p>Una trave lunga 2 m su due appoggi porta 200 N a tre quarti della lunghezza dall’appoggio di sinistra: le reazioni valgono 150 N a destra e 50 N a sinistra. L’appoggio più vicino al carico ne porta di più.</p></div><div class="card"><h3>Incastro</h3><p>Un <dfn>incastro</dfn> <span class="definizione">(vincolo che blocca ogni movimento: reagisce con una forza verticale, una orizzontale e un momento)</span> impedisce di traslare e di ruotare.</p>
+<p>Sono incastri una barra cementata in un muro, un palo della luce, lo schienale di una sedia rispetto alla seduta, la gamba centrale di un tavolo con una base larga.</p></div></div></section>
+<section class="sezione" aria-labelledby="b5"><h2 id="b5">Le azioni interne</h2><p>Le forze applicate si trasmettono dentro l’oggetto e possono romperlo. In ogni sezione agiscono tre azioni interne.</p><div class="griglia-card"><div class="card"><h3>Azione normale N</h3><p>È diretta lungo l’asse dell’oggetto: tira o comprime. Nel tiro alla fune, se le due squadre tirano con 1000 N ciascuna, la fune è sollecitata da 1000 N, non da zero né da 2000.</p><p class="per-progetto"><b>Per il progetto:</b> È facile da calcolare e di rado è la più critica.</p></div><div class="card"><h3>Taglio T</h3><p>È perpendicolare all’asse. È la meno intuitiva e nei calcoli semplici si trascura.</p></div><div class="card"><h3>Momento flettente M</h3><p>Fa ruotare le sezioni e inflette l’oggetto. È l’azione che più spesso decide il progetto.</p>
+<p>Trave su due appoggi caricata al centro: il momento è nullo agli appoggi e massimo al centro, dove vale F × L/4 e dove la trave si spezza. Asta incastrata caricata all’estremo: il momento massimo è nell’incastro e vale F × L.</p></div></div></section>
+</main>
+<footer class="piede contenitore"><hr>
+<p class="piede-fonti">Fonti: C. Lefteri, <i>Materials for design</i>, Laurence King, 2014.<br>
+B. Del Curto, C. Marano, M.P. Pedeferri (A cura di), <i>Materiali per il design: Introduzione ai materiali e alle loro proprietà</i>, CEA, 2015.</p>
+<p>Nota. Le informazioni variabili nel tempo, come i prezzi, fanno riferimento al 2014/15.</p>
+<p>Progetto del <a href="https://iuav.unifind.cineca.it/get/person/004039">prof. Luca Casarotto</a> dell'<a href="https://www.iuav.it">Università Iuav di Venezia</a>, realizzato con Claude</p>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
