@@ -158,7 +158,7 @@
       righe.forEach(function (x) {
         var th = el('th', { scope: 'row' }, [x.r.nome]);
         if (x.r.unita) th.appendChild(el('span', { classe: 'conf-unita', testo: x.r.unita }));
-        if (stato.differenze && x.diverse) th.appendChild(el('span', { classe: 'conf-diverse', testo: '≠ valori diversi' }));
+        if (stato.differenze && x.diverse) th.appendChild(el('span', { classe: 'conf-diverse', testo: '≠ ' + (dati.testi.diverse || 'valori diversi') }));
         x.avvisi.forEach(function (a) { th.appendChild(el('span', { classe: 'conf-metodo', testo: '⚠ ' + a })); });
         var tr = el('tr', { classe: stato.differenze && x.diverse ? 'conf-riga-diversa' : null }, [th]);
         x.celle.forEach(function (c) { tr.appendChild(el('td', null, [opz.cella(c, x.r)])); });

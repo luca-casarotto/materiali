@@ -336,6 +336,7 @@ dl.nomi dd { margin: 0; }
 
 /* ---- Comparatore (fase D): identico nei due siti; usa solo i token di colore del sito ---- */
 .confronto { margin-top: 1rem; }
+.conf-perche { color: var(--testo-2); max-width: 80ch; }
 .conf-scelta, .conf-risultato, .conf-grafico { background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.1rem; margin: 1.2rem 0; }
 .conf-scelta h2, .conf-risultato h2, .conf-grafico h2 { margin-top: 0; }
 .conf-scelta label[for="conf-filtro"] { display: block; font-weight: 600; margin: .6rem 0 .2rem; }
@@ -373,6 +374,8 @@ dl.nomi dd { margin: 0; }
 .conf-valore + .conf-valore { border-top: 1px dashed var(--bordo); margin-top: .35rem; padding-top: .35rem; }
 .conf-classe, .conf-escluso { display: inline-block; font-size: .78em; color: var(--testo-2); border: 1px solid var(--bordo); border-radius: 999px; padding: 0 .45rem; margin: .15rem .25rem 0 0; }
 .conf-valore .nota-valore { display: block; font-size: .85em; color: var(--testo-2); }
+.conf-valore .pag { font-size: .9em; color: var(--testo-2); }
+.conf-valore .nota-ocr { display: block; font-size: .85em; color: var(--testo-2); }
 .conf-np { color: var(--testo-2); font-style: italic; font-size: .88em; }
 .conf-nota-righe { font-size: .85rem; color: var(--testo-2); padding: 0 .6rem; }
 .conf-vuoto { padding: 1rem; }
