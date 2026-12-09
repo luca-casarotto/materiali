@@ -101,13 +101,34 @@ for (const d of dati) {
   JSON.stringify(d, (k, v) => { if (v && v.daVerificare) rapporto.dubbi.push(`${d.slug}: valore "${v.v}" da verificare`); return v; });
 }
 
+// ---- comparatore (fase D, prototipo: pagina senza collegamenti dal resto del sito finché non è approvata) ----
+const confronto = require('./confronto/dati-materiali');
+const { FONTI, pagina: paginaComune } = require('./modelli/comuni');
+const conf = confronto.genera(dati.filter(d => d.tipo === 'scheda'), amb, FONTI);
+errori.push(...conf.errori);
+{
+  const ctx = nuovoContesto('confronto', amb);
+  uscite['confronto.html'] = paginaComune(ctx, {
+    titolo: 'Confronta materiali', descrizione: 'Confronto fra 2 e 4 materiali: proprietà come nelle fonti, con unità, tipo di dato e pagina.',
+    briciole: [[null, 'Confronta materiali']], senzaFonti: true,
+    corpo: `<h1>Confronta materiali</h1>
+<p class="sintesi">Metti a confronto da 2 a 4 materiali: le proprietà sono quelle delle schede, con la fonte e la pagina di ogni valore.</p>
+<div id="confronto" class="confronto"><p>Il confronto richiede JavaScript. Le stesse informazioni sono nelle schede dei materiali, raggiungibili dall’<a href="materiali.html">indice A–Z</a>.</p></div>
+<script src="assets/confronto-comune.js" defer></script>
+<script src="assets/confronto-materiali.js" defer></script>`
+  });
+}
+const coppieUtili = conf.coppie.filter(c => c.schede >= 2).sort((a, b) => b.schede - a.schede);
+
 // ---- scrittura ----
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync(OUT)) if (f.endsWith('.html')) fs.unlinkSync(path.join(OUT, f));
 for (const [f, html] of Object.entries(uscite)) fs.writeFileSync(path.join(OUT, f), html);
 fs.writeFileSync(path.join(OUT, 'assets', 'stile.css'),
-  fs.readFileSync(path.join(R, 'modelli', 'stile-base.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'modelli', 'stile-materiali.css'), 'utf8'));
+  fs.readFileSync(path.join(R, 'modelli', 'stile-base.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'modelli', 'stile-materiali.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'confronto', 'confronto.css'), 'utf8'));
 fs.copyFileSync(path.join(R, 'modelli', 'app.js'), path.join(OUT, 'assets', 'app.js'));
+fs.writeFileSync(path.join(OUT, 'assets', 'confronto-dati.json'), JSON.stringify(conf.dati));
+for (const f of ['confronto-comune.js', 'confronto-materiali.js']) fs.copyFileSync(path.join(R, 'confronto', f), path.join(OUT, 'assets', f));
 
 // ---- controlli sul sito generato ----
 const tuttiFile = [];
@@ -146,6 +167,7 @@ fs.writeFileSync(path.join(R, 'rapporto-build.json'), JSON.stringify(rapporto, n
 console.log(`Pagine generate: ${rapporto.pagine.length} di ${manifest.size} previste (${rapporto.pagine.map(p => p.slug).join(', ')})`);
 if (amb.noteNonPubblicate) console.log(`Note sui dati non pubblicate (unità non SI o valute citate dalla fonte): ${amb.noteNonPubblicate.length}\n - ${amb.noteNonPubblicate.join('\n - ')}`);
 console.log(`Valori: ${rapporto.valori}, di cui n.d.: ${rapporto.nd}. Conflitti segnalati: ${rapporto.conflitti.length}. Dubbi: ${rapporto.dubbi.length}. Termini spiegati: ${rapporto.termini.length}.`);
+console.log(`Comparatore: ${conf.dati.schede.length} schede; coppie di assi con dati per almeno 2 schede: ${coppieUtili.length} di ${conf.coppie.length} (${coppieUtili.slice(0, 6).map(c => c.x + '×' + c.y + ' ' + c.schede).join(', ')}…).`);
 if (errori.length) {
   console.error(`\nBUILD FALLITA: ${errori.length} errori`);
   for (const e of errori) console.error(' - ' + e);

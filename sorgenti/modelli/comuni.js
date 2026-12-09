@@ -123,8 +123,9 @@ function navigazione(ctx) {
   return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ');
 }
 
-function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false }) {
-  controllaFonti(ctx);
+function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false, senzaFonti = false }) {
+  // senzaFonti: solo per il comparatore, dove ogni valore porta con sé fonte e pagina
+  if (!senzaFonti) controllaFonti(ctx);
   // briciole = null: nessuna riga di briciole (home)
   const bric = briciole === null ? '' : [['index', 'Home'], ...briciole].map(([s, t], i, a) => !s ? `<span${i === a.length - 1 ? ' aria-current="page"' : ''}>${t}</span>` : collegamento(ctx, s, t, 'briciole')).join(' › ');
   return `<!DOCTYPE html>

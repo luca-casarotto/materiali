@@ -1,0 +1,37 @@
+{
+ "nota": "Regole del comparatore (fase D). Le celle elencate restano nella tabella, con la nota originale, ma non entrano nei grafici: la nota dice che il valore è un'altra grandezza o riguarda un altro materiale. Le regole si applicano solo se scheda, riga, libro e pagina coincidono; la build fallisce se una regola non trova la sua cella. Da rivedere dall'autore.",
+ "escluseDaiGrafici": [
+  { "scheda": "allumina", "riga": "tmax", "libro": "lefteri", "pagina": 221, "motivo": "punto di fusione, non temperatura di servizio" },
+  { "scheda": "allumina", "riga": "tmax", "libro": "delcurto", "pagina": 189, "motivo": "temperatura del plasma in una lampada: applicazione specifica" },
+  { "scheda": "zirconia", "riga": "tmax", "libro": "lefteri", "pagina": 231, "motivo": "punto di fusione, non temperatura di servizio" },
+  { "scheda": "titanio", "riga": "tmax", "libro": "lefteri", "pagina": 183, "motivo": "temperatura di fusione del titanio, non di servizio" },
+  { "scheda": "silice", "riga": "tmax", "libro": "lefteri", "pagina": 227, "motivo": "temperatura di fusione della silice, non di servizio" },
+  { "scheda": "grafite", "riga": "tmax", "libro": "lefteri", "pagina": 192, "motivo": "resistenza alla temperatura senza condizioni: non confrontabile con le temperature di servizio" },
+  { "scheda": "cemento", "riga": "densita", "libro": "delcurto", "pagina": 30, "motivo": "valore del calcestruzzo" },
+  { "scheda": "cemento", "riga": "modulo", "libro": "delcurto", "pagina": 36, "motivo": "valore del calcestruzzo" },
+  { "scheda": "cemento", "riga": "resistenza", "libro": "delcurto", "pagina": 36, "motivo": "valore del calcestruzzo, a compressione" },
+  { "scheda": "cemento", "riga": "allungamento", "libro": "delcurto", "pagina": 36, "motivo": "valore del calcestruzzo" },
+  { "scheda": "cemento", "riga": "tenacita", "libro": "delcurto", "pagina": 36, "motivo": "valore del calcestruzzo" },
+  { "scheda": "cemento", "riga": "tmax", "libro": "delcurto", "pagina": 46, "motivo": "valore del calcestruzzo" },
+  { "scheda": "cemento", "riga": "costo", "libro": "delcurto", "pagina": 32, "motivo": "valore del calcestruzzo" },
+  { "scheda": "fibra-carbonio", "riga": "allungamento", "libro": "delcurto", "pagina": 36, "motivo": "valore del composito, non della fibra" },
+  { "scheda": "fibra-carbonio", "riga": "tenacita", "libro": "delcurto", "pagina": 36, "motivo": "valore del composito, non della fibra" },
+  { "scheda": "fibra-carbonio", "riga": "tmax", "libro": "delcurto", "pagina": 46, "motivo": "valore del composito, non della fibra" },
+  { "scheda": "fibra-carbonio", "riga": "costo", "libro": "delcurto", "pagina": 32, "motivo": "valore del composito, non della fibra" },
+  { "scheda": "lcp", "riga": "densita", "libro": "delcurto", "pagina": 320, "motivo": "valore della fibra aramidica (Kevlar®)" },
+  { "scheda": "lcp", "riga": "modulo", "libro": "delcurto", "pagina": 320, "motivo": "valore della fibra aramidica (Kevlar®)" },
+  { "scheda": "lcp", "riga": "resistenza", "libro": "delcurto", "pagina": 320, "motivo": "valore della fibra aramidica (Kevlar®)" },
+  { "scheda": "pur", "riga": "costo", "libro": "lefteri", "pagina": 153, "motivo": "prezzo del TPU, la versione termoplastica" },
+  { "scheda": "eps", "riga": "tg", "libro": "delcurto", "pagina": 271, "motivo": "Tg del PS compatto" },
+  { "scheda": "abs", "riga": "tg", "libro": "delcurto", "pagina": 303, "motivo": "Tg della sola matrice di SAN" },
+  { "scheda": "tpe", "riga": "tg", "libro": "delcurto", "pagina": 302, "motivo": "Tg della sola matrice di polibutadiene" }
+ ],
+ "grandezzeResistenza": [
+  { "chiave": "limite elastico", "cerca": "limite elastico|snervamento" },
+  { "chiave": "sforzo di rottura", "cerca": "rottura" },
+  { "chiave": "a compressione", "cerca": "compressione" },
+  { "chiave": "a flessione", "cerca": "flessione" },
+  { "chiave": "a trazione", "cerca": "trazione" }
+ ],
+ "valoriDiFamiglia": "in genere"
+}
