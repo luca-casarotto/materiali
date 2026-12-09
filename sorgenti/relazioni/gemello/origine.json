@@ -2,19 +2,19 @@
  "nota": "Copia locale dei dati del sito gemello, scritta da sincronizza-gemello.js. Non modificare a mano: il gemello è la fonte autorevole.",
  "sito": "processi",
  "url": "https://luca-casarotto.github.io/processi/",
- "sincronizzato": "2026-12-09T14:51:23.935Z",
+ "sincronizzato": "2026-12-09T15:00:50.471Z",
  "repository": {
   "ramo": "sviluppo/armonizzazione-2026-12",
-  "commit": "4fa05b63034ad6cf2d6fac8785935eab2e8c818a"
+  "commit": "fccf73e54bce8a206c9e5ef2692e62517564e0e2"
  },
  "sha256": {
-  "relazioni.json": "3bb99b15602e4eba19a54ceeaf4958977ade92f1b644b77a854650867bca7fd1",
+  "relazioni.json": "d2828b9defc7538f9b17778670db564f9a4f9051d525f19ca9bdcf6e42b75923",
   "indice.json": "f56febb3e6e0a8ffd11c599f6c1037578bf97bf969242d1bd050c17ff52959be",
   "relazioni-comuni.js (gemello)": "84f64e381b1cadb688a5428d26a56ee29c3114d07999032f8c3e91ceb075cfb4"
  },
  "conteggi": {
   "voci": 73,
-  "relazioni": 102,
-  "esclusioni": 1
+  "relazioni": 300,
+  "esclusioni": 3
  }
 }
