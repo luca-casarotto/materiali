@@ -4,7 +4,7 @@
 .marchio a, .marchio .in-arrivo { font-weight: 700; font-size: 1.05rem; }
 .nav-principale { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .95rem; }
 .in-arrivo { color: var(--testo-2); text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
-h1 .sigla { font-size: .6em; color: var(--carta); background: var(--famiglia); border-radius: 6px; padding: .05em .4em; vertical-align: middle; }
+h1 .sigla { font-size: .6em; color: var(--carta); background: color-mix(in srgb, var(--famiglia) 85%, black); border-radius: 6px; padding: .05em .4em; vertical-align: middle; }
 .categoria { border-left: 6px solid var(--famiglia); }
 .sezione { border-top: 4px solid color-mix(in srgb, var(--famiglia) 55%, white); }
 /* sfondo scurito del 15%: bianco su colore di famiglia sempre ≥ 4,5:1 (WCAG AA); minimo 5,2 (fibre) */
@@ -20,7 +20,7 @@ dl.nomi dt { font-weight: 600; color: var(--testo-2); }
 dl.nomi dd { margin: 0; }
 .originale-inline { color: var(--testo-2); font-style: italic; }
 .aggiunge { border-left: 6px solid var(--dc); background: color-mix(in srgb, var(--dc) 7%, white); padding: .8rem 1rem; border-radius: 6px; margin-top: 1rem; }
-.aggiunge h3, .aggiunge h2 { color: var(--dc); }
+.aggiunge h3, .aggiunge h2 { color: color-mix(in srgb, var(--dc) 85%, black); } /* fase E: contrasto 5,76 invece di 4,46 */
 .tabella-scorri { overflow-x: auto; }
 .tabella-proprieta th, .tabella-proprieta td { width: auto; }
 .tabella-proprieta thead th { background: #eef1f4; font-size: .9rem; }

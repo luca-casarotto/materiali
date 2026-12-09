@@ -124,6 +124,13 @@ const coppieUtili = conf.coppie.filter(c => c.schede >= 2).sort((a, b) => b.sche
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync(OUT)) if (f.endsWith('.html')) fs.unlinkSync(path.join(OUT, f));
 for (const [f, html] of Object.entries(uscite)) fs.writeFileSync(path.join(OUT, f), html);
+// Sitemap senza date (la build resta deterministica). robots.txt non serve: in un sito di progetto
+// (…github.io/materiali/) i motori di ricerca leggono solo il robots.txt della radice del dominio.
+{
+  const { urlPagina } = require('./modelli/comuni');
+  const voci = Object.keys(uscite).filter(f => f.endsWith('.html')).sort().map(f => `  <url><loc>${urlPagina(f.replace(/\.html$/, ''))}</loc></url>`);
+  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${voci.join('\n')}\n</urlset>\n`);
+}
 fs.writeFileSync(path.join(OUT, 'assets', 'stile.css'),
   fs.readFileSync(path.join(R, 'modelli', 'stile-base.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'modelli', 'stile-materiali.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'confronto', 'confronto.css'), 'utf8'));
 fs.copyFileSync(path.join(R, 'modelli', 'app.js'), path.join(OUT, 'assets', 'app.js'));

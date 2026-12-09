@@ -123,6 +123,21 @@ function navigazione(ctx) {
   return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ') + ' <a href="confronto.html">Confronta</a>';
 }
 
+// Indirizzo pubblico del sito (dalla configurazione delle relazioni): serve per canonical, Open Graph e sitemap.
+const URL_SITO = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'relazioni', 'config.json'), 'utf8')).url;
+const urlPagina = slug => URL_SITO + (slug === 'index' ? '' : slug + '.html');
+// Nessuna immagine di anteprima: il sito non usa immagini raster.
+function metaCondivisione(ctx, titolo, descrizione) {
+  const u = urlPagina(ctx.slug);
+  return `<link rel="canonical" href="${u}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Materiali per il design">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="${esc(titolo)}">
+<meta property="og:description" content="${esc(descrizione)}">
+<meta property="og:url" content="${u}">`;
+}
+
 function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false, senzaFonti = false }) {
   // senzaFonti: solo per il comparatore, dove ogni valore porta con sé fonte e pagina
   if (!senzaFonti) controllaFonti(ctx);
@@ -135,6 +150,7 @@ function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${titolo === 'Materiali per il design' ? esc(titolo) : esc(titolo) + ' – Materiali per il design'}</title>
 <meta name="description" content="${esc(descrizione)}">
+${metaCondivisione(ctx, titolo, descrizione)}
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body style="--famiglia:${colore || 'var(--accento)'}">
@@ -159,4 +175,4 @@ ${script ? '<script src="assets/app.js" defer></script>' : ''}
 `;
 }
 
-module.exports = { FONTI, esc, nuovoContesto, testo, paragrafi, valore, celleValori, citazione, collegamento, pagina, pagineDa, registraFonte };
+module.exports = { URL_SITO, urlPagina, FONTI, esc, nuovoContesto, testo, paragrafi, valore, celleValori, citazione, collegamento, pagina, pagineDa, registraFonte };

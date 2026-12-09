@@ -100,3 +100,37 @@
     });
   });
 })();
+
+// ---- Aree che scorrono in orizzontale (fase E, identico nei due siti): raggiungibili da tastiera
+// solo quando scorrono davvero, con un nome preso dal titolo dello schema o della tabella ----
+(function () {
+  'use strict';
+  var aree = [].slice.call(document.querySelectorAll('.schema-scorri, .tabella-scorri'));
+  if (!aree.length) return;
+  function nome(a) {
+    var t = a.querySelector('svg > title, caption');
+    return (t && t.textContent.trim()) || (a.classList.contains('schema-scorri') ? 'Schema' : 'Tabella');
+  }
+  function aggiorna() {
+    aree.forEach(function (a) {
+      if (a.scrollWidth > a.clientWidth + 1) {
+        a.setAttribute('tabindex', '0'); a.setAttribute('role', 'region');
+        a.setAttribute('aria-label', nome(a) + ' (scorre in orizzontale)');
+      } else if (a.getAttribute('role') === 'region') {
+        a.removeAttribute('tabindex'); a.removeAttribute('role'); a.removeAttribute('aria-label');
+      }
+    });
+  }
+  aggiorna();
+  var attesa; window.addEventListener('resize', function () { clearTimeout(attesa); attesa = setTimeout(aggiorna, 200); });
+})();
+
+// ---- Stampa (fase E, identico nei due siti): i riquadri chiusi si aprono, così tabelle e fonti finiscono sulla carta ----
+(function () {
+  'use strict';
+  var aperti = [];
+  window.addEventListener('beforeprint', function () {
+    aperti = [].filter.call(document.querySelectorAll('details:not([open])'), function (d) { d.open = true; return true; });
+  });
+  window.addEventListener('afterprint', function () { aperti.forEach(function (d) { d.open = false; }); aperti = []; });
+})();
