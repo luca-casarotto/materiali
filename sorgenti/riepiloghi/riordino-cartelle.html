@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiali per il design – Riordino delle cartelle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rapporto di cantiere sobrio, come la Fase 1
+   IDEA: il gruppo 3 porta le prime tre sottocategorie complete; barra con 45 pagine su 139
+   PICTURE: barra delle 139 pagine, cifre, tabella delle 17 schede
+   COLOUR and TYPE: bianco, inchiostro, teal profondo + arancio per il Del Curto; Libre Caslon + Inter
+   LAYOUT: titolo, barra, cifre, cartellini, controlli, conflitti e dubbi, domande */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6268,#9aa7a9);--rule:light-dark(#dde2e4,#26343a);--teal:light-dark(#0b5d63,#5cc3c9);--dc:light-dark(#b4561f,#e0915c);--ok:light-dark(#1f7a3a,#6fcf8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(6px,1fr));gap:2px;margin:18px 0 6px}
+.strip i{height:30px;background:var(--rule)}.strip i.f{background:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:24px;border-top:1px solid var(--rule);padding-top:20px}
+.figs b{display:block;font:400 clamp(30px,4vw,42px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.figs small{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.card{border:1px solid var(--rule);border-top:5px solid var(--teal);border-radius:6px;padding:16px 18px}
+.card .tipo{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.card ul{padding-left:18px;margin:8px 0 0}.card li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+ol li,ul.check li{margin-bottom:8px;max-width:80ch}
+ul.check{list-style:none;padding:0}ul.check li::before{content:"✓ ";color:var(--ok);font-weight:700}
+code{font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<p class="mute">Materiali per il design · Riordino delle cartelle · 9 dicembre 2026</p>
+<h1>Due cartelle, due repository: i siti si aggiornano allo stesso modo</h1>
+<p>Ora in <code>/Users/luca_mec/Claude</code> ci sono due cartelle, una per sito, ciascuna collegata al suo repository GitHub. In tutte e due il sito sta nella radice e i file per rigenerarlo in <code>sorgenti/</code>.</p>
+<div class="figs">
+<div><b>2</b><small>cartelle, entrambe allineate con GitHub</small></div>
+<div><b>206</b><small>file caricati nel repository dei materiali</small></div>
+<div><b>0</b><small>trascrizioni dei libri su GitHub</small></div>
+<div><b>0</b><small>pagine cambiate dal riordino: il sito è identico</small></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Com'è adesso</h2>
+<table class="stack">
+<thead><tr><th>Cartella</th><th>Repository</th><th>Contenuto</th></tr></thead>
+<tbody>
+<tr><td data-l="Cartella"><strong>materiali-design/</strong></td><td data-l="Repository">luca-casarotto/materiali</td><td data-l="Contenuto">sito nella radice; in <code>sorgenti/</code> dati, modelli, strumenti, build.js, piano e riepiloghi; README e .gitignore nuovi</td></tr>
+<tr><td data-l="Cartella"><strong>processi-design/</strong></td><td data-l="Repository">luca-casarotto/processi</td><td data-l="Contenuto">clone del repository: sito nella radice, sorgenti in <code>sorgenti/</code></td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>Che cosa ho fatto</h2>
+<div class="cards">
+<div class="card"><p class="tipo">Punti 1 e 4</p><h3>Sorgenti dei materiali su GitHub</h3>
+<ul>
+<li>Ho spostato i sorgenti dalla cartella principale a <code>materiali-design/sorgenti/</code>.</li>
+<li>Ho reso relativi i percorsi: la build scrive nella cartella superiore, e gli strumenti trovano le fonti da soli.</li>
+<li>La build ora controlla solo le pagine del sito, non i resoconti né la cartella <code>.git</code>.</li>
+<li>Prima del push ho controllato che nei sorgenti non ci fossero brani lunghi dei libri.</li>
+</ul></div>
+<div class="card"><p class="tipo">Diritti</p><h3>Le trascrizioni restano sul Mac</h3>
+<ul>
+<li>I 433 file di testo dei libri e il sommario trascritto sono esclusi con <code>.gitignore</code>.</li>
+<li>Di <code>sorgenti/fonti/</code> vanno su GitHub solo la mappa delle pagine del Del Curto e l'elenco delle pagine mancanti: numeri e titoli di capitolo, che servono alla build.</li>
+</ul></div>
+<div class="card"><p class="tipo">Punti 2, 3 e 5</p><h3>README, processi, pulizia</h3>
+<ul>
+<li>Il README dei materiali è sul modello di quello dei processi: contenuto, fonti, struttura, come ripubblicare.</li>
+<li><code>processi-design</code> è stata sostituita da un clone del repository, dopo aver verificato che GitHub avesse gli stessi file. La vecchia cartella è nel Cestino.</li>
+<li>Il <code>.gitignore</code> esclude i <code>.DS_Store</code>; il vecchio <code>launch.json</code> dei processi se n'è andato con la cartella sostituita.</li>
+<li><code>CLAUDE.md</code> ora descrive le due cartelle e i comandi.</li>
+</ul></div>
+</div>
+</section>
+
+<section class="band">
+<h2>Verifiche</h2>
+<ul class="check">
+<li>Build dei materiali superata dalla nuova posizione; git non vede nessuna pagina cambiata.</li>
+<li>La rigenerazione completa dei JSON coincide con i dati.</li>
+<li>Gli strumenti sulle fonti funzionano dalla nuova posizione: verifica Lefteri e Del Curto, lettura delle pagine, ricerca.</li>
+<li>Un clone pulito del repository dei materiali, senza trascrizioni, costruisce il sito identico.</li>
+<li>Il clone dei processi costruisce il suo sito con tutti i controlli superati.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>Come si aggiorna, per entrambi</h2>
+<ul>
+<li><strong>Materiali:</strong> <code>cd materiali-design/sorgenti</code>, <code>node build.js</code>, poi <code>cd ..</code> e <code>git add -A &amp;&amp; git commit -m "…" &amp;&amp; git push</code>.</li>
+<li><strong>Processi:</strong> <code>cd processi-design/sorgenti</code>, <code>node build.js</code>, <code>cp -R sito/. ..</code>, poi commit e push dalla cartella <code>processi-design</code>.</li>
+</ul>
+</section>
+<script>
+document.getElementById('strip')?.remove();
+</script>
+</body>
+</html>
