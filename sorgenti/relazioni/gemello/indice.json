@@ -1,0 +1,662 @@
+{
+ "sito": "processi",
+ "voci": [
+  {
+   "slug": "soffiaggio",
+   "nome": "Soffiaggio",
+   "nomeOriginale": "Blow Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 1,
+   "url": "https://luca-casarotto.github.io/processi/soffiaggio.html"
+  },
+  {
+   "slug": "termoformatura",
+   "nome": "Termoformatura",
+   "nomeOriginale": "Thermoforming",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 2,
+   "url": "https://luca-casarotto.github.io/processi/termoformatura.html"
+  },
+  {
+   "slug": "stampaggio-rotazionale",
+   "nome": "Stampaggio rotazionale",
+   "nomeOriginale": "Rotation Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 3,
+   "url": "https://luca-casarotto.github.io/processi/stampaggio-rotazionale.html"
+  },
+  {
+   "slug": "colata-sottovuoto",
+   "nome": "Colata sottovuoto",
+   "nomeOriginale": "Vacuum Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 4,
+   "url": "https://luca-casarotto.github.io/processi/colata-sottovuoto.html"
+  },
+  {
+   "slug": "stampaggio-compressione",
+   "nome": "Stampaggio a compressione",
+   "nomeOriginale": "Compression Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 5,
+   "url": "https://luca-casarotto.github.io/processi/stampaggio-compressione.html"
+  },
+  {
+   "slug": "stampaggio-iniezione",
+   "nome": "Stampaggio a iniezione",
+   "nomeOriginale": "Injection Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 6,
+   "url": "https://luca-casarotto.github.io/processi/stampaggio-iniezione.html"
+  },
+  {
+   "slug": "rim",
+   "nome": "Stampaggio a iniezione con reazione (RIM)",
+   "nomeOriginale": "Reaction Injection Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 7,
+   "url": "https://luca-casarotto.github.io/processi/rim.html"
+  },
+  {
+   "slug": "stampaggio-immersione",
+   "nome": "Stampaggio per immersione",
+   "nomeOriginale": "Dip Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Plastica e gomma",
+   "n": 8,
+   "url": "https://luca-casarotto.github.io/processi/stampaggio-immersione.html"
+  },
+  {
+   "slug": "battitura-lamiera",
+   "nome": "Battitura della lamiera",
+   "nomeOriginale": "Panel Beating",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 9,
+   "url": "https://luca-casarotto.github.io/processi/battitura-lamiera.html"
+  },
+  {
+   "slug": "tornitura-lastra",
+   "nome": "Tornitura in lastra",
+   "nomeOriginale": "Metal Spinning",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 10,
+   "url": "https://luca-casarotto.github.io/processi/tornitura-lastra.html"
+  },
+  {
+   "slug": "stampaggio-lamiera",
+   "nome": "Stampaggio della lamiera (tranciatura-piegatura a stampo)",
+   "nomeOriginale": "Metal Stamping",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 11,
+   "url": "https://luca-casarotto.github.io/processi/stampaggio-lamiera.html"
+  },
+  {
+   "slug": "imbutitura-profonda",
+   "nome": "Imbutitura profonda",
+   "nomeOriginale": "Deep Drawing",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 12,
+   "url": "https://luca-casarotto.github.io/processi/imbutitura-profonda.html"
+  },
+  {
+   "slug": "superformatura",
+   "nome": "Formatura superplastica (superforming)",
+   "nomeOriginale": "Superforming",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 13,
+   "url": "https://luca-casarotto.github.io/processi/superformatura.html"
+  },
+  {
+   "slug": "curvatura-tubi",
+   "nome": "Curvatura di tubi e profilati",
+   "nomeOriginale": "Tube and Section Bending",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 14,
+   "url": "https://luca-casarotto.github.io/processi/curvatura-tubi.html"
+  },
+  {
+   "slug": "rastremazione",
+   "nome": "Rastremazione (swaging)",
+   "nomeOriginale": "Swaging",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 15,
+   "url": "https://luca-casarotto.github.io/processi/rastremazione.html"
+  },
+  {
+   "slug": "profilatura-rulli",
+   "nome": "Profilatura a rulli",
+   "nomeOriginale": "Roll Forming",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 16,
+   "url": "https://luca-casarotto.github.io/processi/profilatura-rulli.html"
+  },
+  {
+   "slug": "forgiatura",
+   "nome": "Forgiatura",
+   "nomeOriginale": "Forging",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 17,
+   "url": "https://luca-casarotto.github.io/processi/forgiatura.html"
+  },
+  {
+   "slug": "fusione-sabbia",
+   "nome": "Fusione in sabbia",
+   "nomeOriginale": "Sand Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 18,
+   "url": "https://luca-casarotto.github.io/processi/fusione-sabbia.html"
+  },
+  {
+   "slug": "pressofusione",
+   "nome": "Pressofusione",
+   "nomeOriginale": "Die Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 19,
+   "url": "https://luca-casarotto.github.io/processi/pressofusione.html"
+  },
+  {
+   "slug": "microfusione",
+   "nome": "Microfusione a cera persa",
+   "nomeOriginale": "Investment Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 20,
+   "url": "https://luca-casarotto.github.io/processi/microfusione.html"
+  },
+  {
+   "slug": "mim",
+   "nome": "Stampaggio a iniezione di polveri metalliche (MIM)",
+   "nomeOriginale": "Metal Injection Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 21,
+   "url": "https://luca-casarotto.github.io/processi/mim.html"
+  },
+  {
+   "slug": "elettroformatura",
+   "nome": "Elettroformatura",
+   "nomeOriginale": "Electroforming",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 22,
+   "url": "https://luca-casarotto.github.io/processi/elettroformatura.html"
+  },
+  {
+   "slug": "fusione-centrifuga",
+   "nome": "Fusione centrifuga",
+   "nomeOriginale": "Centrifugal Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 23,
+   "url": "https://luca-casarotto.github.io/processi/fusione-centrifuga.html"
+  },
+  {
+   "slug": "piegatura-pressa",
+   "nome": "Piegatura alla pressa piegatrice",
+   "nomeOriginale": "Press Braking",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Metalli",
+   "n": 24,
+   "url": "https://luca-casarotto.github.io/processi/piegatura-pressa.html"
+  },
+  {
+   "slug": "soffiatura-vetro",
+   "nome": "Soffiatura del vetro",
+   "nomeOriginale": "Glassblowing",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Vetro e ceramica",
+   "n": 25,
+   "url": "https://luca-casarotto.github.io/processi/soffiatura-vetro.html"
+  },
+  {
+   "slug": "lavorazione-lume",
+   "nome": "Lavorazione del vetro alla fiamma (lume)",
+   "nomeOriginale": "Lampworking",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Vetro e ceramica",
+   "n": 26,
+   "url": "https://luca-casarotto.github.io/processi/lavorazione-lume.html"
+  },
+  {
+   "slug": "tornitura-argilla",
+   "nome": "Tornitura dell'argilla",
+   "nomeOriginale": "Clay Throwing",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Vetro e ceramica",
+   "n": 27,
+   "url": "https://luca-casarotto.github.io/processi/tornitura-argilla.html"
+  },
+  {
+   "slug": "colaggio-ceramico",
+   "nome": "Colaggio ceramico",
+   "nomeOriginale": "Ceramic Slip Casting",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Vetro e ceramica",
+   "n": 28,
+   "url": "https://luca-casarotto.github.io/processi/colaggio-ceramico.html"
+  },
+  {
+   "slug": "pressatura-ceramica",
+   "nome": "Formatura a pressione della ceramica",
+   "nomeOriginale": "Press Molding Ceramics",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Vetro e ceramica",
+   "n": 29,
+   "url": "https://luca-casarotto.github.io/processi/pressatura-ceramica.html"
+  },
+  {
+   "slug": "lavorazione-cnc",
+   "nome": "Lavorazione CNC (fresatura, tornitura, foratura)",
+   "nomeOriginale": "CNC Machining",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Legno",
+   "n": 30,
+   "url": "https://luca-casarotto.github.io/processi/lavorazione-cnc.html"
+  },
+  {
+   "slug": "laminazione-legno",
+   "nome": "Laminazione del legno",
+   "nomeOriginale": "Wood Laminating",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Legno",
+   "n": 31,
+   "url": "https://luca-casarotto.github.io/processi/laminazione-legno.html"
+  },
+  {
+   "slug": "curvatura-vapore",
+   "nome": "Curvatura a vapore",
+   "nomeOriginale": "Steam Bending",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Legno",
+   "n": 32,
+   "url": "https://luca-casarotto.github.io/processi/curvatura-vapore.html"
+  },
+  {
+   "slug": "polpa-carta",
+   "nome": "Stampaggio della polpa di carta",
+   "nomeOriginale": "Paper Pulp Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Legno",
+   "n": 33,
+   "url": "https://luca-casarotto.github.io/processi/polpa-carta.html"
+  },
+  {
+   "slug": "laminazione-compositi",
+   "nome": "Laminazione dei compositi",
+   "nomeOriginale": "Composite Laminating",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Compositi",
+   "n": 34,
+   "url": "https://luca-casarotto.github.io/processi/laminazione-compositi.html"
+  },
+  {
+   "slug": "dmc-smc",
+   "nome": "Stampaggio di DMC e SMC",
+   "nomeOriginale": "DMC and SMC Molding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Compositi",
+   "n": 35,
+   "url": "https://luca-casarotto.github.io/processi/dmc-smc.html"
+  },
+  {
+   "slug": "avvolgimento-filamenti",
+   "nome": "Avvolgimento di filamenti",
+   "nomeOriginale": "Filament Winding",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Compositi",
+   "n": 36,
+   "url": "https://luca-casarotto.github.io/processi/avvolgimento-filamenti.html"
+  },
+  {
+   "slug": "laminazione-termica-3d",
+   "nome": "Laminazione termica 3D",
+   "nomeOriginale": "3D Thermal Laminating",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Compositi",
+   "n": 37,
+   "url": "https://luca-casarotto.github.io/processi/laminazione-termica-3d.html"
+  },
+  {
+   "slug": "prototipazione-rapida",
+   "nome": "Prototipazione rapida",
+   "nomeOriginale": "Rapid Prototyping",
+   "parte": "Parte 1 – Formatura",
+   "categoria": "Prototipazione rapida (manifattura a strati)",
+   "n": 38,
+   "url": "https://luca-casarotto.github.io/processi/prototipazione-rapida.html"
+  },
+  {
+   "slug": "fresatura-fotochimica",
+   "nome": "Fresatura fotochimica",
+   "nomeOriginale": "Photochemical Machining",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Chimico",
+   "n": 39,
+   "url": "https://luca-casarotto.github.io/processi/fresatura-fotochimica.html"
+  },
+  {
+   "slug": "taglio-laser",
+   "nome": "Taglio laser",
+   "nomeOriginale": "Laser Cutting",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Termico",
+   "n": 40,
+   "url": "https://luca-casarotto.github.io/processi/taglio-laser.html"
+  },
+  {
+   "slug": "elettroerosione",
+   "nome": "Elettroerosione (EDM)",
+   "nomeOriginale": "Electrical Discharge Machining",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Termico",
+   "n": 41,
+   "url": "https://luca-casarotto.github.io/processi/elettroerosione.html"
+  },
+  {
+   "slug": "punzonatura-tranciatura",
+   "nome": "Punzonatura e tranciatura",
+   "nomeOriginale": "Punching and Blanking",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Meccanico",
+   "n": 42,
+   "url": "https://luca-casarotto.github.io/processi/punzonatura-tranciatura.html"
+  },
+  {
+   "slug": "fustellatura",
+   "nome": "Fustellatura",
+   "nomeOriginale": "Die Cutting",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Meccanico",
+   "n": 43,
+   "url": "https://luca-casarotto.github.io/processi/fustellatura.html"
+  },
+  {
+   "slug": "taglio-getto-acqua",
+   "nome": "Taglio a getto d'acqua",
+   "nomeOriginale": "Water Jet Cutting",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Meccanico",
+   "n": 44,
+   "url": "https://luca-casarotto.github.io/processi/taglio-getto-acqua.html"
+  },
+  {
+   "slug": "taglio-vetro",
+   "nome": "Taglio del vetro per incisione (scoring)",
+   "nomeOriginale": "Glass Scoring",
+   "parte": "Parte 2 – Taglio",
+   "categoria": "Meccanico",
+   "n": 45,
+   "url": "https://luca-casarotto.github.io/processi/taglio-vetro.html"
+  },
+  {
+   "slug": "saldatura-arco",
+   "nome": "Saldatura ad arco",
+   "nomeOriginale": "Arc Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 46,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-arco.html"
+  },
+  {
+   "slug": "saldatura-fascio",
+   "nome": "Saldatura a fascio (laser ed elettronico)",
+   "nomeOriginale": "Power Beam Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 47,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-fascio.html"
+  },
+  {
+   "slug": "saldatura-attrito",
+   "nome": "Saldatura per attrito",
+   "nomeOriginale": "Friction Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 48,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-attrito.html"
+  },
+  {
+   "slug": "saldatura-vibrazione",
+   "nome": "Saldatura a vibrazione",
+   "nomeOriginale": "Vibration Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 49,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-vibrazione.html"
+  },
+  {
+   "slug": "saldatura-ultrasuoni",
+   "nome": "Saldatura a ultrasuoni",
+   "nomeOriginale": "Ultrasonic Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 50,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-ultrasuoni.html"
+  },
+  {
+   "slug": "saldatura-resistenza",
+   "nome": "Saldatura a resistenza",
+   "nomeOriginale": "Resistance Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 51,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-resistenza.html"
+  },
+  {
+   "slug": "brasatura",
+   "nome": "Brasatura dolce e forte",
+   "nomeOriginale": "Soldering and Brazing",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 52,
+   "url": "https://luca-casarotto.github.io/processi/brasatura.html"
+  },
+  {
+   "slug": "ribaditura",
+   "nome": "Ribaditura a caldo (staking)",
+   "nomeOriginale": "Staking",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 53,
+   "url": "https://luca-casarotto.github.io/processi/ribaditura.html"
+  },
+  {
+   "slug": "saldatura-piastra-calda",
+   "nome": "Saldatura a piastra calda",
+   "nomeOriginale": "Hot Plate Welding",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Termico",
+   "n": 54,
+   "url": "https://luca-casarotto.github.io/processi/saldatura-piastra-calda.html"
+  },
+  {
+   "slug": "giunzioni-legno",
+   "nome": "Giunzioni del legno (falegnameria)",
+   "nomeOriginale": "Joinery",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Meccanico",
+   "n": 55,
+   "url": "https://luca-casarotto.github.io/processi/giunzioni-legno.html"
+  },
+  {
+   "slug": "tessitura",
+   "nome": "Tessitura e intreccio",
+   "nomeOriginale": "Weaving",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Meccanico",
+   "n": 56,
+   "url": "https://luca-casarotto.github.io/processi/tessitura.html"
+  },
+  {
+   "slug": "imbottitura",
+   "nome": "Imbottitura e tappezzeria",
+   "nomeOriginale": "Upholstery",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Meccanico",
+   "n": 57,
+   "url": "https://luca-casarotto.github.io/processi/imbottitura.html"
+  },
+  {
+   "slug": "strutture-telaio-legno",
+   "nome": "Strutture a telaio in legno",
+   "nomeOriginale": "Timber Frame Structures",
+   "parte": "Parte 3 – Giunzione",
+   "categoria": "Meccanico",
+   "n": 58,
+   "url": "https://luca-casarotto.github.io/processi/strutture-telaio-legno.html"
+  },
+  {
+   "slug": "verniciatura-spruzzo",
+   "nome": "Verniciatura a spruzzo",
+   "nomeOriginale": "Spray Painting",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 59,
+   "url": "https://luca-casarotto.github.io/processi/verniciatura-spruzzo.html"
+  },
+  {
+   "slug": "verniciatura-polvere",
+   "nome": "Verniciatura a polvere",
+   "nomeOriginale": "Powder Coating",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 60,
+   "url": "https://luca-casarotto.github.io/processi/verniciatura-polvere.html"
+  },
+  {
+   "slug": "anodizzazione",
+   "nome": "Anodizzazione",
+   "nomeOriginale": "Anodizing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 61,
+   "url": "https://luca-casarotto.github.io/processi/anodizzazione.html"
+  },
+  {
+   "slug": "galvanostegia",
+   "nome": "Galvanostegia (elettrodeposizione)",
+   "nomeOriginale": "Electroplating",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 62,
+   "url": "https://luca-casarotto.github.io/processi/galvanostegia.html"
+  },
+  {
+   "slug": "zincatura",
+   "nome": "Zincatura a caldo",
+   "nomeOriginale": "Galvanizing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 63,
+   "url": "https://luca-casarotto.github.io/processi/zincatura.html"
+  },
+  {
+   "slug": "metallizzazione-sottovuoto",
+   "nome": "Metallizzazione sottovuoto",
+   "nomeOriginale": "Vacuum Metalizing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi additivi (rivestimenti)",
+   "n": 64,
+   "url": "https://luca-casarotto.github.io/processi/metallizzazione-sottovuoto.html"
+  },
+  {
+   "slug": "rettifica-levigatura",
+   "nome": "Rettifica, levigatura e lucidatura",
+   "nomeOriginale": "Grinding, Sanding and Polishing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi sottrattivi",
+   "n": 65,
+   "url": "https://luca-casarotto.github.io/processi/rettifica-levigatura.html"
+  },
+  {
+   "slug": "elettrolucidatura",
+   "nome": "Elettrolucidatura",
+   "nomeOriginale": "Electropolishing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi sottrattivi",
+   "n": 66,
+   "url": "https://luca-casarotto.github.io/processi/elettrolucidatura.html"
+  },
+  {
+   "slug": "sabbiatura",
+   "nome": "Sabbiatura (granigliatura)",
+   "nomeOriginale": "Abrasive Blasting",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi sottrattivi",
+   "n": 67,
+   "url": "https://luca-casarotto.github.io/processi/sabbiatura.html"
+  },
+  {
+   "slug": "incisione-fotochimica",
+   "nome": "Incisione fotochimica",
+   "nomeOriginale": "Photo Etching",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi sottrattivi",
+   "n": 68,
+   "url": "https://luca-casarotto.github.io/processi/incisione-fotochimica.html"
+  },
+  {
+   "slug": "incisione-cnc",
+   "nome": "Incisione CNC",
+   "nomeOriginale": "CNC Engraving",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Processi sottrattivi",
+   "n": 69,
+   "url": "https://luca-casarotto.github.io/processi/incisione-cnc.html"
+  },
+  {
+   "slug": "serigrafia",
+   "nome": "Serigrafia",
+   "nomeOriginale": "Screen Printing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Stampa",
+   "n": 70,
+   "url": "https://luca-casarotto.github.io/processi/serigrafia.html"
+  },
+  {
+   "slug": "tampografia",
+   "nome": "Tampografia",
+   "nomeOriginale": "Pad Printing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Stampa",
+   "n": 71,
+   "url": "https://luca-casarotto.github.io/processi/tampografia.html"
+  },
+  {
+   "slug": "stampa-idrografica",
+   "nome": "Stampa a trasferimento ad acqua (idrografica)",
+   "nomeOriginale": "Hydro Transfer Printing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Stampa",
+   "n": 72,
+   "url": "https://luca-casarotto.github.io/processi/stampa-idrografica.html"
+  },
+  {
+   "slug": "stampa-caldo-goffratura",
+   "nome": "Stampa a caldo e goffratura",
+   "nomeOriginale": "Foil Blocking and Embossing",
+   "parte": "Parte 4 – Finitura",
+   "categoria": "Stampa",
+   "n": 73,
+   "url": "https://luca-casarotto.github.io/processi/stampa-caldo-goffratura.html"
+  }
+ ]
+}
