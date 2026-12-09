@@ -13,6 +13,8 @@ const FONTI = {
   }
 };
 
+const SIGLE = { lefteri: 'L', delcurto: 'DC' };
+
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // Contesto di una pagina in costruzione: raccoglie pagine citate, termini, valori n.d.
@@ -53,7 +55,10 @@ function registraFonte(ctx, libro, spec, dove) {
 // le fonti sono nel piede della pagina. Si mostra solo dove serve (valori in conflitto).
 function citazione(ctx, libro, spec, dove, { visibile = false } = {}) {
   if (!registraFonte(ctx, libro, spec, dove)) return '';
-  return visibile ? `<span class="cit">(${FONTI[libro].breve}, ${etichettaPagine(spec)})</span>` : '';
+  if (visibile) return `<span class="cit">(${FONTI[libro].breve}, ${etichettaPagine(spec)})</span>`;
+  // D3 (prototipo di fase C): riferimento di pagina discreto, es. «L 98», «DC 303–304».
+  if (ctx.rifDiscreti) return `<span class="rif"><abbr title="${FONTI[libro].breve}">${SIGLE[libro]}</abbr> ${String(spec).replace(/-/g, '–').replace(/,/g, ', ')}</span>`;
+  return '';
 }
 
 function collegamento(ctx, slug, testo, dove) {
@@ -118,7 +123,7 @@ function navigazione(ctx) {
   return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ');
 }
 
-function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false }) {
+function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false }) {
   controllaFonti(ctx);
   // briciole = null: nessuna riga di briciole (home)
   const bric = briciole === null ? '' : [['index', 'Home'], ...briciole].map(([s, t], i, a) => !s ? `<span${i === a.length - 1 ? ' aria-current="page"' : ''}>${t}</span>` : collegamento(ctx, s, t, 'briciole')).join(' › ');
@@ -135,7 +140,7 @@ function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script
 <a class="salta" href="#contenuto">Vai al contenuto</a>
 <header class="testata"><div class="contenitore">
 <span class="marchio">${collegamento(ctx, 'index', 'Materiali per il design', 'marchio')}</span>
-<nav aria-label="Sezioni" class="nav-principale">${navigazione(ctx)}</nav>
+<nav aria-label="Sezioni" class="nav-principale">${navigazione(ctx)}${altroSito ? ` <a class="altro-sito" href="${esc(altroSito)}">Processi produttivi <span class="sr-only">(sito collegato)</span>↗</a>` : ''}</nav>
 </div></header>
 <main id="contenuto" class="contenitore">
 ${bric ? `<p class="briciole">${bric}</p>` : ''}

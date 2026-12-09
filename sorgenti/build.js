@@ -131,7 +131,9 @@ for (const f of tuttiFile) {
   const slug = rel.replace(/\.html$/, '');
   if (manifest.get(slug) && manifest.get(slug).tipo === 'scheda') {
     const ordine = [...s.matchAll(/<section class="sezione[^"]*" id="([a-z-]+)"/g)].map(m => m[1]);
-    const atteso = require('./modelli/scheda').SEZIONI;
+    const M = require('./modelli/scheda');
+    const atteso = M.PROTOTIPO.has(slug) ? M.SEZIONI_10 : M.SEZIONI;
+    errori.push(...M.controllaCompatibilita(slug, s).map(e => `${rel}: ${e}`));
     if (JSON.stringify(ordine) !== JSON.stringify(atteso)) errori.push(`${rel}: sezioni ${ordine.join(',')} invece di ${atteso.join(',')}`);
   }
 }
