@@ -62,15 +62,6 @@ function genera(schede, amb, FONTI) {
     return { slug: d.slug, nome: d.nome, sigla: d.sigla || '', altriNomi: d.nomeOriginale, url: d.slug + '.html', sottotitolo: manifest.get(m.sottocategoria).titolo };
   });
 
-  // conteggio delle coppie di assi utilizzabili (almeno due schede con numeri su entrambi gli assi)
-  const usabile = (slug, rid) => (valori[slug][rid] || { celle: [] }).celle.some(c => c.numeriBase && !c.esclusa && c.classe !== 'limite');
-  const graf = righe.filter(r => r.grafico);
-  const coppie = [];
-  for (let i = 0; i < graf.length; i++) for (let j = i + 1; j < graf.length; j++) {
-    const n = elenco.filter(s => usabile(s.slug, graf[i].id) && usabile(s.slug, graf[j].id)).length;
-    coppie.push({ x: graf[i].id, y: graf[j].id, schede: n });
-  }
-
   const dati = {
     sito: 'materiali', chiaveMemoria: 'materiali-comparison', generato: 'build', righe, gruppi, schede: elenco, valori,
     testi: {
@@ -80,15 +71,14 @@ function genera(schede, amb, FONTI) {
       selezionaAlmeno: 'Scegli almeno due materiali per vedere il confronto.', intestazioneRighe: 'Proprietà',
       nessunaRiga: 'Nessuna proprietà con dati per tutte le schede scelte: togli l’opzione «Solo le proprietà con dati per tutte le schede».',
       avvertenza: 'I valori sono riportati come nelle schede, con la fonte e la pagina (L = Lefteri, 2014; DC = Del Curto et al., 2015). Le fonti non indicano sempre il metodo di prova: valori di libri diversi o di grandezze diverse (per esempio limite elastico e sforzo di rottura) non sono direttamente confrontabili. Il confronto non indica quale materiale sia migliore: dipende dal progetto.',
-      grafico: 'Grafico originale in stile Ashby: mostra solo i materiali scelti e solo i valori numerici delle fonti, nell’unità indicata sull’asse (le conversioni sono esatte; l’unità originale è nella tabella). Gli intervalli sono rettangoli. Si possono scegliere solo le proprietà con dati per almeno due dei materiali scelti; i valori indicati come «non usato nei grafici» nella tabella sono esclusi.',
     },
     csv: {
-      intestazione: ['Materiale', 'Proprietà', 'Unità della riga', 'Valore come nella fonte', 'Unità del valore', 'Tipo di dato', 'Valore in unità di confronto', 'Unità di confronto', 'Valore originale (prima della conversione in euro)', 'Nota', 'Da verificare', 'Fonte e pagina', 'Escluso dai grafici'],
+      intestazione: ['Materiale', 'Proprietà', 'Unità della riga', 'Valore come nella fonte', 'Unità del valore', 'Tipo di dato', 'Valore in unità di confronto', 'Unità di confronto', 'Valore originale (prima della conversione in euro)', 'Nota', 'Da verificare', 'Fonte e pagina'],
       fonti: 'Lefteri, C. (2014). Materials for design. Laurence King. — Del Curto, B., Marano, C., & Pedeferri, M. P. (A cura di). (2015). Materiali per il design. CEA. Prezzi del 2014/15; prezzi del Lefteri convertiti da sterline a euro al cambio medio 2014–2015 (' + String(cambio).replace('.', ',') + ' €/£).',
       nomeFile: 'confronto-materiali-{schede}.csv',
     },
   };
-  return { dati, errori, coppie };
+  return { dati, errori };
 }
 
 module.exports = { genera, piano };

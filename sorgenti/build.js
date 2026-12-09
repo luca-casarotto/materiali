@@ -118,7 +118,6 @@ errori.push(...conf.errori);
 <script src="assets/confronto-materiali.js" defer></script>`
   });
 }
-const coppieUtili = conf.coppie.filter(c => c.schede >= 2).sort((a, b) => b.schede - a.schede);
 
 // ---- scrittura ----
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -174,7 +173,7 @@ fs.writeFileSync(path.join(R, 'rapporto-build.json'), JSON.stringify(rapporto, n
 console.log(`Pagine generate: ${rapporto.pagine.length} di ${manifest.size} previste (${rapporto.pagine.map(p => p.slug).join(', ')})`);
 if (amb.noteNonPubblicate) console.log(`Note sui dati non pubblicate (unità non SI o valute citate dalla fonte): ${amb.noteNonPubblicate.length}\n - ${amb.noteNonPubblicate.join('\n - ')}`);
 console.log(`Valori: ${rapporto.valori}, di cui n.d.: ${rapporto.nd}. Conflitti segnalati: ${rapporto.conflitti.length}. Dubbi: ${rapporto.dubbi.length}. Termini spiegati: ${rapporto.termini.length}.`);
-console.log(`Comparatore: ${conf.dati.schede.length} schede; coppie di assi con dati per almeno 2 schede: ${coppieUtili.length} di ${conf.coppie.length} (${coppieUtili.slice(0, 6).map(c => c.x + '×' + c.y + ' ' + c.schede).join(', ')}…).`);
+console.log(`Comparatore: ${conf.dati.schede.length} schede.`);
 if (errori.length) {
   console.error(`\nBUILD FALLITA: ${errori.length} errori`);
   for (const e of errori) console.error(' - ' + e);
