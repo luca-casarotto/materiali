@@ -3,7 +3,7 @@ Materiali per il design
 
 **Sito:** https://luca-casarotto.github.io/materiali/
 
-Sito statico in italiano con una scheda per ciascuno dei 112 materiali descritti in C. Lefteri, *Materials for design* (Laurence King, 2014), affiancati dai dati di B. Del Curto, C. Marano, M.P. Pedeferri (a cura di), *Materiali per il design: Introduzione ai materiali e alle loro proprietà*, 2ª ed. (CEA, 2015). In tutto 139 pagine: schede, famiglie di materiali, approfondimenti, glossario e indice. È pensato per gli studenti del corso di laurea triennale in Design (L-4). Fa coppia con il sito [Processi per il design](https://luca-casarotto.github.io/processi/).
+Sito statico in italiano con una scheda per ciascuno dei 112 materiali descritti in C. Lefteri, *Materials for design* (Laurence King, 2014), affiancati dai dati di B. Del Curto, C. Marano, M.P. Pedeferri (a cura di), *Materiali per il design: Introduzione ai materiali e alle loro proprietà*, 2ª ed. (CEA, 2015). In tutto 140 pagine: schede, famiglie di materiali, approfondimenti, glossario, indice e comparatore. È pensato per gli studenti del corso di laurea triennale in Design (L-4). Fa coppia con il sito [Processi per il design](https://luca-casarotto.github.io/processi/).
 
 Ogni valore riporta libro e pagina da cui viene; quando un dato manca è scritto «n.d.», e quando i due libri non concordano compaiono entrambi i valori, ciascuno con la sua fonte. I prezzi in sterline sono convertiti in euro. Gli schemi sono disegni 2D originali in SVG.
 
