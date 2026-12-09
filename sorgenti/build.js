@@ -132,7 +132,7 @@ for (const f of tuttiFile) {
   if (manifest.get(slug) && manifest.get(slug).tipo === 'scheda') {
     const ordine = [...s.matchAll(/<section class="sezione[^"]*" id="([a-z-]+)"/g)].map(m => m[1]);
     const M = require('./modelli/scheda');
-    const atteso = M.PROTOTIPO.has(slug) ? M.SEZIONI_10 : M.SEZIONI;
+    const atteso = M.SEZIONI;
     errori.push(...M.controllaCompatibilita(slug, s).map(e => `${rel}: ${e}`));
     if (JSON.stringify(ordine) !== JSON.stringify(atteso)) errori.push(`${rel}: sezioni ${ordine.join(',')} invece di ${atteso.join(',')}`);
   }
@@ -144,6 +144,7 @@ if (!/prefers-reduced-motion/.test(css)) errori.push('assets/stile.css: manca la
 
 fs.writeFileSync(path.join(R, 'rapporto-build.json'), JSON.stringify(rapporto, null, 1));
 console.log(`Pagine generate: ${rapporto.pagine.length} di ${manifest.size} previste (${rapporto.pagine.map(p => p.slug).join(', ')})`);
+if (amb.noteNonPubblicate) console.log(`Note sui dati non pubblicate (unità non SI o valute citate dalla fonte): ${amb.noteNonPubblicate.length}\n - ${amb.noteNonPubblicate.join('\n - ')}`);
 console.log(`Valori: ${rapporto.valori}, di cui n.d.: ${rapporto.nd}. Conflitti segnalati: ${rapporto.conflitti.length}. Dubbi: ${rapporto.dubbi.length}. Termini spiegati: ${rapporto.termini.length}.`);
 if (errori.length) {
   console.error(`\nBUILD FALLITA: ${errori.length} errori`);

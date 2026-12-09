@@ -1,14 +1,11 @@
-// Modello della scheda materiale: 7 sezioni, sempre in questo ordine.
+// Modello della scheda materiale: 10 sezioni, sempre in questo ordine (struttura parallela al sito Processi,
+// report di fase A, §8).
 'use strict';
 const { FONTI, esc, testo, paragrafi, celleValori, collegamento, pagina } = require('./comuni');
 const svg = require('./svg');
 
-const SEZIONI = ['nomi', 'in-breve', 'schema', 'proprieta', 'pro-contro', 'applicazioni', 'provenienza'];
-// Fase C, prototipo della struttura parallela in 10 sezioni (report di fase A, §8): solo per le schede
-// elencate qui. Le altre schede restano identiche finché il prototipo non è approvato.
-const PROTOTIPO = new Set(['abs', 'pino']);
-const SEZIONI_10 = ['nomi', 'riepilogo', 'in-breve', 'schema', 'proprieta', 'pro-contro', 'applicazioni', 'compatibilita', 'provenienza', 'fonti'];
-const TITOLI_10 = ['Nomi', 'Riepilogo', 'In breve', 'Schema', 'Proprietà', 'Pro e contro', 'Applicazioni', 'Processi compatibili', 'Provenienza', 'Fonti e note'];
+const SEZIONI = ['nomi', 'riepilogo', 'in-breve', 'schema', 'proprieta', 'pro-contro', 'applicazioni', 'compatibilita', 'provenienza', 'fonti'];
+const TITOLI = ['Nomi', 'Riepilogo', 'In breve', 'Schema', 'Proprietà', 'Pro e contro', 'Applicazioni', 'Processi compatibili', 'Provenienza', 'Fonti e note'];
 const compat = require('../relazioni/compatibilita-html');
 let statoRelazioni = null;
 
@@ -20,9 +17,9 @@ module.exports = function scheda(ctx, d, amb) {
   const sez = amb.manifest.get(sc.sezione);
   const colore = amb.config.colori[m.sottocategoria];
   const dove = d.slug;
-  const proto = PROTOTIPO.has(d.slug);
-  const N = proto ? Object.fromEntries(SEZIONI_10.map((s, i) => [s, i + 1])) : Object.fromEntries(SEZIONI.map((s, i) => [s, i + 1]));
-  if (proto) { ctx.rifDiscreti = true; if (!statoRelazioni) statoRelazioni = compat.carica(); }
+  const N = Object.fromEntries(SEZIONI.map((s, i) => [s, i + 1]));
+  ctx.rifDiscreti = true; // D3: riferimenti di pagina discreti
+  if (!statoRelazioni) statoRelazioni = compat.carica();
 
   // righe obbligatorie della tabella proprietà
   const righeAttese = [...amb.config.righe.base, ...(amb.config.righe[d.gruppoRighe] || [])];
@@ -74,11 +71,12 @@ ${d.noteProprieta ? paragrafi(ctx, d.noteProprieta, dove + '.noteProprieta') : '
 
   const lavora = d.siLavoraCon && d.siLavoraCon.processi.length ? (() => {
     const base = amb.config.urlSitoProcessi;
-    const verificati = proto ? new Map(compat.coppieDi(statoRelazioni, d.slug).map(x => [x.slugAltro, x.voce])) : null;
+    const verificati = new Map(compat.coppieDi(statoRelazioni, d.slug).map(x => [x.slugAltro, x.voce]));
     const voci = d.siLavoraCon.processi.map(p => {
       if (p.gemello && !amb.processiGemello.has(p.gemello)) ctx.errori.push(`${dove}: processo gemello inesistente ${p.gemello}`);
-      if (proto) { const v = verificati.get(p.gemello); return v ? `<a href="${esc(v.url)}">${esc(p.nome)}</a>` : esc(p.nome); }
-      return base && p.gemello ? `<a href="${esc(base)}/${p.gemello}.html">${esc(p.nome)}</a>` : esc(p.nome);
+      // D4: link puntuale solo se la coppia è verificata
+      const v = verificati.get(p.gemello);
+      return v ? `<a href="${esc(v.url)}">${esc(p.nome)}</a>` : esc(p.nome);
     });
     return `<p class="si-lavora"><b>Si lavora con…</b> ${voci.join(', ')}. ${testo(ctx, d.siLavoraCon.fonte, dove + '.siLavoraCon')}${base ? '' : ` <span class="nota-gemello"><a href="${esc(amb.config.linkApprofondimentoProcessi)}">Per approfondire i processi</a></span>`}</p>`;
   })() : '';
@@ -88,15 +86,7 @@ ${paragrafi(ctx, d.applicazioni, dove + '.applicazioni')}${lavora}</section>`;
   const provenienza = d.provenienza && d.provenienza.length ? `<section class="sezione" id="provenienza" aria-labelledby="t-prov"><h2 id="t-prov"><span class="num">${N.provenienza}</span> Provenienza, costo e sostenibilità</h2>
 ${paragrafi(ctx, d.provenienza, dove + '.provenienza')}</section>` : `<section class="sezione" id="provenienza" aria-labelledby="t-prov"><h2 id="t-prov"><span class="num">${N.provenienza}</span> Provenienza, costo e sostenibilità</h2><p><span class="nd">n.d.</span> nelle due fonti.</p></section>`;
 
-  const corpoVecchio = () => `<p class="categoria" style="background:color-mix(in srgb, var(--famiglia) 16%, white)">${esc(sc.titolo)}</p>
-<h1>${esc(d.nome)}${d.sigla ? ` <span class="sigla">${esc(d.sigla)}</span>` : ''}</h1>
-<p class="originale" lang="en">${esc(d.nomeOriginale)}</p>
-<p class="sintesi">${testo(ctx, d.sintesi, dove + '.sintesi')}</p>
-<nav class="indice-scheda" aria-label="Sezioni della scheda"><ol>${['Nomi', 'In breve', 'Schema', 'Proprietà', 'Pro e contro', 'Applicazioni', 'Provenienza'].map((t, i) => `<li><a href="#${SEZIONI[i]}">${t}</a></li>`).join('')}</ol></nav>
-${nomi}${inBreve}${schema}${proprieta}${proContro}${applicazioni}${provenienza}`;
-
-
-  const corpo = proto ? corpo10() : corpoVecchio();
+  const corpo = corpo10();
   function corpo10() {
     // 2. Riepilogo generato dai dati della scheda: solo conteggi e voci presenti, nessun testo nuovo sul materiale.
     const tutte = d.proprieta.flatMap(r => [r.lefteri, r.delcurto]).flatMap(v => Array.isArray(v) ? v : [v]);
@@ -115,11 +105,16 @@ ${nomi}${inBreve}${schema}${proprieta}${proContro}${applicazioni}${provenienza}`
 <h1>${esc(d.nome)}${d.sigla ? ` <span class="sigla">${esc(d.sigla)}</span>` : ''}</h1>
 <p class="originale" lang="en">${esc(d.nomeOriginale)}</p>
 <p class="sintesi">${testo(ctx, d.sintesi, dove + '.sintesi')}</p>
-<nav class="indice-scheda" aria-label="Sezioni della scheda"><ol>${TITOLI_10.map((t, i) => `<li><a href="#${SEZIONI_10[i]}">${t}</a></li>`).join('')}</ol></nav>
+<nav class="indice-scheda" aria-label="Sezioni della scheda"><ol>${TITOLI.map((t, i) => `<li><a href="#${SEZIONI[i]}">${t}</a></li>`).join('')}</ol></nav>
 ${nomi}${riepilogo}${inBreve}${schema}${proprieta}${proContro}${applicazioni}${cs.html}${provenienza}`;
     // 10. Fonti e note: generata per ultima, quando tutte le pagine citate sono registrate.
     const pp = libro => [...ctx.citate[libro]].sort((a, b) => a - b).join(', ');
-    const note = [...(d.conflitti || []), ...(d.dubbi || [])];
+    // Le note interne che citano unità non SI, dollari o sterline (dati che la scheda sceglie di non mostrare) restano
+    // nei dati e nel rapporto della build, ma non nella pagina: lo stesso controllo vale per tutto il sito.
+    const NON_SI = /°\s?F\b|\blbs?\b|ft³|\bft3\b|\bfeet\b|\binch(es)?\b|\bmph\b|\$|£/;
+    const tutteNote = [...(d.conflitti || []), ...(d.dubbi || [])];
+    const note = tutteNote.filter(x => !NON_SI.test(x));
+    if (note.length < tutteNote.length) (amb.noteNonPubblicate = amb.noteNonPubblicate || []).push(...tutteNote.filter(x => NON_SI.test(x)).map(x => `${d.slug}: ${x}`));
     const fonti = `<section class="sezione" id="fonti" aria-labelledby="t-fonti"><h2 id="t-fonti"><span class="num">${N.fonti}</span> Fonti e note</h2>
 <p class="avvertenza">Pagine citate in questa scheda; nel testo le sigle <abbr title="Lefteri, 2014">L</abbr> e <abbr title="Del Curto et al., 2015">DC</abbr> rimandano ai due libri.</p>
 <ul class="fonti-scheda">
@@ -139,10 +134,8 @@ ${note.length ? `<h3>Note sui dati</h3><ul>${note.map(x => `<li>${esc(x)}</li>`)
     titolo: `${d.nome}${d.sigla ? ' (' + d.sigla + ')' : ''}`,
     descrizione: `Scheda del materiale ${d.nome}: proprietà, pro e contro, applicazioni, con le fonti.`,
     briciole: [[sez.slug, sez.titolo], [sc.slug, sc.titolo], [null, d.sigla || d.nome]],
-    colore, corpo, script: true, altroSito: proto && statoRelazioni.config.gemello.url
+    colore, corpo, script: true, altroSito: statoRelazioni.config.gemello.url
   });
 };
 module.exports.SEZIONI = SEZIONI;
-module.exports.SEZIONI_10 = SEZIONI_10;
-module.exports.PROTOTIPO = PROTOTIPO;
 module.exports.controllaCompatibilita = (slug, html) => (statoRelazioni ? compat.controllaHtml(statoRelazioni, slug, html) : []);
