@@ -114,6 +114,8 @@ ${nomi}${riepilogo}${inBreve}${schema}${proprieta}${proContro}${applicazioni}${c
     const NON_SI = /°\s?F\b|\blbs?\b|ft³|\bft3\b|\bfeet\b|\binch(es)?\b|\bmph\b|\$|£/;
     const tutteNote = [...(d.conflitti || []), ...(d.dubbi || [])];
     const note = tutteNote.filter(x => !NON_SI.test(x));
+    // i conflitti sono scritti nel formato interno «valore (lefteri p. 98) | valore (delcurto p. 303)»: solo la presentazione cambia
+    const leggibile = x => x.replace(/\((lefteri|delcurto) p\. ([^)]+)\)/g, (_, l, p) => `(${FONTI[l].breve}, p. ${p})`).replace(/ \| /g, '; ');
     if (note.length < tutteNote.length) (amb.noteNonPubblicate = amb.noteNonPubblicate || []).push(...tutteNote.filter(x => NON_SI.test(x)).map(x => `${d.slug}: ${x}`));
     const fonti = `<section class="sezione" id="fonti" aria-labelledby="t-fonti"><h2 id="t-fonti"><span class="num">${N.fonti}</span> Fonti e note</h2>
 <p class="avvertenza">Pagine citate in questa scheda; nel testo le sigle <abbr title="Lefteri, 2014">L</abbr> e <abbr title="Del Curto et al., 2015">DC</abbr> rimandano ai due libri.</p>
@@ -121,7 +123,7 @@ ${nomi}${riepilogo}${inBreve}${schema}${proprieta}${proContro}${applicazioni}${c
 ${ctx.citate.lefteri.size ? `<li>${FONTI.lefteri.apa} Pagine: ${pp('lefteri')}.</li>` : ''}
 ${ctx.citate.delcurto.size ? `<li>${FONTI.delcurto.apa} Pagine: ${pp('delcurto')}.</li>` : ''}
 </ul>
-${note.length ? `<h3>Note sui dati</h3><ul>${note.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+${note.length ? `<h3>Note sui dati</h3><ul>${note.map(x => `<li>${esc(leggibile(x))}</li>`).join('')}</ul>` : ''}
 </section>`;
     // navigazione precedente / successiva nell'ordine del manifest (ordine del libro)
     const schede = [...amb.manifest.values()].filter(x => x.tipo === 'scheda' && amb.costruite.has(x.slug));
