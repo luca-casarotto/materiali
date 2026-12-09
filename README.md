@@ -17,7 +17,7 @@ Ogni valore riporta libro e pagina da cui viene; quando un dato manca è scritto
 | `sorgenti/modelli/` | template delle pagine, schemi SVG, stile |
 | `sorgenti/strumenti/` | strumenti di controllo sulle fonti; i generatori `genera-gruppo*.js` sono storici (vedi sotto) |
 | `sorgenti/relazioni/` | relazioni materiali–processi verificate e copia locale dei dati del sito Processi |
-| `sorgenti/confronto/` | comparatore (`confronto.html`): classificazione dei valori, regole dei grafici, modulo comune ai due siti |
+| `sorgenti/confronto/` | comparatore (`confronto.html`): classificazione dei valori, modulo comune ai due siti |
 | `.github/workflows/controlli.yml` | controlli automatici a ogni push: build e confronto tra sorgenti e sito pubblicato (solo lettura) |
 | `sorgenti/build.js` | genera il sito e ne controlla fonti, pagine citate, collegamenti, prezzi, unità |
 | `sorgenti/riepiloghi/` | resoconti delle fasi di lavoro |
@@ -48,7 +48,7 @@ Gli strumenti di controllo sulle fonti (`strumenti/verifica-*.js`, `cerca.js`, `
 
 ## Comparatore
 
-`confronto.html` mette a confronto da 2 a 4 materiali. I valori restano quelli delle fonti, con libro e pagina; il tipo di dato (puntuale, intervallo, «circa», limite, qualitativo) è indicato, e il grafico in stile Ashby usa solo valori numerici convertiti in modo esatto. I valori esclusi dai grafici sono elencati, con il motivo, in `sorgenti/confronto/regole-grafici.json`. La scelta resta nel browser (`localStorage`, chiave `materiali-comparison`) e nell'indirizzo della pagina. Nessun dato esce dal browser.
+`confronto.html` mette a confronto da 2 a 4 materiali. I valori restano quelli delle fonti, con libro e pagina; il tipo di dato (puntuale, intervallo, «circa», limite, qualitativo) è indicato. Solo tabella, senza grafici; il CSV riporta anche i valori convertiti in modo esatto in un'unità comune. La scelta resta nel browser (`localStorage`, chiave `materiali-comparison`) e nell'indirizzo della pagina. Nessun dato esce dal browser.
 
 ## Accessibilità e prestazioni: che cosa è stato verificato
 

@@ -138,7 +138,7 @@ ${note.length ? `<h3>Note sui dati</h3><ul>${note.map(x => `<li>${esc(leggibile(
     titolo: `${d.nome}${d.sigla ? ' (' + d.sigla + ')' : ''}`,
     descrizione: `Scheda del materiale ${d.nome}: proprietà, pro e contro, applicazioni, con le fonti.`,
     briciole: [[sez.slug, sez.titolo], [sc.slug, sc.titolo], [null, d.sigla || d.nome]],
-    colore, corpo, script: true, altroSito: statoRelazioni.config.gemello.url
+    colore, corpo, script: true
   });
 };
 module.exports.SEZIONI = SEZIONI;

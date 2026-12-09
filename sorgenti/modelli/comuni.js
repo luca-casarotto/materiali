@@ -125,6 +125,8 @@ function navigazione(ctx) {
 
 // Indirizzo pubblico del sito (dalla configurazione delle relazioni): serve per canonical, Open Graph e sitemap.
 const URL_SITO = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'relazioni', 'config.json'), 'utf8')).url;
+// link al sito gemello, nel menu di ogni pagina
+const URL_GEMELLO = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'relazioni', 'config.json'), 'utf8')).gemello.url;
 const urlPagina = slug => URL_SITO + (slug === 'index' ? '' : slug + '.html');
 // Nessuna immagine di anteprima: il sito non usa immagini raster.
 function metaCondivisione(ctx, titolo, descrizione) {
@@ -138,7 +140,7 @@ function metaCondivisione(ctx, titolo, descrizione) {
 <meta property="og:url" content="${u}">`;
 }
 
-function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = false, senzaFonti = false }) {
+function pagina(ctx, { titolo, descrizione, briciole = [], colore, corpo, script = false, altroSito = URL_GEMELLO, senzaFonti = false }) {
   // senzaFonti: solo per il comparatore, dove ogni valore porta con sé fonte e pagina
   if (!senzaFonti) controllaFonti(ctx);
   // briciole = null: nessuna riga di briciole (home)
