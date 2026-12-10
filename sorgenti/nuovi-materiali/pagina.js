@@ -32,25 +32,22 @@ ${nov.length ? `<p class="nm-titoletto">Novità del momento</p><ul class="nm-nov
 </div>`;
   }).join('\n');
 
-  const riservate = D.novita.filter(n => !n.classificazione);
   const corpo = `<h1>Nuovi materiali</h1>
-<p class="sintesi">Una porta d’ingresso ai materiali innovativi raccolti da <span lang="en">Material ConneXion</span>, materioteca e società di consulenza sui materiali per il design. Qui trovi solo le categorie e l’elenco di che cosa si può cercare: descrizioni, proprietà e produttori sono sulle pagine ufficiali, raggiungibili dai collegamenti.</p>
-
-<section class="sezione" aria-labelledby="nm-come">
-<h2 id="nm-come">Come usare il sito ufficiale</h2>
-<p>Il sito è in inglese. La ricerca, l’elenco dei produttori e una parte delle schede si consultano liberamente; i filtri per categoria, le sottocategorie e alcune schede richiedono un account (il servizio completo è in abbonamento). Le informazioni sono fornite dai produttori e da <span lang="en">Material ConneXion</span>: non sono verificate da questo sito.</p>
-<ul class="nm-sezioni">${D.sezioni.map(s => `<li>${esterno(s.url, `<b lang="en">${esc(s.nome)}</b>`)}: ${esc(s.testo)}</li>`).join('')}</ul>
-</section>
+<p class="sintesi">Il database <span lang="en">Material ConneXion</span> conta ${esc(D.totale)} voci, divise in 8 categorie. Il numero accanto a ogni categoria è indicativo in quanto in continuo aggiornamento. Per ogni categoria sono indicate le novità del momento e le pagine di questo sito da cui partire per le basi.</p>
 
 <section class="sezione" aria-labelledby="nm-categorie">
 <h2 id="nm-categorie">Le 8 categorie del database</h2>
-<p>Il database conta ${esc(D.totale)} voci, divise in 8 categorie. Il numero accanto a ogni categoria è quello mostrato dal database il ${esc(D.consultato)} e cambia nel tempo. Per ogni categoria sono indicate le novità del momento (le voci segnate «<span lang="en">New</span>») e le pagine di questo sito da cui partire per le basi.</p>
 <p>${esterno(D.sezioni[0].url, 'Apri il database di Material ConneXion')}</p>
 <nav aria-label="Categorie"><ul class="nm-indice">${D.categorie.map(c => `<li><a href="#cat-${c.id}">${esc(c.it)}</a></li>`).join('')}</ul></nav>
 <div class="griglia-card">
 ${schede}
 </div>
-${riservate.length ? `<p class="nm-titoletto">Altre novità con la scheda riservata agli abbonati</p><ul class="nm-novita">${riservate.map(voceNovita).join('')}</ul>` : ''}
+</section>
+
+<section class="sezione" aria-labelledby="nm-come">
+<h2 id="nm-come">Come usare il sito ufficiale</h2>
+<p>Il sito è in inglese. La ricerca, l’elenco dei produttori e una parte delle schede si consultano liberamente; i filtri per categoria, le sottocategorie e alcune schede richiedono un account (il servizio è su abbonamento e accessibile gratuitamente per la comunità Iuav).</p>
+<ul class="nm-sezioni">${D.sezioni.map(s => `<li>${esterno(s.url, `<b lang="en">${esc(s.nome)}</b>`)}: ${esc(s.testo)}</li>`).join('')}</ul>
 </section>
 
 <section class="sezione" aria-labelledby="nm-fonte">
