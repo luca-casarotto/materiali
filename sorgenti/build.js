@@ -119,6 +119,13 @@ errori.push(...conf.errori);
   });
 }
 
+// ---- pagina «Nuovi materiali»: categorie e novità di Material ConneXion, solo con i link alle pagine ufficiali ----
+{
+  const nm = require('./nuovi-materiali/pagina').genera(nuovoContesto('nuovi-materiali', amb));
+  errori.push(...nm.errori);
+  uscite['nuovi-materiali.html'] = nm.html;
+}
+
 // ---- scrittura ----
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync(OUT)) if (f.endsWith('.html')) fs.unlinkSync(path.join(OUT, f));

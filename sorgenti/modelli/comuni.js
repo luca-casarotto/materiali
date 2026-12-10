@@ -120,7 +120,7 @@ function controllaFonti(ctx) {
 
 function navigazione(ctx) {
   const voci = [['index', 'Home'], ['grown', 'Coltivati'], ['oil-based', 'Da petrolio'], ['mined', 'Estratti'], ['materiali', 'Indice A–Z'], ['glossario', 'Glossario']];
-  return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ') + ' <a href="confronto.html">Confronta</a>';
+  return voci.map(([s, t]) => collegamento(ctx, s, t, 'navigazione')).join(' ') + ' <a href="nuovi-materiali.html">Nuovi materiali</a> <a href="confronto.html">Confronta</a>';
 }
 
 // Indirizzo pubblico del sito (dalla configurazione delle relazioni): serve per canonical, Open Graph e sitemap.

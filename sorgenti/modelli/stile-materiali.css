@@ -141,3 +141,15 @@ dl.nomi dd { margin: 0; }
   .prec-succ, .indice-scheda { display: none; }
   .compat-voce { break-inside: avoid; }
 }
+
+/* Pagina «Nuovi materiali» */
+.nm-sezioni li, .nm-novita li { margin: .35rem 0; }
+.nm-indice { display: flex; flex-wrap: wrap; gap: .3rem 1rem; list-style: none; padding: 0; margin: .5rem 0 1rem; }
+.nm-categoria h3 { margin-top: 0; }
+.nm-originale { display: block; font-size: .85rem; font-weight: 400; color: var(--testo-2); }
+.nm-voci { font-size: .9rem; color: var(--testo-2); margin: .2rem 0 .6rem; }
+.nm-titoletto { font-weight: 700; margin: .8rem 0 .2rem; }
+.nm-novita { padding-left: 1.1rem; margin: 0; }
+.nm-produttore { font-size: .9rem; color: var(--testo-2); }
+.nm-vuoto, .nm-qui { font-size: .9rem; color: var(--testo-2); }
+.nm-qui { border-top: 1px solid var(--bordo); padding-top: .5rem; margin-bottom: 0; }
